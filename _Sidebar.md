@@ -1,7 +1,7 @@
-[[Course Outline]]  
-[[Course Schedule]]   
----
-[[Lights, Camera]]  
-[[Sound]]  
-[[Space and Substance]]  
-[[UI]]
+- [[Course Outline]]  
+- [[Course Schedule]]   
+- Topics  
+  - [[Lights, Camera]]  
+  - [[Sound]]  
+  - [[Space and Substance]]  
+  - [[UI]]
