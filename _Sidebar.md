@@ -1,8 +1,8 @@
 - [[Course Outline]]  
 - [[Course Schedule]]   
 - Topics  
-  - [[Lights, Camera]]  
-  - [[Sound]]  
-  - [[3D Objects]]  
-  - [[Interface]]
-- [[Projects]]
+  - [[Lights, Camera]] ([[Project|Lights, Camera Project]], [[References|Lights, Camera References]])
+  - [[Sound]] ([[Project|Sound Project]], [[References|Sound References]])
+  - [[3D Objects]] ([[Project|3D Objects Project]], [[References|3D Objects References]]) 
+  - [[Interface]] ([[Project|Interface Project]], [[References|Interface References]])
+  - [[Polish]] ([[Project|Polish Project]]
