@@ -87,34 +87,34 @@
 
 ---
 
-# Week 10 - Polish I
+# Week 10 - [[Final Project]] I
 
 - Playtesting and class discussion of completed [[Interface Project]] prototypes
-- The [[Polish Project]] is assigned
+- The [[Final Project]] is assigned
 - Studio time
 
 ---
 
-# Week 11 - Polish II
+# Week 11 - [[Final Project]] II
 
 - Playtesting and class discussion of any work ready for feedback
-- The [[Polish Project]] continues
+- The [[Final Project]] continues
 - Studio time
 
 ---
 
-# Week 12 - Polish III
+# Week 12 - [[Final Project]] III
 
 - Playtesting and class discussion of any work ready for feedback
-- The [[Polish Project]] continues
+- The [[Final Project]] continues
 - Studio time
 
 ---
 
 # Week 13 - Final Presentations
 
-- Playtesting of polished final sets of prototypes
-- Presentations and discussion of polished final sets of prototypes
+- Playtesting of [[Final Project]] prototypes
+- Presentations and discussion of [[Final Project]] work
 - Game over, you win!
 
 ---
