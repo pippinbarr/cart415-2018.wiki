@@ -10,8 +10,8 @@ This is a [wiki](https://en.wikipedia.org/wiki/Wiki) as in [Wikipedia](https://w
 - Topics
   - [[Lights, Camera]]
   - [[Sound]]
-  - [[Space and Substance]]
-  - [[UI]]
+  - [[3D Objects]]
+  - [[Interface]]
 - [[Assignments]]
 
 ## Problems?
