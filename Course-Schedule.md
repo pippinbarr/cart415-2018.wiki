@@ -47,11 +47,11 @@
 
 --- 
 
-# Week 06 - Space and Substance I
+# Week 06 - [[3D Objects]] I
 
 - Playtesting and class discussion of completed Sound prototypes
-- Pippin leads discussion of space and substance
-- The Space and Substance prototype project is assigned, rough prototype due after the "reading" week
+- Pippin leads discussion of 3D Objects
+- The 3D Objects prototype project is assigned, rough prototype due after the "reading" week
 - Studio time
 
 ---
@@ -60,36 +60,36 @@
 
 ---
 
-# Week 07 - Space and Substance II
+# Week 07 - [[3D Objects]] II
 
-- Playtesting and class discussion of rough Space and Substance prototypes
-- Students lead discussion of space and substance
-- The Space and Substance prototype project continues, completed prototype due next week
+- Playtesting and class discussion of rough 3D Objects prototypes
+- Students lead discussion of 3D Objects
+- The 3D Objects prototype project continues, completed prototype due next week
 - Studio time
 
 ---
 
-# Week 08 - UI I
+# Week 08 - [[Interface]] I
 
-- Playtesting and class discussion of completed Space and Substance prototypes
+- Playtesting and class discussion of completed 3D Objects prototypes
 - Pippin leads discussion of UI
-- The UI prototype project is assigned, rough prototype due after the "reading" week
+- The Interface prototype project is assigned, rough prototype due after the "reading" week
 - Studio time
 
 ---
 
-# Week 09 - UI II
+# Week 09 - [[Interface]] II
 
-- Playtesting and class discussion of rough UI prototypes
-- Students lead discussion of UI
-- The UI prototype project continues, completed prototype due next week
+- Playtesting and class discussion of rough Interface prototypes
+- Students lead discussion of Interface
+- The Interface prototype project continues, completed prototype due next week
 - Studio time
 
 ---
 
 # Week 10 - Polish I
 
-- Playtesting and class discussion of completed Space and Substance prototypes
+- Playtesting and class discussion of completed Interface prototypes
 - The Polish project is assigned
 - Studio time
 
