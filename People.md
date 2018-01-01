@@ -1,0 +1,6 @@
+## [[Pippin Barr]]
+- Web: http://www.pippinbarr.com
+- GitHub: http://www.github.com/pippinbarr/
+- DART450: http://www.github.com/pippinbarr/dart450-2018/
+- Twitter: http://www.twitter.com/pippinbarr
+- Instagram: http://www.instagram.com/pippinbarr
