@@ -7,9 +7,7 @@ This is a [wiki](https://en.wikipedia.org/wiki/Wiki) as in [Wikipedia](https://w
 - [[Course Outline]]
 - [[Course Schedule]]
 - [[People]]
-- Topics
-- [[Course Outline]]  
-- [[Course Schedule]]   
+ 
 - Topics  
   - [[Lights, Camera]] ([[Project|Lights, Camera Project]], [[References|Lights, Camera References]])
   - [[Sound]] ([[Project|Sound Project]], [[References|Sound References]])
