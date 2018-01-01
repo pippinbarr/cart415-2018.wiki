@@ -11,47 +11,47 @@
 
 ---
 
-# Week 02 - Lights, Camera I
+# Week 02 - [[Lights, Camera]] I
 
 - Playtesting and class discussion of the TANKS! tutorial (including interventions)
-- Pippin leads discussion of lighting and cameras
-- The Lights, Camera prototype project is assigned, rough prototype due next week
+- Pippin leads discussion of lighting and cameras (see [[Lights, Camera References]])
+- The [[Lights, Camera Project]] is assigned, rough prototype due next week
 - Studio time
 
 ---
 
-# Week 03 - Lights, Camera II
+# Week 03 - [[Lights, Camera]] II
 
-- Playtesting and class discussion of rough Lights, Camera prototypes
-- Students lead further discussion of lighting and cameras
-- Lights, Camera prototype project continues, completed prototype is due next week
+- Playtesting and class discussion of rough [[Lights, Camera Project]] prototypes
+- Students lead further discussion of lighting and cameras (see [[Lights, Camera References]])
+- [[Lights, Camera Project]] continues, completed prototype is due next week
 - Studio time
 
 ---
 
-# Week 04 - Sound I
+# Week 04 - [[Sound]] I
 
-- Playtesting and class discussion of completed Lights, Camera prototypes
-- Pippin leads discussion of sound
-- The Sound prototype project is assigned, rough prototype due next week
+- Playtesting and class discussion of completed [[Lights, Camera Project]] prototypes
+- Pippin leads discussion of sound (see [[Sound References]])
+- The [[Sound Project]] is assigned, rough prototype due next week
 - Studio time
 
 ---
 
-# Week 05 - Sound II
+# Week 05 - [[Sound]] II
 
-- Playtesting and class discussion of rough Sound prototypes
-- Students lead discussion of sound
-- The Sound prototype project continues, completed prototype due next week
+- Playtesting and class discussion of rough [[Sound Project]] prototypes
+- Students lead discussion of sound (see [[Sound References]])
+- The [[Sound Project]] continues, completed prototype due next week
 - Studio time
 
 --- 
 
 # Week 06 - [[3D Objects]] I
 
-- Playtesting and class discussion of completed Sound prototypes
-- Pippin leads discussion of 3D Objects
-- The 3D Objects prototype project is assigned, rough prototype due after the "reading" week
+- Playtesting and class discussion of completed [[Sound Project]] prototypes
+- Pippin leads discussion of 3D Objects (see [[3D Objects References]])
+- The [[3D Objects Project]] is assigned, rough prototype due after the "reading" week
 - Studio time
 
 ---
@@ -62,35 +62,35 @@
 
 # Week 07 - [[3D Objects]] II
 
-- Playtesting and class discussion of rough 3D Objects prototypes
-- Students lead discussion of 3D Objects
-- The 3D Objects prototype project continues, completed prototype due next week
+- Playtesting and class discussion of rough [[3D Objects Project]] prototypes
+- Students lead discussion of 3D Objects (see [[3D Objects References]])
+- The [[3D Objects Project]] continues, completed prototype due next week
 - Studio time
 
 ---
 
 # Week 08 - [[Interface]] I
 
-- Playtesting and class discussion of completed 3D Objects prototypes
-- Pippin leads discussion of UI
-- The Interface prototype project is assigned, rough prototype due after the "reading" week
+- Playtesting and class discussion of completed [[3D Objects Project]] prototypes
+- Pippin leads discussion of interfaces (see [[Interface References]])
+- The [[Interface Project]] is assigned, rough prototype due after the "reading" week
 - Studio time
 
 ---
 
 # Week 09 - [[Interface]] II
 
-- Playtesting and class discussion of rough Interface prototypes
-- Students lead discussion of Interface
-- The Interface prototype project continues, completed prototype due next week
+- Playtesting and class discussion of rough [[Interface Project]] prototypes
+- Students lead discussion of Interface (see [[Interface References]])
+- The [[Interface Project]] continues, completed prototype due next week
 - Studio time
 
 ---
 
 # Week 10 - Polish I
 
-- Playtesting and class discussion of completed Interface prototypes
-- The Polish project is assigned
+- Playtesting and class discussion of completed [[Interface Project]] prototypes
+- The [[Polish Project]] is assigned
 - Studio time
 
 ---
@@ -98,7 +98,7 @@
 # Week 11 - Polish II
 
 - Playtesting and class discussion of any work ready for feedback
-- The Polish project continues
+- The [[Polish Project]] continues
 - Studio time
 
 ---
@@ -106,7 +106,7 @@
 # Week 12 - Polish III
 
 - Playtesting and class discussion of any work ready for feedback
-- The Polish project continues
+- The [[Polish Project]] continues
 - Studio time
 
 ---
