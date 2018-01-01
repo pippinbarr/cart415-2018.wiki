@@ -41,7 +41,7 @@ lorem ipsum
 ### Conceptual discussion
 Each class will include time spent discussing the topic of the week with reference to diverse examples. Discussion sessions will alternately be led by the instructor and by the students week to week.
 
-### Prototyping assignments
+### Prototyping projects
 Students will produce __five__ prototypes over the course of the semester, each one engaging with a different aspect of the Unity game engine.
 
 ### Prototype playtesting and discussion
@@ -66,7 +66,7 @@ GitHub will replace the Moodle for this course. You are on GitHub now! The cours
 Additionally, students are encouraged to _use_ GitHub (or equivalent code repository) to save, track, and host their coursework and design processes.
 
 
-## Assignments and evaluation
+## Projects and evaluation
 
 Specific evaluation requirements will be provided when assigned.
 
