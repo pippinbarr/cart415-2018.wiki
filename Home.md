@@ -12,7 +12,7 @@ This is a [wiki](https://en.wikipedia.org/wiki/Wiki) as in [Wikipedia](https://w
   - [[Sound]]
   - [[3D Objects]]
   - [[Interface]]
-- [[Assignments]]
+- [[Projects]]
 
 ## Problems?
 
