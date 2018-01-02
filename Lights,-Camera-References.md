@@ -1,3 +1,10 @@
+## Generally Relevant Tutorials and Documentation (anyone can add here)
+- [How to Make a Split-Screen Game in 5 Minutes](https://learnunitynow.com/2015/11/15/splitscreen/)
+- [How to create a split screen]([Unity 5] Tutorial: How to create a split screen) (Video)
+- [Unity 5 Lighting Cookbook](http://www.edy.es/dev/docs/unity-5-lighting-cookbook/)
+- [Getting A Web Cam to Play on UI Texture Image](https://answers.unity.com/questions/909967/getting-a-web-cam-to-play-on-ui-texture-image.html)
+
+
 # Pippin's Lights, Camera references
 
 ## Words
@@ -24,12 +31,18 @@ _No one video to look at here, but rather a link to one of the great YouTube ser
 
 ## Games
 - Playdead. _[Limbo](http://www.playdead.com/games/limbo/)_
+
+_Notable for its incredibly restrained palette and emphasis on shadow and light in conveying emotion (and function). The (on face value) restraint of the lighting is in strange and beautiful tension with the brutality of the world you inhabit in the game._
+
 - Blendo Games. _[Thirty Flights of Loving](http://blendogames.com/thirtyflightsofloving/)_
+
+_Notable for it's use of cinematic cutting/editing to convey transitions in time and space during play. As you play a sequence the game cuts to scenarios later in time, or even cuts to the past, leaving you to decipher and interpret the meaning of those temporal juxtapositions._
+
 - Molleindustria. _[Unmanned](http://unmanned.molleindustria.org/)_
+
+_Uses a split screen "camera" to explore textual thought and conversation alongside interactive sequences. Interesting as a way to explore complex conceptual material with more experience elements._
+
 - Robert Yang. _[Cobra Club](https://radiatoryang.itch.io/cobraclub)_
 
-## Tutorials and documentation
-- [How to Make a Split-Screen Game in 5 Minutes](https://learnunitynow.com/2015/11/15/splitscreen/)
-- [How to create a split screen]([Unity 5] Tutorial: How to create a split screen) (Video)
-- [Unity 5 Lighting Cookbook](http://www.edy.es/dev/docs/unity-5-lighting-cookbook/)
-- [Getting A Web Cam to Play on UI Texture Image](https://answers.unity.com/questions/909967/getting-a-web-cam-to-play-on-ui-texture-image.html)
+_Works with the idea of the camera specifically in the context of dick pics and thus turns the player into a camera operator. There are various games that use this idea of player as camera operator, but this one is particularly loaded in terms of psychosexual content!_
+
