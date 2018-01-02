@@ -4,7 +4,9 @@ __Full prototype due__: in class, Monday, 29 January 2018
 
 ## Brief
 
-Create a prototype version of _TANKS!_ based on an intervention into the either the _camera_ or _lighting_ for the game (or both if you like). You can change other aspects of the game too (e.g. models, sound) but you should only do this to the extent it supports your camera/lighting intervention. Critically, your new use of camera/lighting should affect the _gameplay experience_ of the game, not just its visual aesthetics.
+Create a prototype version of _TANKS!_ based on an intervention into the either the _camera_ or _lighting_ for the game (or both if you like). You can change other aspects of the game too (e.g. models, sound) but you should only do this to the extent it supports your camera/lighting intervention.
+
+Your intervention should be _experimental_ in the sense that you should strive to create a _new gameplay experience_ that is different to the original _TANKS!_ game. Your experiment can be fun, strange, artistic, narrative, serious, political, or anything you like so long as it done intentionally and with thought and attention. Crucially, your intervention should change the _gameplay experience_ of the original _TANKS!_ in a creative way.
 
 Along with the prototype, you should provide add a number of __references__ to the [[Lights, Camera References]] page and be ready to speak about them in the second week of the topic (22 January 2018), especially as they relate to your rough prototype.
 
