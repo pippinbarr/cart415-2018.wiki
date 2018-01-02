@@ -8,6 +8,8 @@ Create a prototype version of _TANKS!_ based on an intervention into the either 
 
 Your intervention should be _experimental_ in the sense that you should strive to create a _new gameplay experience_ that is different to the original _TANKS!_ game. Your experiment can be fun, strange, artistic, narrative, serious, political, or anything you like so long as it done intentionally and with thought and attention. Crucially, your intervention should change the _gameplay experience_ of the original _TANKS!_ in a creative way.
 
+__Time is limited__ for the project so work hard but also be careful with scope: you don't have time to make a masterpiece. Focus on making a small but interesting variation based on the topic. You can create a masterpiece version later.
+
 Along with the prototype, you should provide add a number of __references__ to the [[Lights, Camera References]] page and be ready to speak about them in the second week of the topic (22 January 2018), especially as they relate to your rough prototype.
 
 __Teamwork__ is fine. Teams will be expected to produce a number of prototypes equal to the number of members of the team - e.g. a team of three will produce three prototypes for the Lights, Camera Project - but will be able to work together on each prototype in order to specialise if desired.
@@ -32,6 +34,8 @@ Rough prototypes will be considered either
 - __Fail__: not ready for the playtest, too broken to play, or a minimal prototype that displays a lack of effort and imagination
 - __Pass__: implements a variation that is interesting and thoughtful (whether it's fun, artistic, political, or some other take on the brief)
 
+__Remember__ that teams will be expected to produce a number of rough prototypes equal to the number of members of the team.
+
 ## Full prototype
 
 __Due__: _Playable for class_ on 29 January 2018
@@ -43,6 +47,11 @@ The resulting prototype should be "self-explanatory" in the sense that the innov
 Full prototypes will be considered either
 - __Fail__ (F): not ready for the playtest, too broken to play, or a minimal prototype that displays a lack of effort and imagination and/or is not significantly improved from the rough prototype
 - __Pass__: implements a variation that is interesting and thoughtful (whether it's fun, artistic, political, or some other take on the brief) and reflects a significant improvement over the rough prototype
+
+__Remember__ that teams will be expected to produce a number of full prototypes equal to the number of members of the team.
+
+__Remember__ that you will have time during the [[Final Project]] to further polish your work, so focus on polish/improvements that are key to conveying your core ideas about lights/camera.
+
 
 ## [[Process Journal]]
 
