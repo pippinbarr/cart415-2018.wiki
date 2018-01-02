@@ -1,5 +1,6 @@
 - [[Course Outline]]  
 - [[Course Schedule]]   
+- [[People]]
 - Topics  
   - [[Lights, Camera]] ([[Project|Lights, Camera Project]], [[References|Lights, Camera References]])
   - [[Sound]] ([[Project|Sound Project]], [[References|Sound References]])
