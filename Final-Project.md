@@ -1,1 +1,2 @@
-TBD
+- Release version of the project on [[itch.io]]
+- [[Process Journal]]
