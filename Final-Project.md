@@ -1,2 +1,3 @@
-- Release version of the project on [[itch.io]]
+- Release version of the project on [itch.io](http://www.itch.io/)
 - [[Process Journal]]
+- [[Final Presentation]]
