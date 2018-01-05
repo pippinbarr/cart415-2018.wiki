@@ -12,7 +12,7 @@ __Time is limited__ for the project so work hard but also be careful with scope:
 
 Along with the prototype, you should provide add a number of __references__ to the [[Lights, Camera References]] page and be ready to speak about them in the second week of the topic (22 January 2018), especially as they relate to your rough prototype.
 
-__Teamwork__ is fine. Teams will be expected to produce a number of prototypes equal to the number of members of the team - e.g. a team of three will produce three prototypes for the Lights, Camera Project - but will be able to work together on each prototype in order to specialise if desired.
+__Teamwork__ is fine. Teams will naturally be expected to produce more complex and ambitious prototypes.
 
 ## References
 
@@ -28,29 +28,26 @@ All members of a team should write _separate_ reference sections.
 
 __Due__: _Playable for class_ on 22 January 2018
 
-Create a rough prototype(s) of one or more ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype should be enough for everyone in the class to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve with the prototype. The prototype doesn't need to be polished.
+Create one or more rough prototypes of one ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype(s) should be enough for everyone in the class to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve. The prototype(s) don't need to be polished.
 
 Rough prototypes will be considered either
-- __Fail__: not ready for the playtest, too broken to play, or a minimal prototype that displays a lack of effort and imagination
+- __Fail__: not ready for the playtest, too broken to play, or so minimal that they display clear a lack of effort and imagination
 - __Pass__: implements a variation that is interesting and thoughtful (whether it's fun, artistic, political, or some other take on the brief)
 
-__Remember__ that teams will be expected to produce a number of rough prototypes equal to the number of members of the team.
 
 ## Full prototype
 
 __Due__: _Playable for class_ on 29 January 2018
 
-Work with one of your rough prototypes to polish it enough to better convey the ideas about lighting and cameras you're thinking about. This may mean improving the gameplay, adding interface elements, adding relevant sound and art direction, etc. 
+Work with __one__ of your rough prototypes to polish it enough to better convey the ideas about lighting and cameras you're thinking about. This may mean improving the gameplay, adding interface elements, adding relevant sound and art direction, etc. 
 
 The resulting prototype should be "self-explanatory" in the sense that the innovative aspect of lights/camera is experienced directly by the player and coherent and recognisable without explanation. (Although obviously you should be able to speak intelligently about your design process and decisions.)
 
 Full prototypes will be considered either
-- __Fail__ (F): not ready for the playtest, too broken to play, or a minimal prototype that displays a lack of effort and imagination and/or is not significantly improved from the rough prototype
+- __Fail__: not ready for the playtest, too broken to play, or so minimal prototype that it displays a lack of effort and imagination and/or is not significantly improved from the rough prototype version
 - __Pass__: implements a variation that is interesting and thoughtful (whether it's fun, artistic, political, or some other take on the brief) and reflects a significant improvement over the rough prototype
 
-__Remember__ that teams will be expected to produce a number of full prototypes equal to the number of members of the team.
-
-__Remember__ that you will have time during the [[Final Project]] to further polish your work, so focus on polish/improvements that are key to conveying your core ideas about lights/camera.
+__Remember__ that you will have time during the [[Final Project]] to further polish your work to a releaseable state, so for this project focus only on polish/improvements that are key to conveying your core ideas.
 
 
 ## [[Process Journal]]
@@ -59,7 +56,7 @@ __Due__: _End of course_ as part of the [[Final Project]]
 
 As with all prototypes in this course, you must keep a process journal that details your design and implementation process. 
 
-A __minimum of five process journal entries__ for this project is required.
+A __minimum of five process journal entries__ for this project are required.
 
 All members of a team should write _separate_ process journals.
 
