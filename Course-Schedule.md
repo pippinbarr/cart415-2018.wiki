@@ -8,8 +8,10 @@
 - [[Experimental Game Design]]?
 - The [Unity TANKS! tutorial](https://unity3d.com/learn/tutorials/s/tanks-tutorial) as our experimental subject
 
-- Assignment: __complete the TANKS! tutorial by next class__ (no grade, mandatory)
-- Challenge: come up with an intervention into the finished TANKS! game (no grade, optional)
+For next week:
+- __Complete the TANKS! tutorial by next class__ (no grade, mandatory)
+- __Additional challenge__: come up with an intervention into the finished TANKS! game (no grade, optional)
+- Start thinking about __lighting and cameras__ in games and in Unity (consider the [[Lights, Camera References]] if you want some provocation)
 
 ---
 
