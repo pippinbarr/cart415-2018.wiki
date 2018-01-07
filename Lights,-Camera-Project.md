@@ -18,7 +18,7 @@ __Teamwork__ is fine. Teams will naturally be expected to produce more complex a
 
 __Due__: _Ready for class_ on 22 January 2018
 
-Go to the [[Lights, Camera References]] page on this wiki and add your name as a section, followed by at least __five__ references you find relevant to the topic of lighting and cameras. The references can be specific games, texts about games, videos about games, or media about other relevant subjects (such as cinema, theatre design, or physics, for example). Each reference should have a brief (2-3 sentences) explanation of its relevance to the topic, and you should be ready to talk about the references you add in class.
+Go to the [[Lights, Camera References]] page on this wiki and add your name as a section, followed by at least __three__ references you find relevant to the topic of lighting and cameras. The references can be specific games, texts about games, videos about games, or media about other relevant subjects (such as cinema, theatre design, or physics, for example). Each reference should have a brief (2-3 sentences) explanation of its relevance to the topic, and you should be ready to talk about the references you add in class.
 
 Your references cannot all be videogames.
 
