@@ -22,5 +22,9 @@
 
 - Experimental game design is an _approach_ and _philosophy_, not a specific _genre_ of games_
 - It can yield work that is _fun, artistic, political, disturbing, commercial, obtuse, and much more besides..._
+
+## It is _your experiment_
+
 - Use the experimental approach to learn about and create a form of gameplay that _specifically interests you_
+- Use _your specific knowledge and technical skills_ to focus the experimental approach in an area fitting your strengths and personality
 
