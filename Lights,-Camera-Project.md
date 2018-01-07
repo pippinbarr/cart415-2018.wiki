@@ -4,9 +4,9 @@ __Full prototype due__: in class, Monday, 29 January 2018
 
 __Components of this project__:
 - [References](#references) (2.5% of final grade)
-- [Rough Prototype](#rough-prototype) (5% of final grade)
+- [Rough Prototype](#rough-prototype) (2.5% of final grade)
 - [Full Prototype](#full-prototype) (5% of final grade)
-- [Process Journal](#process-journal) (cumulatively 15% of final grade over the whole course)
+- [Process Journal](#process-journal) (cumulatively 20% of final grade over the whole course)
 
 ## Brief
 
