@@ -38,9 +38,12 @@ __Due__: _Playable for class_ on 22 January 2018
 
 Create one or more rough prototypes of one ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype(s) should be enough for everyone in the class to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve. The prototype(s) don't need to be polished.
 
-Rough prototypes will be considered either
-- __Fail__: not ready for the playtest, too broken to play, or so minimal that they display a clear lack of effort and imagination
-- __Pass__: implements a variation that is interesting and thoughtful (whether it's fun, artistic, political, or some other take on the brief)
+Rough prototypes will be graded:
+- __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
+- __Good__ (B+): prototype is an interesting take on the brief with sufficient technical, conceptual, and aesthetic work to get across its idea quite well
+- __Adequate__ (C+): prototype works, but is a minimal interpretation of the brief with not much technical or conceptual effort
+- __Fail__ (F): prototype was not ready for the playtest, too broken to play, or so minimal that it displays a total lack of effort and imagination
+
 
 
 ## Full prototype
@@ -51,9 +54,11 @@ Work with __one__ of your rough prototypes to polish it enough to better convey 
 
 The resulting prototype should be "self-explanatory" in the sense that the innovative aspect of lights/camera is experienced directly by the player and coherent and recognisable without explanation. (Although obviously you should be able to speak intelligently about your design process and decisions.)
 
-Full prototypes will be considered either
-- __Fail__: not ready for the playtest, too broken to play, or so minimal prototype that it displays a lack of effort and imagination and/or is not significantly improved from the rough prototype version
-- __Pass__: implements a variation that is interesting and thoughtful (whether it's fun, artistic, political, or some other take on the brief) and reflects a significant improvement over the rough prototype
+Full prototypes will graded:
+- __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
+- __Good__ (B+): prototype is an interesting take on the brief with sufficient technical, conceptual, and aesthetic work to get across its idea quite well
+- __Adequate__ (C+): prototype works, but is a minimal interpretation of the brief with not much technical or conceptual effort
+- __Fail__ (F): prototype was not ready for the playtest, too broken to play, or so minimal that it displays a total lack of effort and imagination
 
 __Remember__ that you will have time during the [[Final Project]] to further polish your work to a releaseable state, so for this project focus only on polish/improvements that are key to conveying your core ideas.
 
