@@ -2,6 +2,12 @@ __Assigned__: Monday, 15 January 2018
 __Rough prototype due__: in class, Monday, 22 January 2018  
 __Full prototype due__: in class, Monday, 29 January 2018
 
+__Components of this project__:
+- [References](#references) (2.5% of final grade)
+- [Rough Prototype](#rough-prototype) (5% of final grade)
+- [Full Prototype](#full-prototype) (5% of final grade)
+- [Process Journal](#process-journal) (cumulatively 15% of final grade over the whole course)
+
 ## Brief
 
 Create a prototype version of _TANKS!_ based on an intervention into the either the _camera_ or _lighting_ for the game (or both if you like). You can change other aspects of the game too (e.g. models, sound) but you should only do this to the extent it supports your camera/lighting intervention.
