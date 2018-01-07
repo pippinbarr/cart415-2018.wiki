@@ -9,8 +9,8 @@
 - The [Unity TANKS! tutorial](https://unity3d.com/learn/tutorials/s/tanks-tutorial) as our experimental subject
 
 For next week:
-- __Complete the TANKS! tutorial by next class__ (no grade, mandatory)
-- __Additional challenge__: come up with an intervention into the finished TANKS! game (no grade, optional)
+- __Complete the TANKS! tutorial by next class__
+- __Optional challenge__: come up with an intervention into the finished TANKS! game
 - Start thinking about __lighting and cameras__ in games and in Unity (consider the [[Lights, Camera References]] if you want some provocation)
 
 ---
