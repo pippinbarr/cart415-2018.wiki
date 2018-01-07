@@ -6,7 +6,7 @@ Make sure you link to your Process Journal on the [[People]] page.
 
 You can keep your process journal using any tool you wish so long as it is _publicly accessible_ on the web. Options include:
 
-- A page on this wiki (perhaps something equivalent to [Pippin's Process Journal])(https://github.com/pippinbarr/tankses/wiki/PROCESS)
+- A page on this wiki (perhaps something equivalent to [Pippin's Process Journal](https://github.com/pippinbarr/tankses/wiki/PROCESS))
 - A page on your own GitHub (or other online repository) wiki
 - A file in your own GitHub repository (this is what Pippin does)
 - A series of blog entries (e.g. Tumblr, Wordpress, Blogger, ...)
