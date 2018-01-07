@@ -18,8 +18,9 @@
 - We need to accept that what we make _may not be successful_
 - We need to be able to _assess how successful our work it and be honest about it_
 
-## Experimental comes in _many experiential flavours_ (fun, artistic, political, disturbing, commercial, obtuse, ...)
+## Experimental comes in _many experiential flavours_
 
-- Experimental game design is an _approach_ and _philosophy_, not a specific _genre_ of games
+- Experimental game design is an _approach_ and _philosophy_, not a specific _genre_ of games_
+- It can yield work that is _fun, artistic, political, disturbing, commercial, obtuse, and much more besides..._
 - Use the experimental approach to learn about and create a form of gameplay that _specifically interests you_
 
