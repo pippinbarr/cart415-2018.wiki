@@ -18,3 +18,12 @@ You can keep your process journal using any tool you wish so long as it is _publ
 Aim to have at least one entry into the journal for every session you work on the prototype (if not more). One useful model is to write about design decisions and implementation details every time you commit your work to a Git repository if you're using one. 
 
 Process journal entries can function like a diary and do not need to be formally written in essay form. They must, however, be reflective and intelligent writing about your design and implementation work, especially in terms of thinking about the topic of the project (Lights, Camera) in relation to the base game (_TANKS!_), the Unity engine, and game design in general.
+
+## Grading
+
+The process journal will be assessed at the end of the course alongside the [[Final Project]]. It will be graded on a standard letters scale according to:
+
+- Completeness (it has sufficiently many entries, as mandated by the projects)
+- Clarity of purpose (it reflects a clear understanding of your design objectives throughout)
+- Quality of insight and evaluation (into the design process, the technical materials, and the outcomes)
+- Use of references (making connections between your work and the work of others, including other games, literature, cinema, etc. - use the [[References]] pages to help with this)
