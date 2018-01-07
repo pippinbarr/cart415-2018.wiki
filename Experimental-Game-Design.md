@@ -1,3 +1,5 @@
+A tentative manifesto. Let's try to edit this over the course?
+
 ## Experimental means trying _something new_
 
 - Whatever we make, it _shouldn't already exist_ out there in the world.
