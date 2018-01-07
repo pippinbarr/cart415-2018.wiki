@@ -33,7 +33,7 @@ __Due__: _Playable for class_ on 22 January 2018
 Create one or more rough prototypes of one ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype(s) should be enough for everyone in the class to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve. The prototype(s) don't need to be polished.
 
 Rough prototypes will be considered either
-- __Fail__: not ready for the playtest, too broken to play, or so minimal that they display clear a lack of effort and imagination
+- __Fail__: not ready for the playtest, too broken to play, or so minimal that they display a clear lack of effort and imagination
 - __Pass__: implements a variation that is interesting and thoughtful (whether it's fun, artistic, political, or some other take on the brief)
 
 
