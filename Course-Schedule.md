@@ -17,10 +17,16 @@ For next week:
 
 # Week 02 - [[Lights, Camera]] I
 
-- Playtesting and class discussion of the TANKS! tutorial (including interventions)
+- Playtesting of any _invervention versions of TANKS!_
+- Class discussion of the TANKS! tutorial (including interventions)
 - Pippin leads discussion of lighting and cameras (see [[Lights, Camera References]])
 - The [[Lights, Camera Project]] is assigned, rough prototype due next week
 - Studio time
+
+For next week:
+- Complete the [[Lights, Camera Project]] Rough Prototype
+- Contribute your references to the [[Lights, Camera References]] page
+- Be ready to help lead and shape the discussion according to your references
 
 ---
 
