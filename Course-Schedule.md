@@ -2,12 +2,14 @@
 
 # Week 01 - Experimental Game Design
 
-- Pippin introduces the course
-- We all introduce ourselves
-- Pippin leads discussion of experimental game design
-- Pippin introduces the Unity TANKS! tutorial as the core object of design experimentation
-- [Unity TANKS! tutorial](https://unity3d.com/learn/tutorials/s/tanks-tutorial) is assigned, __must be completed by next class__
-- All students are further challenged to come up with an intervention into the finished game (no grade)
+- Reviewing the [[Course Outline]]
+- Reviewing the [[Course Schedule]] (this is it)
+- Introducing the [[People]]
+- [[Experimental Game Design]]?
+- The [Unity TANKS! tutorial](https://unity3d.com/learn/tutorials/s/tanks-tutorial) as our experimental subject
+
+- Assignment: __complete the TANKS! tutorial by next class__ (no grade, mandatory)
+- Challenge: come up with an intervention into the finished TANKS! game (no grade, optional)
 
 ---
 
