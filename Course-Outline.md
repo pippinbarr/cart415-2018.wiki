@@ -27,7 +27,7 @@ Videogames are important.
 
 After completing this course, students should be able to:
 
-* Work confidently with Unity to create experimental videogame prototypes
+* Work confidently with Unity to create and release experimental videogames
 * Create and/or edit scripts written in C# in order to achieve more complex ideas
 * Explain their design thinking and outcomes with reference to the technology itself, diverse videogame examples, other media, and theory and other forms of relevant literature
 
