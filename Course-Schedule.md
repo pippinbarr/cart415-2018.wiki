@@ -7,6 +7,7 @@
 - Introducing the [[People]]
 - [[Experimental Game Design]]?
 - The [Unity TANKS! tutorial](https://unity3d.com/learn/tutorials/s/tanks-tutorial) as our experimental subject
+- Pippin is working on [TANKS!ES](https://github.com/pippinbarr/tankses) in parallel with this course
 
 For next week:
 - __Complete the TANKS! tutorial by next class__
