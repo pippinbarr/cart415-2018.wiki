@@ -20,3 +20,9 @@
 ## Melina Lopez-Racine
 - Process Journal: https://github.com/mlopezracine/cart415/blob/master/README.md
 - GitHub: https://github.com/mlopezracine
+
+## Pandora Alcorn
+- Process Journal: https://github.com/pandoraalcorn/cart415/blob/master/processJournal.md
+- Web: http://euphoniousphantasm.tumblr.com
+- Instagram: http://www.instagram.com/euphonia.exe
+- GitHub: https://github.com/pandoraalcorn
