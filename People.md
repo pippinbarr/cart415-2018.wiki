@@ -8,8 +8,8 @@
 
 ## Simon-Albert Boudreault
 - [Process Journal](https://github.com/saboudreault/CART457/blob/master/_journal/journal.md)
-- [Twitter](http://www.twitter.com/saboudre)
 - [GitHub](https://github.com/saboudreault)
+- [Twitter](http://www.twitter.com/saboudre)
 - [Web](http://www.saboudreault.ca)
 
 ## Joshua Murphy
