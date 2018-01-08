@@ -15,6 +15,10 @@ This is a [wiki](https://en.wikipedia.org/wiki/Wiki) as in [Wikipedia](https://w
   - [[3D Objects]] ([[Project|3D Objects Project]], [[References|3D Objects References]]) 
   - [[Interface]] ([[Project|Interface Project]], [[References|Interface References]])
   - [[Final Project]]
+    - [[Final Presentation]]
+    - [[Final Project Release]]
+    - [[Press Kit]]
+    - [[Process Journal]]
 
 ## Problems?
 
