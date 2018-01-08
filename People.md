@@ -16,3 +16,7 @@
 - Process Journal: https://github.com/jcfmurphy/CART415/README.md
 - Web: http://jcfmurphy.wixsite.com/bubbletank
 - GitHub: https://github.com/jcfmurphy
+
+## Melina Lopez-Racine
+- Process Journal: https://github.com/mlopezracine/cart415/blob/master/README.md
+- GitHub: https://github.com/mlopezracine
