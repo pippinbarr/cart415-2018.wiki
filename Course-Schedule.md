@@ -111,7 +111,7 @@ For next week:
 - Playtesting and class discussion of completed [[3D Objects Project]] prototypes
   - _This will likely be moved to next week_
 - [[Final Project]] is officially assigned
-  - _Discussion of [[Final Project]] with Pippin over email or in person next week
+  - _Discussion of [[Final Project]] with Pippin over email or in person next week_
 - Studio time
 
 ---
