@@ -1,11 +1,11 @@
 __Assigned__: Monday, 15 January 2018  
 __Rough prototype due__: in class, Monday, 22 January 2018  
-__Full prototype due__: in class, Monday, 29 January 2018
+__Full prototype due__: in class, Monday, 5 February 2018
 
 __Components of this project__:
 - [References](#references) (2.5% of final grade)
-- [Rough Prototype](#rough-prototype) (2.5% of final grade)
-- [Full Prototype](#full-prototype) (5% of final grade)
+- [Rough Prototype](#rough-prototype) (3% of final grade)
+- [Full Prototype](#full-prototype) (7% of final grade)
 - [Process Journal](#process-journal) (cumulatively 20% of final grade over the whole course)
 
 ## Brief
@@ -48,7 +48,7 @@ Rough prototypes will be graded:
 
 ## Full prototype
 
-__Due__: _Playable for class_ on 29 January 2018
+__Due__: _Playable for class_ on 5 February 2018
 
 Work with __one__ of your rough prototypes to polish it enough to better convey the ideas about lighting and cameras you're thinking about. This may mean improving the gameplay, adding interface elements, adding relevant sound and art direction, etc. 
 
