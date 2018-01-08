@@ -33,7 +33,7 @@
 - GitHub:
 - Instagram:
 
-## Timothy Thomasson
+## Alexander Kozina
 - Process Journal: https://github.com/Kozibear/CART-415/blob/master/CART-Process-Journal.md
 - Web (My Portfolio): https://alexander-kozina.squarespace.com
 - GitHub: https://github.com/Kozibear
