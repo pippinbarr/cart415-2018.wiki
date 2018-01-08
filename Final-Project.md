@@ -1,3 +1,4 @@
 - Release a version of the project on [itch.io](http://www.itch.io/)
+- [[Press Kit]]
 - [[Process Journal]]
 - [[Final Presentation]]
