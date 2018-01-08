@@ -70,7 +70,7 @@ __Due__: _End of course_ as part of the [[Final Project]]
 
 As with all prototypes in this course, you must keep a process journal that details your design and implementation process. 
 
-A __minimum of five process journal entries__ for this project are required.
+A __minimum of _six_ process journal entries__ for this project are required.
 
 All members of a team should write _separate_ process journals.
 
