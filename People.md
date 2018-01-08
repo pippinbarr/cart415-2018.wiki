@@ -26,3 +26,5 @@
 - Web: http://euphoniousphantasm.tumblr.com
 - Instagram: http://www.instagram.com/euphonia.exe
 - GitHub: https://github.com/pandoraalcorn
+
+## Timothy Thomasson
