@@ -72,7 +72,7 @@ For next week:
 
 ---
 
-# "Reading" week - [[[Sound]] III
+# "Reading" week - [[Sound]] III
 
 - [[Sound Project]] continues, completed prototype is due next week
 - Share prototype progress with class via email for playtesting and discussion as desired
