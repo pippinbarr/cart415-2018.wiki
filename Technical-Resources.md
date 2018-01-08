@@ -1,4 +1,4 @@
-This is a place to list generally excellent resources for learning Unity, figuring out how to do neat stuff, and so forth.
+This is a place to list generally excellent resources for learning Unity, figuring out how to do neat stuff, and so forth. __Please contribute!__
 
 # Tutorials
 
