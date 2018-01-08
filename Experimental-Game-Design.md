@@ -30,3 +30,6 @@ A tentative manifesto. Let's try to edit this over the course?
 - Use the experimental approach to learn about and create a form of gameplay that _specifically interests you_
 - Use _your specific knowledge and technical skills_ to focus the experimental approach in an area fitting your strengths and personality
 
+## And finally, a word from Georg Wilhelm Friedrich Hegel (1770-1831)
+
+> Ever since the sun has stood in the heavens, and the planets revolved around it, never have we known man to walk on his head, that is, to base himself on the Idea and to build the world in accordance with it.
