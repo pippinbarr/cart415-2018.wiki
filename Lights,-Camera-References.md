@@ -1,4 +1,4 @@
-## Generally Relevant Tutorials and Documentation (anyone can add here)
+## Lights- and Camera-Relevant Tutorials and Documentation (anyone can add here)
 - [How to Make a Split-Screen Game in 5 Minutes](https://learnunitynow.com/2015/11/15/splitscreen/)
 - [Unity 5 Lighting Cookbook](http://www.edy.es/dev/docs/unity-5-lighting-cookbook/)
 - [Getting A Web Cam to Play on UI Texture Image](https://answers.unity.com/questions/909967/getting-a-web-cam-to-play-on-ui-texture-image.html)
