@@ -11,7 +11,7 @@
 For next week:
 - __Complete the TANKS! tutorial by next class__
 - __Optional challenge__: come up with an intervention into the finished TANKS! game
-- Start thinking about __lighting and cameras__ in games and in Unity (consider the [[Lights, Camera References]] if you want some provocation)
+- __Start thinking about lighting and cameras__ in games and in Unity (consider the [[Lights, Camera References]] if you want some provocation, notice them in the TANKS! tutorial)
 
 ---
 
