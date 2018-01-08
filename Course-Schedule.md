@@ -1,6 +1,6 @@
 ---
 
-# Week 01 - Experimental Game Design
+# Week 01 - 8 January 2017 - Experimental Game Design
 
 - Reviewing the [[Course Outline]]
 - Reviewing the [[Course Schedule]] (this is it)
@@ -15,7 +15,7 @@ For next week:
 
 ---
 
-# Week 02 - [[Lights, Camera]] I
+# Week 02 - 15 January 2018 - [[Lights, Camera]] I
 
 - Playtesting of any _invervention versions of TANKS!_
 - Class discussion of the TANKS! tutorial (including interventions)
@@ -30,7 +30,7 @@ For next week:
 
 ---
 
-# Week 03 - [[Lights, Camera]] II
+# Week 03 - 22 January 2018 - [[Lights, Camera]] II
 
 - Playtesting and class discussion of rough [[Lights, Camera Project]] prototypes
 - Students lead further discussion of lighting and cameras (see [[Lights, Camera References]])
@@ -42,7 +42,7 @@ For next week:
 
 ---
 
-# Week 04 - [[Lights, Camera]] III
+# Week 04 - 29 January 2018 - [[Lights, Camera]] III
 
 - Playtesting and class discussion of any new prototypes or progress people have to show
 - [[Lights, Camera Project]] continues, completed prototype is due next week
@@ -54,7 +54,7 @@ For next week:
 
 ---
 
-# Week 05 - [[Sound]] I
+# Week 05 - 5 February 2018 - [[Sound]] I
 
 - Playtesting and class discussion of completed [[Lights, Camera Project]] prototypes
 - Pippin leads discussion of sound (see [[Sound References]])
@@ -63,7 +63,7 @@ For next week:
 
 ---
 
-# Week 06 - [[Sound]] II
+# Week 06 - 12 February 2018 - [[Sound]] II
 
 - Playtesting and class discussion of rough [[Sound Project]] prototypes
 - Students lead discussion of sound (see [[Sound References]])
@@ -72,14 +72,14 @@ For next week:
 
 ---
 
-# "Reading" week - [[Sound]] III
+# "Reading" week - 19 February 2018 - [[Sound]] III
 
 - [[Sound Project]] continues, completed prototype is due next week
 - Share prototype progress with class via email for playtesting and discussion as desired
 
 ---
 
-# Week 07 - [[3D Objects]] I
+# Week 07 - 26 February 2018 - [[3D Objects]] I
 
 - Playtesting and class discussion of completed [[Sound Project]] prototypes
 - Pippin leads discussion of 3D Objects (see [[3D Objects References]])
@@ -88,7 +88,7 @@ For next week:
 
 ---
 
-# Week 08 - [[3D Objects]] II
+# Week 08 - 5 March 2018 - [[3D Objects]] II
 
 - Playtesting and class discussion of rough [[3D Objects Project]] prototypes
 - Students lead discussion of 3D Objects (see [[3D Objects References]])
@@ -97,7 +97,7 @@ For next week:
 
 ---
 
-# Week 09 - [[3D Objects]] III
+# Week 09 - 12 March 2018 - [[3D Objects]] III
 
 - Playtesting and class discussion of any new prototypes or progress people have to show
 - [[3D Objects Project]] continues, completed prototype is due next week
@@ -105,29 +105,36 @@ For next week:
 
 ---
 
-# Week 10 - [[Final Project]] I
+# Week 10 - 19 March 2018 - [[Final Project]] I
 
+- __Pippin at GDC 2018__
 - Playtesting and class discussion of completed [[3D Objects Project]] prototypes
-- Discussion of [[Final Project]]
+  - _This will likely be moved to next week_
+- [[Final Project]] is officially assigned
+  - _Discussion of [[Final Project]] with Pippin over email or in person next week
 - Studio time
 
 ---
 
-# Week 11 - [[Final Project]] II
+# Week 11 - 26 March 2018 - [[Final Project]] II
 
 - Playtesting and class discussion of any available [[Final Project]] prototypes
 - Studio time
 
 ---
 
-# Week 12 - [[Final Project]] III
+# Easter Monday - 2 April 2018
+
+---
+
+# Week 12 - 9 April 2018 - [[Final Project]] III
 
 - Playtesting and class discussion of any [[Final Project]] prototypes
 - Studio time
 
 ---
 
-# Week 13 - Final Presentations
+# Week 13 - 16 April 2018 - Final Presentations
 
 - Presentations and discussion of [[Final Project]] work
 - Playtesting of [[Final Project]] prototypes
