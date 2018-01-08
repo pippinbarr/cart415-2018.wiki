@@ -15,7 +15,11 @@ You can keep your process journal using any tool you wish so long as it is _publ
 
 ## Guidelines
 
-Aim to have at least one entry into the journal for every session you work on the prototype (if not more). One useful model is to write about design decisions and implementation details every time you commit your work to a Git repository if you're using one. 
+__During concepting/design__: Write an entry in which you lay out your plans, ideas, inspirations for the prototypes you are thinking about (this might be done after a session of playing around with the base TANKS! tutorial, for example).
+
+__During development__: Aim to have at least one entry into the journal for every session you work on the prototype (if not more). One useful model is to write about design decisions and implementation details every time you commit your work to a Git repository if you're using one, or simply every time you add a significant element to your project. You can then write about _why_ you added that element and _how_ you did it, for example.
+
+__After the prototype is done__: Write down your thoughts about how the prototype turned out, compare the result with your thoughts at the beginning of the process, reflect on what you learned in the process, write about what you would do differently, think about where you want to take the prototype next, or new ideas it has triggered.
 
 Process journal entries can function like a diary and do not need to be formally written in essay form. They must, however, be reflective and intelligent writing about your design and implementation work, especially in terms of thinking about the topic of the project (Lights, Camera) in relation to the base game (_TANKS!_), the Unity engine, and game design in general.
 
