@@ -28,3 +28,7 @@
 - GitHub: https://github.com/pandoraalcorn
 
 ## Timothy Thomasson
+- Process Journal:
+- Web:
+- GitHub:
+- Instagram:
