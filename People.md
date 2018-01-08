@@ -12,7 +12,7 @@
 - [GitHub](https://github.com/saboudreault)
 - [Twitter](http://www.twitter.com/saboudre)
 
-## [[Joshua Murphy]]
+## Joshua Murphy
 - Process Journal: https://github.com/jcfmurphy/CART415/README.md
 - Web: http://jcfmurphy.wixsite.com/bubbletank
 - GitHub: https://github.com/jcfmurphy
