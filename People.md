@@ -8,9 +8,9 @@
 
 ## Simon-Albert Boudreault
 - [Process Journal](https://github.com/saboudreault/CART457/blob/master/_journal/journal.md)
-- [Web](http://www.saboudreault.ca)
-- [GitHub](https://github.com/saboudreault)
 - [Twitter](http://www.twitter.com/saboudre)
+- [GitHub](https://github.com/saboudreault)
+- [Web](http://www.saboudreault.ca)
 
 ## Joshua Murphy
 - Process Journal: https://github.com/jcfmurphy/CART415/README.md
