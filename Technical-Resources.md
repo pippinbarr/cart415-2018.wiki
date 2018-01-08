@@ -8,6 +8,8 @@ This is a place to list generally excellent resources for learning Unity, figuri
   - Some excellent project-based tutorials here, leads up to some quite complex stuff
 - [Ray Wenderlich | Unity](https://www.raywenderlich.com/category/unity)
   - Solid set of project-based tutorials
+- [Video Tutorial on How to use GitHub with Unity](https://www.youtube.com/watch?v=qpXxcvS-g3g)
+  - Straightforward and as the title says.
 
 # Documentation
 
