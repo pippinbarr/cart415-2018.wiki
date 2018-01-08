@@ -1,5 +1,6 @@
 __Assigned__: Monday, 15 January 2018  
 __Rough prototype due__: in class, Monday, 22 January 2018  
+__References due__: in class, Monday, 22 January 2018  
 __Full prototype due__: in class, Monday, 5 February 2018
 
 __Components of this project__:
