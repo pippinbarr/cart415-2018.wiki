@@ -34,12 +34,27 @@ For next week:
 
 - Playtesting and class discussion of rough [[Lights, Camera Project]] prototypes
 - Students lead further discussion of lighting and cameras (see [[Lights, Camera References]])
-- [[Lights, Camera Project]] continues, completed prototype is due next week
+- [[Lights, Camera Project]] continues, completed prototype is due in two weeks
 - Studio time
+
+For next week:
+- Work on the [[Lights, Camera Project]], aim to have something playtestable for class
 
 ---
 
-# Week 04 - [[Sound]] I
+# Week 04 - [[Lights, Camera]] III
+
+- Playtesting and class discussion of any new prototypes or progress people have to show
+- [[Lights, Camera Project]] continues, completed prototype is due next week
+- Studio time
+
+For next week:
+- Complete the [[Lights, Camera Project]] Full Prototype
+- Think about sound (see [[Sound References]] for some ideas)
+
+---
+
+# Week 05 - [[Sound]] I
 
 - Playtesting and class discussion of completed [[Lights, Camera Project]] prototypes
 - Pippin leads discussion of sound (see [[Sound References]])
@@ -48,83 +63,74 @@ For next week:
 
 ---
 
-# Week 05 - [[Sound]] II
+# Week 06 - [[Sound]] II
 
 - Playtesting and class discussion of rough [[Sound Project]] prototypes
 - Students lead discussion of sound (see [[Sound References]])
-- The [[Sound Project]] continues, completed prototype due next week
+- The [[Sound Project]] continues, completed prototype due in two weeks
 - Studio time
 
---- 
+---
 
-# Week 06 - [[3D Objects]] I
+# "Reading" week - [[[Sound]] III
+
+- [[Sound Project]] continues, completed prototype is due next week
+- Share prototype progress with class via email for playtesting and discussion as desired
+
+---
+
+# Week 07 - [[3D Objects]] I
 
 - Playtesting and class discussion of completed [[Sound Project]] prototypes
 - Pippin leads discussion of 3D Objects (see [[3D Objects References]])
-- The [[3D Objects Project]] is assigned, rough prototype due after the "reading" week
+- The [[3D Objects Project]] is assigned, rough prototype due next week
 - Studio time
 
 ---
 
-# "Reading" Week
-
----
-
-# Week 07 - [[3D Objects]] II
+# Week 08 - [[3D Objects]] II
 
 - Playtesting and class discussion of rough [[3D Objects Project]] prototypes
 - Students lead discussion of 3D Objects (see [[3D Objects References]])
-- The [[3D Objects Project]] continues, completed prototype due next week
+- The [[3D Objects Project]] continues, completed prototype due in two weeks
 - Studio time
 
 ---
 
-# Week 08 - [[Interface]] I
+# Week 09 - [[3D Objects]] III
 
-- Playtesting and class discussion of completed [[3D Objects Project]] prototypes
-- Pippin leads discussion of interfaces (see [[Interface References]])
-- The [[Interface Project]] is assigned, rough prototype due after the "reading" week
-- Studio time
-
----
-
-# Week 09 - [[Interface]] II
-
-- Playtesting and class discussion of rough [[Interface Project]] prototypes
-- Students lead discussion of Interface (see [[Interface References]])
-- The [[Interface Project]] continues, completed prototype due next week
+- Playtesting and class discussion of any new prototypes or progress people have to show
+- [[3D Objects Project]] continues, completed prototype is due next week
 - Studio time
 
 ---
 
 # Week 10 - [[Final Project]] I
 
-- Playtesting and class discussion of completed [[Interface Project]] prototypes
-- The [[Final Project]] is assigned
+- Playtesting and class discussion of completed [[3D Objects Project]] prototypes
+- Discussion of [[Final Project]]
 - Studio time
 
 ---
 
 # Week 11 - [[Final Project]] II
 
-- Playtesting and class discussion of any work ready for feedback
-- The [[Final Project]] continues
+- Playtesting and class discussion of any available [[Final Project]] prototypes
 - Studio time
 
 ---
 
 # Week 12 - [[Final Project]] III
 
-- Playtesting and class discussion of any work ready for feedback
-- The [[Final Project]] continues
+- Playtesting and class discussion of any [[Final Project]] prototypes
 - Studio time
 
 ---
 
 # Week 13 - Final Presentations
 
-- Playtesting of [[Final Project]] prototypes
 - Presentations and discussion of [[Final Project]] work
+- Playtesting of [[Final Project]] prototypes
 - Game over, you win!
 
 ---
