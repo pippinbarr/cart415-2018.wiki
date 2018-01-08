@@ -10,6 +10,7 @@
 - Pippin is working on [TANKS!ES](https://github.com/pippinbarr/tankses) in parallel with this course
 
 For next week:
+- __Add yourself to the [[People]] page__ following the template
 - __Complete the TANKS! tutorial by next class__
 - __Optional challenge__: come up with an intervention into the finished TANKS! game
 - __Start thinking about lighting and cameras__ in games and in Unity (consider the [[Lights, Camera References]] if you want some provocation, notice them in the TANKS! tutorial)
