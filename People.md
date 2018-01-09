@@ -23,7 +23,7 @@
 
 ## Pandora Alcorn
 - Process Journal: https://github.com/pandoraalcorn/cart415/blob/master/processJournal.md
-- Web: http://euphoniousphantasm.tumblr.com
+- Web: http://euphonia-exe.tumblr.com
 - Instagram: http://www.instagram.com/euphonia.exe
 - GitHub: https://github.com/pandoraalcorn
 
