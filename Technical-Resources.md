@@ -17,3 +17,7 @@ This is a place to list generally excellent resources for learning Unity, figuri
   - RTFM? Reading the manual is an _amazing_ way to see what Unity is capable of (a little dry, yes, but amazing)
 - [Unity | Scripting Reference](https://docs.unity3d.com/ScriptReference/)
   - The Unity API in all its glory
+
+# Fixes for Unity Issues
+
+[TANKS! Tutorial Particle Issue]
