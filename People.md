@@ -38,3 +38,10 @@
 - Web (My Portfolio): https://alexander-kozina.squarespace.com
 - GitHub: https://github.com/Kozibear
 - Twitter: https://twitter.com/AlexKozina
+
+## Janos Bocsi
+- Process Journal: https://drive.google.com/open?id=1Gcg2C71QQZ7nTXMXL9a7zbmRckH8-fJO
+- Web: https://janosbocsi.wixsite.com/portfolio
+- GitHub: https://github.com/JanosBocsi
+- Twitter: https://twitter.com/Enzomniak
+- Youtube: https://www.youtube.com/channel/UCIwK46v2tKXO_OJtfYEez1g
