@@ -51,3 +51,9 @@
 - Web: http://www.charlesdoucet.com
 - GitHub: https://github.com/charlesDouc
 - Instagram: https://www.instagram.com/charlesdouc/
+
+## Sam Bourgault
+- Process Journal: https://github.com/sambourgault/cart415/blob/master/README.md
+- GitHub: https://github.com/sambourgault/cart415
+- Web: http://sambourgault.com
+- Instagram: https://www.instagram.com/farwest1138/
