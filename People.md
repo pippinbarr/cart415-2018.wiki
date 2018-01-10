@@ -62,3 +62,6 @@
 - Process Journal: https://github.com/mechabecca94/Tanks-Tutorial/blob/master/README.md
 - GitHub: https://github.com/mechabecca94/Tanks-Tutorial
 - Web: http://rebeccagoodine.com
+
+## Roberto Gutierrez
+- Process Journal: https://github.com/RemiJu/Process_Journal/blob/master/README.md
