@@ -59,6 +59,6 @@
 - Instagram: https://www.instagram.com/farwest1138/
 
 ## Rebecca Goodine
-- Process Journal: 
-- GitHub: 
+- Process Journal: https://github.com/mechabecca94/Tanks-Tutorial/blob/master/README.md
+- GitHub: https://github.com/mechabecca94/Tanks-Tutorial
 - Web: http://rebeccagoodine.com
