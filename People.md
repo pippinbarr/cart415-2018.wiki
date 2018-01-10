@@ -65,3 +65,4 @@
 
 ## Roberto Gutierrez
 - Process Journal: https://github.com/RemiJu/Process_Journal/blob/master/README.md
+- GitHub: https://github.com/RemiJu/GameStudio
