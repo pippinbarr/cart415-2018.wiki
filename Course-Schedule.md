@@ -1,6 +1,6 @@
 ---
 
-# Week 01 - 8 January 2017 - Experimental Game Design
+# ~~Week 01 - 8 January 2017 - Experimental Game Design~~
 
 - Reviewing the [[Course Outline]]
 - Reviewing the [[Course Schedule]] (this is it)
