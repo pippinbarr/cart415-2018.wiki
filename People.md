@@ -57,3 +57,8 @@
 - GitHub: https://github.com/sambourgault/cart415
 - Web: http://sambourgault.com
 - Instagram: https://www.instagram.com/farwest1138/
+
+## Rebecca Goodine
+- Process Journal: 
+- GitHub: 
+- Web: http://rebeccagoodine.com
