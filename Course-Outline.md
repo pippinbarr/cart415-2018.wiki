@@ -20,7 +20,7 @@ Office hours: ???
 
 ## Description
 
-Videogames are important. 
+Videogames are important. In order to better understand what videogames are and what they can do, we need to take them seriously both as experimental objects and as experimental instruments. In this course we address these key questions through an extended examination of the videogame as an experimental playground for design, with an especial focus on the close relationships between design, technology, and experience.
 
 
 ## Learning Objectives
