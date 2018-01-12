@@ -66,3 +66,7 @@
 ## Roberto Gutierrez
 - Process Journal: https://github.com/RemiJu/Process_Journal/blob/master/README.md
 - GitHub: https://github.com/RemiJu/GameStudio
+
+## Steven Sych
+- Process Journal: https://docs.google.com/document/d/1b0V2rvWkMa1Ggg4HeK6_lpuqWVRPEf9CMDRS45LA0Eo/edit?usp=sharing
+- Web: https://steven-sych.squarespace.com/
