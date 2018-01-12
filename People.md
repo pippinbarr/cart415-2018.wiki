@@ -34,7 +34,7 @@
 - Instagram:
 
 ## Alexander Kozina
-- Process Journal: https://github.com/Kozibear/CART-415/blob/master/CART-Process-Journal.md
+- Process Journal: https://alexanderkozinacart415.wordpress.com/
 - Web (My Portfolio): https://alexander-kozina.squarespace.com
 - GitHub: https://github.com/Kozibear
 - Twitter: https://twitter.com/AlexKozina
