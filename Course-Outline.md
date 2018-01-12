@@ -32,10 +32,6 @@ After completing this course, students should be able to:
 * Explain their design thinking and outcomes with reference to the technology itself, diverse videogame examples, other media, and theory and other forms of relevant literature
 
 
-## Course Philosophy
-
-lorem ipsum
-
 ## Key activities
 
 ### Conceptual discussion
