@@ -70,3 +70,7 @@
 ## Steven Sych
 - Process Journal: https://docs.google.com/document/d/1b0V2rvWkMa1Ggg4HeK6_lpuqWVRPEf9CMDRS45LA0Eo/edit?usp=sharing
 - Web: https://steven-sych.squarespace.com/
+
+## Kyle Gapulan
+- Process Journal: https://docs.google.com/document/d/17e-25ZLBiWMd90uTaavutEeTYZBa3MquM-3d7EKn4no/edit?usp=sharing
+- GitHub: https://github.com/kgapula/cart415
