@@ -19,9 +19,7 @@ For next week:
 
 # Week 02 - 15 January 2018 - [[Lights, Camera]] I
 
-- Playtesting of any _intervention versions of TANKS!_
-- Class discussion of the TANKS! tutorial (including interventions)
-- Pippin leads discussion of lighting and cameras (see [[Lights, Camera References]])
+- [[Week 02 Schedule]]
 - The [[Lights, Camera Project]] is assigned, rough prototype due next week
 - Studio time
 
