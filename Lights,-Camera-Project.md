@@ -29,7 +29,7 @@ Go to the [[Lights, Camera References]] page on this wiki and add your name as a
 
 Your references cannot all be videogames.
 
-Videogame references must include a video or screenshots that allow the game to be shown to the class without playing it (although playing it for the class is acceptable if you can arrange this and it is important to the points you want to make)
+Videogame references must include a link to video or screenshots that allow the game to be shown to the class without playing it (although playing it for the class is acceptable if you can arrange this and it is important to the points you want to make)
 
 No duplicate references allowed on the page unless you have a radically different understanding of the reference and want to write about that.
 
