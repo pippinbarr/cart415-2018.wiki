@@ -1,4 +1,4 @@
-The Process Journal is intended to keep a record of your insights into the design and implementation of each of the four prototyping projects as well as the final project collecting them into a finished game.
+The Process Journal is intended to keep a record of your insights into the design and implementation of each of the three prototyping projects as well as the final project collecting them into a finished game.
 
 Make sure you link to your Process Journal on the [[People]] page.
 
