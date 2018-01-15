@@ -98,3 +98,7 @@
 ## Anthony Dupont
 - Process Journal: Coming Winter 2018
 - GitHub: https://github.com/antho247
+
+## Fadel Ragheb
+- Process Journal : http://fadelcart345.blogspot.ca/2018/01/cart-415-game-studio-1-blog.html
+- Github : https://github.com/fadelzz3454
