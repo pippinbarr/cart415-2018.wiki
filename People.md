@@ -88,3 +88,9 @@
 ## Dougy Hérard
 ¡Under construction!
 - GitHub: https://github.com/dougher/cart415
+
+## Geoff Merson
+- Process Journal: n/a yet
+- CART 415 repository/homepage: https://github.com/pvasile/CART415
+- GitHub: https://github.com/pvasile/
+- Twitter: https://twitter.com/pvasile
