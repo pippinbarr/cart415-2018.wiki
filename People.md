@@ -28,9 +28,9 @@
 - GitHub: https://github.com/pandoraalcorn
 
 ## Timothy Thomasson
-- Process Journal:
-- Web:
-- GitHub:
+- Process Journal: http://timothythomasson.com/CART415/
+- Web: http://timothythomasson.com/
+- GitHub: https://github.com/TimothyThomasson
 - Instagram:
 
 ## Alexander Kozina
