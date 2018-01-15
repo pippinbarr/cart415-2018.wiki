@@ -25,6 +25,7 @@ For next week:
 
 For next week:
 - Complete the [[Lights, Camera Project]] Rough Prototype
+- Submit on the [[Lights, Camera Rough Prototype]] page
 - Contribute your references to the [[Lights, Camera References]] page
 - Be ready to help lead and shape the discussion according to your references
 
