@@ -9,7 +9,6 @@ __Team__: Jane Doe, John Doe, Jennifer Doe
 
 ## Description of game
 Lorem ipsum.
-Submit your game using the following template:
 
 ## Build(s)
 - Mac build (mandatory): http://provide.a/link/to/your/mac/build
