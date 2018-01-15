@@ -76,7 +76,7 @@
 - GitHub: https://github.com/kgapula/cart415
 
 ## Vito Lapolla
-- Process Journal: vit.ooo/415
+- Process Journal: http://vito.ooo/415
 - GitHub: https://github.com/vitolapolla/cart415
 
 ## Dougy Hérard
