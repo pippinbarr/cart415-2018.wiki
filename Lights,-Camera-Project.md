@@ -37,7 +37,7 @@ All members of a team should write _separate_ reference sections.
 
 __Due__: _Playable for class_ on 22 January 2018
 
-Create one or more rough prototypes of one ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype(s) should be enough for everyone in the class to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve. The prototype(s) don't need to be polished.
+Create one or more rough prototypes of one ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype(s) should be enough to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve. The prototype(s) don't need to be polished.
 
 Rough prototypes will be graded:
 - __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
