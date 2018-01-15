@@ -52,3 +52,8 @@ _Works with the idea of the camera specifically in the context of dick pics and 
 
 _Visual effect / Camera technique done by moving the camera physically forward and zooming outward (or visa versa). Creates a strange surrealistic separation of a moving background and contrasted foreground. Used in films like Vertigo, Goodfellas, Jaws, La Haine -- all to different degrees and for different purposes. (Jaws very fast compared to slow build up of effect in Goodfellas). I think this effect can be achieved in Unity: https://docs.unity3d.com/Manual/DollyZoom.html_
 
+- _[“The Mirror” (1975) -- Andrei Tarkovsky](https://www.youtube.com/watch?v=PBZsj8FPSbo)_
+
+_Using the reflection in a mirror to transitions scenes / time / place -- fortifies the films passive dreamlike ethos. An example of light (reflections), and camera movement to create a very smooth interesting edit or cut._
+
+
