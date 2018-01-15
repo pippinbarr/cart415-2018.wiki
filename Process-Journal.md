@@ -23,7 +23,11 @@ __After the prototype is done__: Write down your thoughts about how the prototyp
 
 Process journal entries can function like a diary and do not need to be formally written in essay form. They must, however, be reflective and intelligent writing about your design and implementation work, especially in terms of thinking about the topic of the project (Lights, Camera) in relation to the base game (_TANKS!_), the Unity engine, and game design in general.
 
-You can use [Pippin's TANKS!ES Process Documentation](https://github.com/pippinbarr/tankses/wiki) as a reference, but clearly you don't have to write that much!
+You can use Pippin's process journals from past (and current) projects as a reference, but clearly you don't have to write as much as he does:
+
+- TANKS!ES: https://github.com/pippinbarr/tankses/wiki
+- Sibilant Snakelikes: https://github.com/pippinbarr/sibilant-snakelikes/blob/master/process/README.md
+- It is as if you were doing work: https://github.com/pippinbarr/itisasifyouweredoingwork/blob/master/process/README.md
 
 ## Grading
 
