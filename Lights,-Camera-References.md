@@ -54,7 +54,7 @@ _Visual effect / Camera technique done by moving the camera physically forward a
 
 - _[“The Mirror” (1975) -- Andrei Tarkovsky](https://www.youtube.com/watch?v=PBZsj8FPSbo)_
 
-_Using the reflection in a mirror to transitions scenes / time / place -- fortifies the films passive dreamlike ethos. An example of light (reflections), and camera movement to create a very smooth interesting edit or cut._
+_Using the reflection in a mirror to transition scene / time / place -- fortifies the films passive dreamlike ethos. An example of light (reflections), and camera movement to create a very smooth interesting edit or cut._
 
 - _[“Taxi Driver” (1976) -- Martin Scorsese](https://www.youtube.com/watch?v=8bukPGph2ec)_ 
 
