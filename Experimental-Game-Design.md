@@ -22,7 +22,7 @@ A tentative manifesto. Let's try to edit this over the course?
 
 ## Experimental comes in _many experiential flavours_
 
-- Experimental game design is an _approach_ and _philosophy_, not a specific _genre_ of games_
+- Experimental game design is an _approach_ and _philosophy_, not a specific _genre_ of games
 - It can yield work that is _fun, artistic, political, disturbing, commercial, obtuse, and much more besides..._
 
 ## It is _your experiment_
