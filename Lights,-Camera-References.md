@@ -56,4 +56,17 @@ _Visual effect / Camera technique done by moving the camera physically forward a
 
 _Using the reflection in a mirror to transitions scenes / time / place -- fortifies the films passive dreamlike ethos. An example of light (reflections), and camera movement to create a very smooth interesting edit or cut._
 
+- _[“Taxi Driver” (1976) -- Martin Scorsese](https://www.youtube.com/watch?v=8bukPGph2ec)_ 
+
+_The camera in this scene breaks established filmic conventions of focusing on a subject -- & the camera itself seems to develop a mind of its own. The camera’s deliberate self directed movement momentarily brings us out of the films diegesis and subtly breaks the ‘fourth wall’. Here the camera gets a personality--almost as if its reacting (cringing) to the events on screen and can't look at the painful conversation unfolding over the phone._ 
+
+- _[“Aguirre The Wrath of God” (1972) -- Werner Herzog](https://www.youtube.com/watch?v=4dbBur_bSUE)_
+
+_Camera in one take captures both long, mid, and close up frames of the same scene._
+
+
+- _["Son of Saul" (2015) -- László Nemes](https://vimeo.com/153352683)_
+
+_Film composed of long takes where the frame is always focused on the protagonist's upper third--often angled towards his face. Creates a very unconventional viewing experience that takes a while to get used to when viewing the film--purposefully forces viewers to feel uncomfortable as the camera will not focus always on what the viewer wants to see in the scene._
+
 
