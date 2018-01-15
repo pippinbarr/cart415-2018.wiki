@@ -9,7 +9,7 @@
 # Editing
   - in the [Odessa Steps sequence](https://www.youtube.com/watch?v=Ps-v-kZzfec) of _Battleship Potemkin_
   - in [Un Bout de Souffle](https://www.youtube.com/watch?v=1KUVwKp6MDI)
-  - in [30 Flights of Loving](https://www.youtube.com/watch?v=d0dCRb8PEeY)
+  - in [30 Flights of Loving](https://youtu.be/d0dCRb8PEeY?t=149)
 
 # Multiple cameras
   - in [Unmanned](http://unmanned.molleindustria.org/)
