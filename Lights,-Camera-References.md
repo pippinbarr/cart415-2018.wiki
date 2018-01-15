@@ -67,6 +67,6 @@ _Camera in one take captures both long, mid, and close up frames of the same sce
 
 - _["Son of Saul" (2015) -- László Nemes](https://vimeo.com/153352683)_
 
-_Film composed of long takes where the frame is always focused on the protagonist's upper third--often angled towards his face. Creates a very unconventional viewing experience that takes a while to get used to when viewing the film--purposefully forces viewers to feel uncomfortable as the camera will not focus always on what the viewer wants to see in the scene._
+_Film composed of long takes where the frame is always focused on the protagonist's upper third--often angled towards his face. Creates a very unconventional viewing experience that takes a while to get used to when viewing the film--purposefully forces viewers to feel uncomfortable as the camera will not focus always on what the viewer wants to see in the scene. Experimental camera that does not adhere to the standard grammar of cinema_
 
 
