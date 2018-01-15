@@ -89,7 +89,7 @@
 ¡Under construction!
 - GitHub: https://github.com/dougher/cart415
 
-## Geoff Merson
+## Patrick Vasile
 - Process Journal: n/a yet
 - CART 415 repository/homepage: https://github.com/pvasile/CART415
 - GitHub: https://github.com/pvasile/
