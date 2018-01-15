@@ -75,6 +75,10 @@
 - Process Journal: https://docs.google.com/document/d/17e-25ZLBiWMd90uTaavutEeTYZBa3MquM-3d7EKn4no/edit?usp=sharing
 - GitHub: https://github.com/kgapula/cart415
 
+## Vito Lapolla
+- Process Journal: vit.ooo/415
+- GitHub: https://github.com/vitolapolla/cart415
+
 ## Dougy Hérard
 ¡Under construction!
 - GitHub: https://github.com/dougher/cart415
