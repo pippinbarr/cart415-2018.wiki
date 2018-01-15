@@ -94,3 +94,7 @@
 - CART 415 repository/homepage: https://github.com/pvasile/CART415
 - GitHub: https://github.com/pvasile/
 - Twitter: https://twitter.com/patrick_vasile
+
+## Anthony Dupont
+- Process Journal: Coming Winter 2018
+- GitHub: https://github.com/antho247
