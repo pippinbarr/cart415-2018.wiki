@@ -79,6 +79,12 @@
 - Process Journal: http://vit.ooo/415
 - GitHub: https://github.com/vitolapolla/cart415
 
+## Geoff Merson
+- Process Journal: Coming Winter 2018
+- CART 415 repository/homepage: https://github.com/GroffWolfman/cart415
+- GitHub: https://github.com/GroffWolfman/
+- Twitter: https://twitter.com/gmers
+
 ## Dougy Hérard
 ¡Under construction!
 - GitHub: https://github.com/dougher/cart415
