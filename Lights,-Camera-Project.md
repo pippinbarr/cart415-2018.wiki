@@ -52,9 +52,9 @@ See the [[Process Journal]] page for more information about the journal form its
 
 __Due__: _Playable for class_ on 22 January 2018
 
-Create one or more rough prototypes of one ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype(s) should be enough to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve. The prototype(s) don't need to be polished.
+__Brief__: Create one or more rough prototypes of one ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype(s) should be enough to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve. The prototype(s) don't need to be polished.
 
-You must provide screenshot and a link to a Mac build of your rough prototype on the [[Lights, Camera Rough Prototype]] page.
+__Submission__: You must provide screenshot and a link to a Mac build of your rough prototype on the [[Lights, Camera Rough Prototype]] page.
 
 Rough prototypes will be graded:
 - __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
@@ -68,11 +68,11 @@ Rough prototypes will be graded:
 
 __Due__: _Playable for class_ on 5 February 2018
 
-Work with __one__ of your rough prototypes to polish it enough to better convey the ideas about lighting and cameras you're thinking about. This may mean improving the gameplay, adding interface elements, adding relevant sound and art direction, etc. 
+__Brief__: Work with __one__ of your rough prototypes to polish it enough to better convey the ideas about lighting and cameras you're thinking about. This may mean improving the gameplay, adding interface elements, adding relevant sound and art direction, etc. 
 
 The resulting prototype should be "self-explanatory" in the sense that the innovative aspect of lights/camera is experienced directly by the player and coherent and recognisable without explanation. (Although obviously you should be able to speak intelligently about your design process and decisions.)
 
-You must provide screenshot and a link to a Mac build of your prototype on the [[Lights, Camera Full Prototype]] page.
+__Submission__: You must provide screenshot and a link to a Mac build of your prototype on the [[Lights, Camera Full Prototype]] page.
 
 Full prototypes will graded:
 - __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
