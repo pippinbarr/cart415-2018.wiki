@@ -72,7 +72,7 @@ __Brief__: Work with __one__ of your rough prototypes to polish it enough to bet
 
 The resulting prototype should be "self-explanatory" in the sense that the innovative aspect of lights/camera is experienced directly by the player and coherent and recognisable without explanation. (Although obviously you should be able to speak intelligently about your design process and decisions.)
 
-__Submission__: You must provide screenshot and a link to a Mac build of your prototype on the [[Lights, Camera Full Prototype]] page. You will present your prototype in class for a playtesting session (this can be in editor if necessary).
+__Submission__: You must provide screenshot and a link to a Mac build of your prototype on the [[Lights, Camera Full Prototype]] page by 11:59PM on the due date. You will present your prototype in class for a playtesting session (this can be in editor if necessary).
 
 Full prototypes will graded:
 - __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
