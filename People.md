@@ -47,7 +47,7 @@
 - Youtube: https://www.youtube.com/channel/UCIwK46v2tKXO_OJtfYEez1g
 
 ## Charles Doucet
-- Process Journal: https://github.com/charlesDouc/CART-415/blob/master/Process-Journal.md
+- Process Journal: https://github.com/charlesDouc/CART-415/wiki
 - Web: http://www.charlesdoucet.com
 - GitHub: https://github.com/charlesDouc
 - Instagram: https://www.instagram.com/charlesdouc/
