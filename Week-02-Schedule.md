@@ -18,6 +18,7 @@
   - in [Storyteller](https://www.kongregate.com/games/danielben/storyteller)
 
 # Using a camera
+  - In [Funny Games](https://www.youtube.com/watch?v=MPbrXIgU55A)
   - in [I Wish I Were the Moon](https://www.kongregate.com/games/danielben/i-wish-i-were-the-moon)
 
 # Pippin's past games with lights/cameras
