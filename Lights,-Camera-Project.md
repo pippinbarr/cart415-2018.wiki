@@ -5,9 +5,9 @@ __Full prototype due__: in class, Monday, 5 February 2018
 
 __Components of this project__:
 - [References](#references) (2.5% of final grade)
+- [Process Journal](#process-journal) (cumulatively 20% of final grade over the whole course)
 - [Rough Prototype](#rough-prototype) (3% of final grade)
 - [Full Prototype](#full-prototype) (7% of final grade)
-- [Process Journal](#process-journal) (cumulatively 20% of final grade over the whole course)
 
 ## Brief
 
@@ -32,6 +32,19 @@ Your references cannot all be videogames.
 No duplicate references allowed on the page unless you have a radically different understanding of the reference and want to write about that.
 
 All members of a team should write _separate_ reference sections.
+
+## [[Process Journal]]
+
+__Due__: _End of course_ as part of the [[Final Project]]
+
+As with all prototypes in this course, you must keep a process journal that details your design and implementation process. 
+
+A __minimum of _six_ process journal entries__ for this project are required.
+
+All members of a team should write _separate_ process journals.
+
+See the [[Process Journal]] page for more information about the journal form itself.
+
 
 ## Rough prototype
 
@@ -62,19 +75,5 @@ Full prototypes will graded:
 - __Fail__ (F): prototype was not ready for the playtest, too broken to play, or so minimal that it displays a total lack of effort and imagination
 
 __Remember__ that you will have time during the [[Final Project]] to further polish your work to a releaseable state, so for this project focus only on polish/improvements that are key to conveying your core ideas.
-
-
-## [[Process Journal]]
-
-__Due__: _End of course_ as part of the [[Final Project]]
-
-As with all prototypes in this course, you must keep a process journal that details your design and implementation process. 
-
-A __minimum of _six_ process journal entries__ for this project are required.
-
-All members of a team should write _separate_ process journals.
-
-See the [[Process Journal]] page for more information about the journal form itself.
-
 
 
