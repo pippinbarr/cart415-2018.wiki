@@ -6,11 +6,6 @@
   - Anyone make variations already?
   - Note there is now a [TANKS! Unity Package with Pluggable AI](https://github.com/pippinbarr/cart415-2018/releases) available on this repository
 
-# Functional Lighting versus Expressive Lighting
-  - Robert Yang's [Lighting Design Theory for 3D Games](http://www.blog.radiator.debacle.us/2015/01/lighting-design-theory-for-3d-games.html)
-  - One breakdown of lighting properties in [Dynamic Lighting for Tension in Games](http://gamestudies.org/0701/articles/elnasr_niedenthal_knez_almeida_zupko)
-  - German Expressionism in [Nosferatu](https://www.youtube.com/watch?v=FC6jFoYm3xs)
-
 # Editing
   - in the [Odessa Steps sequence](https://www.youtube.com/watch?v=Ps-v-kZzfec) of _Battleship Potemkin_
   - in [Un Bout de Souffle](https://www.youtube.com/watch?v=1KUVwKp6MDI)
