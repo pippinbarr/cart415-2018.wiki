@@ -54,7 +54,7 @@ __Due__: _Playable for class_ on 22 January 2018
 
 __Brief__: Create one or more rough prototypes of one ideas you have about lights and/or camera(s) based on the _TANKS!_ framework. The prototype(s) should be enough to play and get a sense of the ideas you're working with and you should be able to speak about what you're trying to achieve. The prototype(s) don't need to be polished.
 
-__Submission__: You must provide screenshot and a link to a Mac build of your rough prototype on the [[Lights, Camera Rough Prototype]] page.
+__Submission__: You must provide screenshot and a link to a Mac build of your rough prototype on the [[Lights, Camera Rough Prototype]] page by 11:59PM on the due date. You will present your prototype in class to Pippin (this can be in-editor if desired).
 
 Rough prototypes will be graded:
 - __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
@@ -72,7 +72,7 @@ __Brief__: Work with __one__ of your rough prototypes to polish it enough to bet
 
 The resulting prototype should be "self-explanatory" in the sense that the innovative aspect of lights/camera is experienced directly by the player and coherent and recognisable without explanation. (Although obviously you should be able to speak intelligently about your design process and decisions.)
 
-__Submission__: You must provide screenshot and a link to a Mac build of your prototype on the [[Lights, Camera Full Prototype]] page.
+__Submission__: You must provide screenshot and a link to a Mac build of your prototype on the [[Lights, Camera Full Prototype]] page. You will present your prototype in class for a playtesting session (this can be in editor if necessary).
 
 Full prototypes will graded:
 - __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
