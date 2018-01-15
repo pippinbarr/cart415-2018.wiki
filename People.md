@@ -76,5 +76,5 @@
 - GitHub: https://github.com/kgapula/cart415
 
 ## Dougy Hérard
-¡Under construction !
+¡Under construction!
 - GitHub: https://github.com/dougher/cart415
