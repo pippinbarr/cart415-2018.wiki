@@ -50,7 +50,7 @@ _Works with the idea of the camera specifically in the context of dick pics and 
 ## Videos
 - _[The Zolly Shot (aka. Dolly Zoom, Vertigo Effect, Trombone effect)](https://www.youtube.com/watch?v=WIpMtL68G8w)_
 
-_Visual effect / Camera technique done by moving the camera physically forward and zooming outward (or visa versa). Creates a strange surrealistic separation of a moving background and contrasted foreground. Used in films like Vertigo, Goodfellas, Jaws, La Haine -- all to different degrees and for different purposes. (Jaws very fast compared to slow build up of effect in Goodfellas). I think this effect can be achieved in Unity: https://docs.unity3d.com/Manual/DollyZoom.html_
+_Visual effect / Camera technique done by moving the camera physically forward and simultaneously zooming outward (or visa versa). Creates a strange surrealistic separation of a moving background and contrasted foreground. Used in films like Vertigo, Goodfellas, Jaws, La Haine -- all to different degrees and for different purposes. (Jaws very fast compared to slow build up of effect in Goodfellas). I think this effect can be achieved in Unity: https://docs.unity3d.com/Manual/DollyZoom.html_
 
 - _[“The Mirror” (1975) -- Andrei Tarkovsky](https://www.youtube.com/watch?v=PBZsj8FPSbo)_
 
