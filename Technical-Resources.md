@@ -33,7 +33,17 @@ This is a place to list generally excellent resources for learning Unity, figuri
 
 # Fixes for Unity Issues
 
-- TANKS! Tutorial Particle Issue
-  - You may have noticed that, after diligently following the TANKS! tutorial and implementing the tank object into the game, the twin smoke particle systems under the tank's wheels don't emit anything when the tank is moving straight forward; only when it is turning. This is apparently due to a change in Unity 5.5.0, where Particle Systems attached to rigidbodies now use the velocity from the Rigidbody to function, instead of it just being done automatically when the rigidbody moves (as I understand it). While there doesn't appear to be definitive, elegant solution to this (admittedly) small problem, if you want to see some of the solutions people have come up with to deal with this problem, see the links below:
-  - https://answers.unity.com/questions/1292520/tanks-tutorial-dust-trails-not-emitted-on-moveposi.html
-  - https://answers.unity.com/questions/1280616/tank-game-tutorial-particles-only-appear-while-tur.html
+## TANKS! Tutorial Particle Issue
+
+You may have noticed that, after diligently following the TANKS! tutorial and implementing the tank object into the game, the twin smoke particle systems under the tank's wheels don't emit anything when the tank is moving straight forward; only when it is turning. This is apparently due to a change in Unity 5.5.0, where Particle Systems attached to rigidbodies now use the velocity from the Rigidbody to function, instead of it just being done automatically when the rigidbody moves (as I understand it). While there doesn't appear to be definitive, elegant solution to this (admittedly) small problem, if you want to see some of the solutions people have come up with to deal with this problem, see the links below:
+
+- https://answers.unity.com/questions/1292520/tanks-tutorial-dust-trails-not-emitted-on-moveposi.html
+- https://answers.unity.com/questions/1280616/tank-game-tutorial-particles-only-appear-while-tur.html
+
+## TANKS! AI non-physics
+
+The default settings for the AI tutorial is to have the tanks' rigidbodies set to be _kinematic_ which means they can't be affected by physics (such as the explosion of a shell).
+
+Technically there's meant to be an issue with having a non-kinematic rigidbody alongside a NavMeshAgent, but I've found that setting the AI tank prefabs to be _not kinematic_ along with adding _drag_ to the rigidbody (I'm currently using 2.0f for drag and 100.0f for angular drag) to be pretty effective.
+
+There may be problematic edge cases, but currently the behaviour looks nice.
