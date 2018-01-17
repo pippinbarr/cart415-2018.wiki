@@ -75,7 +75,7 @@ _Film composed of long takes where the frame is always focused on the protagonis
 
 _This classic NFB short film by seasoned animator Norman McLaren (Neighours, Synchromy) centers on exploration in light and movement. Though the two-point light is what separates the dancer from the opaque background, its source is hidden and, similar to James Turrell's work, plays with our perception of space. With the help of the keyed out environment, it creates a surreal experience for the viewer where all that matters is the dancers' ethereal silhouettes._
 
-- FKA twigs-- __["Papi pacify"] (https://www.youtube.com/watch?v=OydK91JjFOw)_
+- FKA twigs-- _["Papi pacify"](https://www.youtube.com/watch?v=OydK91JjFOw)_
 _On a different spectrum of feelings, the contrast light and darkness is used in this video to create a claustrophobic sense of a relationship that seems to be both enjoyed and unhealthy. The two lovers alternate between being fully lit and mostly in shadows to create diverging feelings about the two characters.
 
 To be continued...
