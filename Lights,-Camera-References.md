@@ -88,7 +88,7 @@ To be continued...
 
 - Adam Ruch. _[First or Third Person - What's Your Perspective?](https://www.kotaku.com.au/2011/04/first-or-third-person-whats-your-perspective/)_
 
-_When coming up with my lights, camera intervention for TANKS!, I kind of knew right away I wanted it to be something that heavily subverted its use of camera, and so I focused a lot of my research on such references. The first text I came upon was this text discussing how it is that first and third-person cameras in video games can endanger different feelings of familiarity with the character being embodied; it’s short, but makes some solid point I hadn’t previously considered that I’ll definitely keep in mind going forward._
+_When coming up with my lights, camera intervention for TANKS!, I kind of knew right away I wanted it to be something that heavily subverted its use of camera, and so I focused a lot of my research on reference about the power of the camera. The first text I came upon was this text discussing how it is that first and third-person cameras in video games can endanger different feelings of familiarity with the character being embodied; it’s short, but makes some solid point I hadn’t previously considered that I’ll definitely keep in mind going forward._
 
 - Koji Takahashi, Kentaro Tominaga, Shiro Mouri, Hiromasa Shikata, Eiji Aonuma, Satoru Iwata. _[Iwata Asks: The Legend of Zelda: A Link Between Worlds](http://iwataasks.nintendo.com/interviews/#/3ds/a-link-between-worlds/0/3)_
 
