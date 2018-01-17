@@ -92,12 +92,12 @@ _When coming up with my lights, camera intervention for TANKS!, I kind of knew r
 
 - Koji Takahashi, Kentaro Tominaga, Shiro Mouri, Hiromasa Shikata, Eiji Aonuma, Satoru Iwata. _[Iwata Asks: The Legend of Zelda: A Link Between Worlds](http://iwataasks.nintendo.com/interviews/#/3ds/a-link-between-worlds/0/3)_
 
-_One thing that has peaked my interest is how different camera perspectives can be used to warp the physicality of objects, making them appear completely different to suit gameplay. Case in point: in this discussion about the developing of The Legend of Zelda: A Link Between Worlds, Aonuma and co. reveal that the entire game’s assets are actually slanted, so that when viewed from above, the player is both able to see the top and front of all the objects in the game. It’s a great example of something in a video game I took for granted being way stranger and weirder than I originally believed, all thanks to the power of camera angles._
+_One thing that has peaked my interest is how different camera perspectives can be used to warp the physicality of objects, making them appear completely different to suit gameplay. Case in point: in this discussion about the development of The Legend of Zelda: A Link Between Worlds, Aonuma and co. reveal that the game’s assets are all slanted, so that when viewed from above, the player is both able to see both the top and front of all objects in the game at once. It’s a great example of something in a video game I took for granted being way stranger and weirder than I originally believed, all thanks to the power of camera angles._
 
 ## Games
 - Nintendo. _[Super Paper Mario - "flipping" mechanic](https://youtu.be/NX3dd0Gj6M8?t=4m14s)_
 
-_Super Paper Mario features an incredible mechanic: with the press of a button, Mario can “flip” the camera’s perspective and turn the game’s normally 2D environments into 3D environment. Like the example above, this trick completely transforms the physicality of the game’s environment; hills that were previously just background objects gain a physical presence, while larger, deadly pitfalls become small and easy to avoid._
+_Super Paper Mario features an incredible mechanic: with the press of a button, Mario can “flip” the camera’s perspective and turn the game’s normally 2D environments into 3D environments. Like the example above, this trick completely transforms the physicality of the game’s environment; hills that were previously just background objects gain a physical presence, while larger, deadly pitfalls become small and easy to avoid._
 
 - Konami. _[Metal Gear Solid 3 - hidden first-person moments](https://youtu.be/Io8kv2-o8uw?t=2m36s)_
 
