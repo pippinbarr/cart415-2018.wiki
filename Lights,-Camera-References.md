@@ -80,3 +80,34 @@ _This classic NFB short film by seasoned animator Norman McLaren (Neighours, Syn
 _On a different spectrum of feelings, the contrast light and darkness is used in this video to create a claustrophobic sense of a relationship that seems to be both enjoyed and unhealthy. The two lovers alternate between being fully lit and mostly in shadows to create diverging feelings about the two characters._
 
 To be continued...
+
+
+# Alexander Kozina's Lights, Camera references
+
+## Words
+
+- Adam Ruch. _[First or Third Person - What's Your Perspective?](https://www.kotaku.com.au/2011/04/first-or-third-person-whats-your-perspective/)_
+
+_When coming up with my lights, camera intervention for TANKS!, I kind of knew right away I wanted it to be something that heavily subverted its use of camera, and so I focused a lot of my research on such references. The first text I came upon was this text discussing how it is that first and third-person cameras in video games can endanger different feelings of familiarity with the character being embodied; it’s short, but makes some solid point I hadn’t previously considered that I’ll definitely keep in mind going forward._
+
+- Koji Takahashi, Kentaro Tominaga, Shiro Mouri, Hiromasa Shikata, Eiji Aonuma, Satoru Iwata. _[Iwata Asks: The Legend of Zelda: A Link Between Worlds](http://iwataasks.nintendo.com/interviews/#/3ds/a-link-between-worlds/0/3)_
+
+_One thing that has peaked my interest is how different camera perspectives can be used to warp the physicality of objects, making them appear completely different to suit gameplay. Case in point: in this discussion about the developing of The Legend of Zelda: A Link Between Worlds, Aonuma and co. reveal that the entire game’s assets are actually slanted, so that when viewed from above, the player is both able to see the top and front of all the objects in the game. It’s a great example of something in a video game I took for granted being way stranger and weirder than I originally believed, all thanks to the power of camera angles._
+
+## Games
+- Nintendo. _[Super Paper Mario - "flipping" mechanic](https://youtu.be/NX3dd0Gj6M8?t=4m14s)_
+
+_Super Paper Mario features an incredible mechanic: with the press of a button, Mario can “flip” the camera’s perspective and turn the game’s normally 2D environments into 3D environment. Like the example above, this trick completely transforms the physicality of the game’s environment; hills that were previously just background objects gain a physical presence, while larger, deadly pitfalls become small and easy to avoid._
+
+- Konami. _[Metal Gear Solid 3 - hidden first-person moments](https://youtu.be/Io8kv2-o8uw?t=2m36s)_
+
+_All of the 3D Metal Gear games feature interesting camera work, but I wanted to highlight this specific element of Metal Gear Solid 3. At specific times during the game’s cutscenes, the player can press the right bumper button to see through Snakes eyes; doing so yields new information about Snake’s environment, deepening the experience. Perhaps the best example of this is in the video included: after being forced to end the life of his mentor, the Boss, Snake stands in front of her grave; when we peer through his eyes, they’re hazy and unfocused, revealing the true depth of his feelings for her._
+
+## Movies
+- John Lasseter. _["Toy Story" (1995) - camera angles expressing how characters see themselves](https://www.youtube.com/watch?v=vddEvqS6M4o)_
+
+_When going over films that I could use as references of how the camera can add to story, I was drawn to Toy Story. In Toy Story, almost all of the camera angles for first two-thirds of the movie of Buzz are close-ups or extreme close-ups; I believe that this is meant to represent Buzz’s own self-affirmation as an individual, rather than just an object to be played with by Andy. Thus, when Buzz finally becomes aware of the fact that he is just a toy, the camera zooms out, and we’re made aware of how small and insignificant Buzz is._
+
+- Archie Mayo. _["The Petrified Forest" (1936) - camera angles reveal characters' true natures](https://www.youtube.com/watch?v=lKEOsMiPXMI)_
+
+_The Petrified Forest is an obscure film from 1936 that features Humphrey Bogart, of Casablanca fame, as a gangster that takes over a roadside diner. It’s a sort of predecessor to the film noir genre, and like many films from its era, is very stage-like in that it takes place within a single location for the majority of its run-time. But despite taking place in one room, the camera angles add a lot of personality to it and its characters: in one shot, Bogart’s character is framed so that the horns of a headdress on the wall in back of him are above his head, emphasizing his devilish nature._
