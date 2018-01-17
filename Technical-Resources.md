@@ -44,6 +44,6 @@ You may have noticed that, after diligently following the TANKS! tutorial and im
 
 The default settings for the AI tutorial is to have the tanks' rigidbodies set to be _kinematic_ which means they can't be affected by physics (such as the explosion of a shell).
 
-Technically there's meant to be an issue with having a non-kinematic rigidbody alongside a NavMeshAgent, but I've found that setting the AI tank prefabs to be _not kinematic_ along with adding _drag_ to the rigidbody (I'm currently using 2.0f for drag and 100.0f for angular drag) to be pretty effective.
+Technically there's meant to be an issue with having a non-kinematic rigidbody alongside a NavMeshAgent, but I've found that setting the AI tank prefabs to be _not kinematic_ along with adding _drag_ to the rigidbody (I'm currently using 2.0f for drag and 100.0f for angular drag - e.g. no angular force applied at all basically) to be pretty effective.
 
 There may be problematic edge cases, but currently the behaviour looks nice.
