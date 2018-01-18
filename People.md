@@ -13,7 +13,7 @@
 - [Web](http://www.saboudreault.ca)
 
 ## Joshua Murphy
-- Process Journal: https://github.com/jcfmurphy/CART415/README.md
+- Process Journal: https://github.com/jcfmurphy/CART415/wiki/Process-Journal
 - Web: http://jcfmurphy.wixsite.com/bubbletank
 - GitHub: https://github.com/jcfmurphy
 
