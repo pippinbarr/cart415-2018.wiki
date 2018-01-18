@@ -111,3 +111,45 @@ _When going over films that I could use as references of how the camera can add 
 - Archie Mayo. _["The Petrified Forest" (1936) - camera angles reveal characters' true natures](https://www.youtube.com/watch?v=lKEOsMiPXMI)_
 
 _The Petrified Forest is an obscure film from 1936 that features Humphrey Bogart, of Casablanca fame, as a gangster that takes over a roadside diner. It’s a sort of predecessor to the film noir genre, and like many films from its era, is very stage-like in that it takes place within a single location for the majority of its run-time. But despite taking place in one room, the camera angles add a lot of personality to it and its characters: in one shot, Bogart’s character is framed so that the horns of a headdress on the wall in back of him are above his head, emphasizing his devilish nature._
+
+# Rebecca's References
+## Words
+_What's in a game (vs a movie)?_
+
+- [5 Film School Violations in Videogame Cut-Scenes, Wired (2011)](https://www.wired.com/2011/09/videogame-cutscenes/)
+
+_This is a good article for getting inspired with how one might employ camera in a game vs. a movie experience._
+
+- [Learning Lighting for Video Games, 80 Level (2017)](https://80.lv/articles/learning-lighting-for-video-games/)
+
+_Likewise, I found this piece interesting for thinking about how one might use lights in a game (dynamic instructions, action!) vs. a static film experience._
+
+## Games
+_Lighting and mood:_
+
+- [To My First Born Son, Increpare (2013) ](https://www.increpare.com/2013/01/letter-to-my-first-born-son/) 
+
+_A very beautiful use of lighting in Unity; better played than explained, but light and visual distortion combine for a crystalline effect. Given the game's theme of children and the storied roles we tell them to fill, it works well to create a dreamy feeling._
+
+- [The Plan, KrillBite Studio (2013)](http://store.steampowered.com/app/250600/The_Plan/)
+
+_A literal take on "going into the light," but with a housefly and a lamp bulb. Besides the dark humor it's a good example of silhouette and giving direction without words through lighting._
+
+- [The Power Drill Massacre, Pig Farmer Games (2015) ](https://www.youtube.com/watch?v=jeivQnmd62Q) 
+
+_Employs the  trope of only giving the player a flashlight in a horror game, but I think limited visibility combined with the overall low poly aesthetic combines to make something really special and really creepy. Also a great example of unconventional camera use in games!_
+
+## Movies
+_Camera and uncomfortable/unnatural perspective:_
+
+- [Metropolis, Fritz Lang (1927)](https://www.youtube.com/watch?v=A0D4fHieW8o) 
+
+_This scene uses rapid cross cutting to feverishly relay a number of events happening at the same time, some real and some imagined._
+
+- [Paths of Glory, Stanley Kubrick (1957)](https://www.youtube.com/watch?v=gPtVNDvwGMo) 
+
+_This scene could be a useful in thinking about how tanks gives warfare a third person (play) perspective versus a realistic depiction. In this scene I've shared, the viewer is forced through the trenches of a World War 1 battlefield while bombs rock the ground above. In general forcing the viewer to look at something through film can be a very uncomfortable experience, especially when we've learn as film goers to expect the camera to cut after a certain period of time._ 
+
+- [Rebecca, Alfred Hitchcock (1940)](https://www.youtube.com/watch?v=7IsskjJnGN0)
+
+_The scene I've linked uses forced camera perspective like in the Paths of Glory scene, but this time to create a dreamy effect by having the camera float through and above the scene in unnatural ways. (The ending of the film which I won't spoil has amazing visuals employing fire as lighting!)_
