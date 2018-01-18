@@ -112,7 +112,7 @@ _When going over films that I could use as references of how the camera can add 
 
 _The Petrified Forest is an obscure film from 1936 that features Humphrey Bogart, of Casablanca fame, as a gangster that takes over a roadside diner. It’s a sort of predecessor to the film noir genre, and like many films from its era, is very stage-like in that it takes place within a single location for the majority of its run-time. But despite taking place in one room, the camera angles add a lot of personality to it and its characters: in one shot, Bogart’s character is framed so that the horns of a headdress on the wall in back of him are above his head, emphasizing his devilish nature._
 
-# Rebecca's References
+# Rebecca's Lights, Camera References
 ## Words
 _What's in a game (vs a movie)?_
 
@@ -133,7 +133,7 @@ _A very beautiful use of lighting in Unity; better played than explained, but li
 
 - [The Plan, KrillBite Studio (2013)](http://store.steampowered.com/app/250600/The_Plan/)
 
-_A literal take on "going into the light," but with a housefly and a lamp bulb. Besides the dark humor it's a good example of silhouette and giving direction without words through lighting._
+_A literal take on "going into the light," but with a housefly and a lamp bulb. Besides the dark humor it's a good example of silhouette and giving player direction without words through lighting._
 
 - [The Power Drill Massacre, Pig Farmer Games (2015) ](https://www.youtube.com/watch?v=jeivQnmd62Q) 
 
@@ -148,8 +148,8 @@ _This scene uses rapid cross cutting to feverishly relay a number of events happ
 
 - [Paths of Glory, Stanley Kubrick (1957)](https://www.youtube.com/watch?v=gPtVNDvwGMo) 
 
-_This scene could be a useful in thinking about how tanks gives warfare a third person (play) perspective versus a realistic depiction. In this scene I've shared, the viewer is forced through the trenches of a World War 1 battlefield while bombs rock the ground above. In general forcing the viewer to look at something through film can be a very uncomfortable experience, especially when we've learn as film goers to expect the camera to cut after a certain period of time._ 
+_This scene could be useful in thinking about how the Tanks game gives warfare a third person (play) perspective versus a more realistic depiction. In this scene I've shared, the viewer is forced through the trenches of a World War 1 battlefield while bombs rock the ground above. Forcing the viewer to look at something over extended sequences can be a very uncomfortable experience, when we've learn as film goers to expect the camera to cut after a certain period of time._ 
 
 - [Rebecca, Alfred Hitchcock (1940)](https://www.youtube.com/watch?v=7IsskjJnGN0)
 
-_The scene I've linked uses forced camera perspective like in the Paths of Glory scene, but this time to create a dreamy effect by having the camera float through and above the scene in unnatural ways. (The ending of the film which I won't spoil has amazing visuals employing fire as lighting!)_
+_The scene I've linked uses forced camera perspective like in the Paths of Glory scene, but this time to create a dreamy effect by having the camera float through and above the scene in unnatural ways._
