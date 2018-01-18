@@ -7,7 +7,7 @@
 - Instagram: http://www.instagram.com/pippinbarr
 
 ## Simon-Albert Boudreault
-- [Process Journal](https://github.com/saboudreault/CART415/blob/master/journal.md)
+- [Process Journal](https://github.com/saboudreault/CART415/wiki/Journal)
 - [GitHub](https://github.com/saboudreault)
 - [Twitter](http://www.twitter.com/saboudre)
 - [Web](http://www.saboudreault.ca)
