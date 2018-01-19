@@ -102,3 +102,8 @@
 ## Fadel Ragheb
 - Process Journal : http://fadelcart345.blogspot.ca/2018/01/cart-415-game-studio-1-blog.html
 - Github : https://github.com/fadelzz3454
+
+## Teagan Corazon
+- [Process Journal](https://github.com/talfonsofrancis/cart415/wiki/Process-Journal)
+- [Cart415 GitHub](https://github.com/talfonsofrancis/cart415/wiki)
+- [Bio](https://kidssearch.com/picsearch/images/possum-pic-1024x768-fb26aeb.png)
