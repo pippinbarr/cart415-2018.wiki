@@ -153,3 +153,13 @@ _This scene could be useful in thinking about how the Tanks game gives warfare a
 - [Rebecca, Alfred Hitchcock (1940)](https://www.youtube.com/watch?v=7IsskjJnGN0)
 
 _The scene I've linked uses forced camera perspective like in the Paths of Glory scene, but this time to create a dreamy effect by having the camera float through and above the scene in unnatural ways._
+
+
+# Joshua Murphy's Lights, Camera references
+
+## Movies
+- Wait Until Dark (1967). _[Scene 1](https://www.youtube.com/watch?v=qZsnaOQwOlI)_, _[Scene 2](https://www.youtube.com/watch?v=fO8Z0F_CQ_o)_
+
+_A blind woman (Audrey Hepburn) is harassed in her own home by some thugs (led by Alan Arkin). She breaks all of the lights in the house so as to gain an advantage in the familiar surroundings. However, she forgets about the refrigerator light, which nearly leads to her death. Wait Until Dark flips the notion that darkness favors the predator._
+
+To be continued...
