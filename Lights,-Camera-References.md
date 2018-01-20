@@ -163,3 +163,15 @@ _The scene I've linked uses forced camera perspective like in the Paths of Glory
 _A blind woman (Audrey Hepburn) is harassed in her own home by some thugs (led by Alan Arkin). She breaks all of the lights in the house so as to gain an advantage in the familiar surroundings. However, she forgets about the refrigerator light, which nearly leads to her death. Wait Until Dark flips the notion that darkness favors the predator._
 
 To be continued...
+
+# Janos Bocsi's Lights, Camera references
+
+## Words
+- 
+## Videos
+- 50 Game Camera Mistakes (Talk by John Nesky at GDC 2014) This talk is done by the creator of Journey and goes over some of the common mistakes seen in games with poor camera choices  he also covers some possible fixes for these problems in pseudo code for anyone wanting to attempt to implement his ideas into their project. 
+
+- How Cameras in Side-Scrollers Work (Talk by Itay Keren at GDC 2015) This is a more technical talk done by the creator of Mushroom 11 where he goes into an in depth look at different camera issue that he had with his game and how he addressed them. He also talks about sensory signals as a method to think about how to scroll in a side scrolling game without making your player sick.
+
+## Games
+-
