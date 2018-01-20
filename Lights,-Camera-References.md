@@ -202,3 +202,20 @@ NieR Automata makes good use of camera transitions to denote small changes in ga
 
 - _[Evil Within 2](https://theevilwithin2.bethesda.net/en)_ (Tango Gameworks, Bethesda) 
 Near the end, during a certain sequence, the game makes use of some really interesting perspective transitions in game and in cutscene. Clearly highly inspired by film and television techniques.
+
+# Simon-Albert's refs
+
+## Words
+- Scott McCloud. _Understanding Comics_. [Link](http://www.jessethompsonart.com/artpage/Pre_C_drawing_Video_files/Understanding%20Comics%20(The%20Invisible%20Art)%20By%20Scott%20McCloud.pdf)
+
+_While this book is pretty much the holy sciptures of comics, it also have a universal reach that extends to all mediums. It obviously covers a lot of subjects, some of them "exclusive" to comics, but it also talk about framing, and composition in a way that changed my perspective on level design. Oh, and the book itself is actually a comic, which makes the reading so much more enjoyable, and directly related to the subject matter._
+
+## Videos
+- Lev Kuleshov. _The Kuleshov Effect_.  _[Link](https://youtu.be/zUZCPPGeJ1c)_
+
+_A classic film of 17 seconds. This experiment shows the effects of editing (aka montage) in their purest forms. Going back and forth between an actor's dramatic expression and different situations. The actor's footage stays the same throughout the film, but the emotion associated to him changes nontheless._
+
+## Games
+- CL Clarke. _Rooftop Cop_[Link](https://youtu.be/ms5ocw8Ety4?t=7m8s)_
+
+_Rooftop Cop is a collection of five experimental game vignettes. I am interested in the fourth one, where the player has to build a raft drifting away. At the center of it: a torch that acts as the only source of lighting. The player can collect resources to feed the fire, and grow it bigger. The interesting aspect of it is that the lighting is controlling the progression of the scene: as the torch grows bigger, it reveals more of the level, and expand possibilities._
