@@ -259,6 +259,7 @@ _A nice article highlighting the basics of lighting. Going into detail on the di
 
 ## Games
 - The Lighting & Atmosphere of Dead Space 2 Developer Diary-- (https://www.youtube.com/watch?v=QVScU2zyoNQ&t=128s)
+
 _The game Dead Space 2 has been known to be one of the scariest games. A huge aspect i this has been its lighting effects. This video gives a brief description and explains the use of lighting in this game and some techniques used in getting small details to get noticed._
 
 - Sea of Thieves Inn-side Story #4: Let There Be Light -- (https://www.youtube.com/watch?time_continue=107&v=cPQ0ksLKFyo)
@@ -266,10 +267,12 @@ _The game Dead Space 2 has been known to be one of the scariest games. A huge as
 _Another up-coming game being Sea Of Thieves, this video describes some of the lighting techniques used in t=getting the best results possible._
 
 - Sea of Thieves Short Haul #4: Visual Effects -- (https://www.youtube.com/watch?time_continue=31&v=bdMC2ka0slA)
+
 _Same as above, though this video explains brief uses of the visual effects._
 
 ## Movies
 - New York Film Academy -- (https://www.nyfa.edu/student-resources/12-most-popular-camera-shots-actors-should-know/)
+
 _When thinking of movies, camera angles and shots is the first thing that comes to mind.  Therefore, knowing some of these techniques can easily be applied to video games of even rendering 3-D models. This article goes over some of the popular techniques used in popular movies._
 
 - The "Film" Look - Unity Tips -- (https://www.youtube.com/watch?v=2XV3EtgiBV8)
