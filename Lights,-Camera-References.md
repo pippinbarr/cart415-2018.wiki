@@ -243,3 +243,35 @@ One of my favourite games. In this old school 2D platformer, the player controls
 * Remedy Entertainment, [*Alan Wake*](http://www.alanwake.com)
 
 In this action/thriller game, the player incarnates Alan Wake in a Stephen King like adventure where he needs to survive dark places infested with shadowy enemies. Even if he is armed with different classic weapons (pistol, shotgun, etc.), his torchlight is almost more important than the rest. In fact, all enemies need to be affected by a beam of light before being harmed by any weapons. Another interesting function of lights is the safe zones, usually perceptible by a street lamp or other bright light source.
+
+
+# Anthony Dupont's Lights, Camera references
+
+## Words
+
+-  3-D Ace-- (https://3d-ace.com/press-room/articles/how-light-3d-scene-overview-lighting-techniques)
+
+_This is a small article that goes over the different types of lights you can use in 3-D softwares (directional, point, spot, area, etc.) and the effects they have._
+
+- Intel Developer Zone -- (https://software.intel.com/en-us/articles/the-basics-of-the-art-of-lighting-part-1-simple-principles-of-and-techniques-for-creating-artful-lighting)
+
+_A nice article highlighting the basics of lighting. Going into detail on the different types of lighting and lighting different things such as; a person, room, outdoors and even getting proper shadows._
+
+## Games
+- The Lighting & Atmosphere of Dead Space 2 Developer Diary-- (https://www.youtube.com/watch?v=QVScU2zyoNQ&t=128s)
+_The game Dead Space 2 has been known to be one of the scariest games. A huge aspect i this has been its lighting effects. This video gives a brief description and explains the use of lighting in this game and some techniques used in getting small details to get noticed._
+
+- Sea of Thieves Inn-side Story #4: Let There Be Light -- (https://www.youtube.com/watch?time_continue=107&v=cPQ0ksLKFyo)
+
+_Another up-coming game being Sea Of Thieves, this video describes some of the lighting techniques used in t=getting the best results possible._
+
+- Sea of Thieves Short Haul #4: Visual Effects -- (https://www.youtube.com/watch?time_continue=31&v=bdMC2ka0slA)
+_Same as above, though this video explains brief uses of the visual effects._
+
+## Movies
+- New York Film Academy -- (https://www.nyfa.edu/student-resources/12-most-popular-camera-shots-actors-should-know/)
+_When thinking of movies, camera angles and shots is the first thing that comes to mind.  Therefore, knowing some of these techniques can easily be applied to video games of even rendering 3-D models. This article goes over some of the popular techniques used in popular movies._
+
+- The "Film" Look - Unity Tips -- (https://www.youtube.com/watch?v=2XV3EtgiBV8)
+
+_This video ties film effects with in with unity, for those that may want to move away from that game look and go more towards a film effect._
