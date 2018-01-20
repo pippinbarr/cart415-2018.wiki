@@ -185,20 +185,20 @@ To be continued...
 
 ## Games
 
-- NieR: Gestalt (Cavia)
+- _[NieR: Gestalt](https://web.archive.org/web/20151021181840/http://niergame.com/)_ (Cavia, Square Enix)
 NieR Gestalt makes interesting use of high bloom and bright lighting not only for the setting purposes but even a narrative sense. Though some issues arise due to certain areas being overly bright, it is interesting to contrast the outside areas and the indoors ones due to it, and the lack of night.
 
-- Zelda: Twilight Princess and Skyward Sword (Nintendo)
+- Zelda: _[Twilight Princess](https://www.zelda.com/twilight-princess-hd/)_ and _[Skyward Sword](https://www.nintendo.com/games/detail/the-legend-of-zelda-skyward-sword-wii-u)_ (Nintendo)
 Both Twilight Princess (TP) and Skyward Sword (SS) make use of special sections where the player must collect tears of light. In one game they are set in dark oppressing areas and the other in really bright ones. The interesting thing about TP is how when in a specific gameplay mode, when using wolf sense, the area becomes extremely dark with small focuses on specific areas to draw attention to them. 
 
-- Silent Hill 1 & 2 (Konami)
+- _[Silent Hill 1](http://www.konami.jp/gs/game/vx131/index_e.html)_ & _[Silent Hill 2](http://www.konami.jp/gs/game/sh2/index.html)_ (Konami)
 The early games in this franchise made use of different techniques in order to emphasize the horror themes, Both with lighting and the camera as well as with different means of obstructing a player's view of the area they are in. Whether through use of pre rendered backgrounds or draw distance limitations, the game made use of camera viewpoints in many ways to hide puzzles and unnerve the player.
 
-- Star Fox Zero (Nintendo)
+- _[Star Fox Zero](http://starfoxzero.nintendo.com)_ (Platinum Games, Nintendo)
 This game has an interesting coop mode in which one player is placed in the cockpit at first person while the other is placed on the outside at third person with both having access to different functions of the game, whether piloting or shooting.
 
-- NieR: Automata (Platinum Games) 
+- _[NieR: Automata](https://www.niergame.com/agegate.php)_ (Platinum Games, Square Enix) 
 NieR Automata makes good use of camera transitions to denote small changes in gameplay style, as well as sound cues. The game cycles through third person action, to 2D side scrolling platformer, twin stick shooter, top down and side scrolling shooter, and it all flows well into each other.
 
-- Evil Within 2 (Tango Gameworks) 
+- _[Evil Within 2](https://theevilwithin2.bethesda.net/en)_ (Tango Gameworks, Bethesda) 
 Near the end, during a certain sequence, the game makes use of some really interesting perspective transitions in game and in cutscene. Clearly highly inspired by film and television techniques.
