@@ -167,11 +167,12 @@ To be continued...
 # Janos Bocsi's Lights, Camera references
 
 ## Words
-- 
+- Justin Dise Filmmaking 101: Camera Shot Types https://www.bhphotovideo.com/explora/video/tips-and-solutions/filmmaking-101-camera-shot-types This article talks about the basic types of camera shots and camera angles as well as it's intended use. A good reference as a starting point and to gain a general understanding of some key concepts in camera work because the shot can make or break the film. This same principle is true for video games to a slightly lesser degree. 
+
 ## Videos
 - 50 Game Camera Mistakes (Talk by John Nesky at GDC 2014) This talk is done by the creator of Journey and goes over some of the common mistakes seen in games with poor camera choices  he also covers some possible fixes for these problems in pseudo code for anyone wanting to attempt to implement his ideas into their project. 
 
 - How Cameras in Side-Scrollers Work (Talk by Itay Keren at GDC 2015) This is a more technical talk done by the creator of Mushroom 11 where he goes into an in depth look at different camera issue that he had with his game and how he addressed them. He also talks about sensory signals as a method to think about how to scroll in a side scrolling game without making your player sick.
 
 ## Games
--
+-  Electronic Arts (Dead Space 2) https://www.ea.com/games/dead-space/dead-space-2 This game uses some interesting lighting in order to invoke a scary atmosphere with its use of light and shadow.   
