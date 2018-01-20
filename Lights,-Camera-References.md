@@ -282,23 +282,23 @@ _This video ties film effects with in with unity, for those that may want to mov
 # Sam Bourgault's Lights, Camera references
 
 ## Movies
-- La Jetée -- (https://www.youtube.com/watch?v=aLfXCkFQtXw)
+- [La Jetée](https://www.youtube.com/watch?v=aLfXCkFQtXw)
 
 _La Jetée uses a  montage of still photos to convey a sci-fi story. This technique with the help of a voice-over narrator is particularly efficient to generate a feeling of nostalgia and to modify the rhythm of the movie according to the disparity from one shot to the other. It is similar to the jump-cut technique pushed to an extreme since every continuous bits are removed giving place to nothing more than jumps._
 
-- Enter the void. Separation of the body and the mind -- (https://www.youtube.com/watch?v=fxhmXWuUsJE)
+- Enter the void. [Separation of the body and the mind](https://www.youtube.com/watch?v=fxhmXWuUsJE)
 
 _In this scene of the movie, the main character dies and his soul leaves his inert body. The transition from a FPS perspective to an outside camera can modify progressively the view one has over the scene and can create a range of experience for the player in the context of a videogame._
 
-- Enter the void. Use of mirrors -- (https://www.youtube.com/watch?v=Oq9t-7fIjII)
+- Enter the void. [Use of mirrors](https://www.youtube.com/watch?v=Oq9t-7fIjII)
 
 _This scene is a skilled mirror shot that allows the main character, shot in a FPS perspective, to get a visual on himself and see what he had become. The use of mirrors in a FPS perspective gives a notion of self that could be interesting to play with and to manipulate along the game._
 
-- Limitless Intro. Infinite Zoom in -- (https://www.youtube.com/watch?v=uy_NJjRT3zk)
+- Limitless Intro. [Infinite Zoom in](https://www.youtube.com/watch?v=uy_NJjRT3zk)
  
 _The intro scene of limitless uses an “infinite zoom in” technique which implies, as hinted by its name, zooming further within the city during a long (infinite!?) amount of time. This technique gives a good rhythm to a scene because of its perpetual movement and allows the viewer to get a lot of details from the surroundings of the scene._
 
 ## Game
-- Limbo -- (https://www.youtube.com/watch?v=Y4HSyVXKYz8)
+- [Limbo](https://www.youtube.com/watch?v=Y4HSyVXKYz8)
 
 _Limbo creates a unique experience on many levels, and one of them is definitely the lighting. This game in black and white exhibits many contrasts, which help to separate the hazy background to the dark foreground. The silhouette effect visible during the whole game generates a dark and mysterious ambiance._
