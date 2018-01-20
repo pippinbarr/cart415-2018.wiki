@@ -302,3 +302,17 @@ _The intro scene of limitless uses an “infinite zoom in” technique which imp
 - [Limbo](https://www.youtube.com/watch?v=Y4HSyVXKYz8)
 
 _Limbo creates a unique experience on many levels, and one of them is definitely the lighting. This game in black and white exhibits many contrasts, which help to separate the hazy background to the dark foreground. The silhouette effect visible during the whole game generates a dark and mysterious ambiance._
+
+# Steven's Lights, Camera references
+
+## Unity
+- Unity has recently (as of v2017) been updated to be far friendly to filmic conventions. They've released the free [Cinema Machine](https://assetstore.unity.com/packages/essentials/cinemachine-79898) asset that includes some really great procedural cameras and effects (like dolly tracks, procedural focus, bloom, etc.). They've also FINALLY added a [timeline](https://www.youtube.com/watch?v=xLNAvVg68pg&vl=en), which was a long time coming. Both are really worth playing around with if you haven't already.
+
+## Movies
+- [It Follows] (https://www.youtube.com/watch?v=WenDzQOWBa0) In so many ways this film is a nod to eighties horror, in particular the films of John Carpenter. But the cinematography is something different. John Carpenter tends to use narrow, dark shots to provide a sense of claustrophobia and dread. _It Follows_ does the exact opposite. It's about a creature who can take on different forms, and who is rather slow moving, but is _always_ stalking its victim. This means that it's somewhat easy to escape, but that the target must always be vigilant. The film uses wide, deep, and lingering shots to prod the viewer into the same sense of paranoia that the would be victim feels. It actually reminds me (of all things) _Citizen Kane_'s scandalously deep sets and shots.
+ (https://library.creativecow.net/articles/wilson_tim/Cinematic_Composition-DoF/assets/kane.jpg)
+
+-[Selbstkritik eines bürgerlichen Hundes](https://www.youtube.com/watch?v=0yNp6ubjd_E) Just recently watched this one but was struck by its mise-en-scène. It's trying to be 'indie' and Wes Anderson-y in a way that occasionally feels obnoxious, but the cinematography was beautiful regardless. The film deals with the role of art (especially political art) in late capitalism. The cinematography (appropriately) is designed to evoke the painterly: the camera never moves, scenes feel deliberately composed, there are many 'portrait' shots of characters (often ironically posed with fruit), and the viewer is often left to linger for what feels like just a bit too long, etc.
+
+## Games
+-[What Remains of Edith Finch] BIG SPOILERS! YOU SHOULD JUST PLAY THIS IF YOU HAVEN'T. A game that sticks to its first person camera almost entirely, the 'fish factory' scene is absolutely amazing. In order to bear the monotony of the factory, the character lets his fantasy world bleed into the real one-- pun intended-- as the fish gutting continues. The player remains in control of both, balancing the first-person and the god's eye viewpoint until the latter overtakes the former. In the end we again have only the first person, but this time its situated solely within the fantasy world. [lewis's story from WROEF](https://www.youtube.com/watch?v=WQBlSnsT5bc)
