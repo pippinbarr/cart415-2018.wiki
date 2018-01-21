@@ -16,7 +16,7 @@ Lorem ipsum.
 
  # An eye for an eye
  
-[Imgur](https://i.imgur.com/GjcxhnI.png)
+![](https://i.imgur.com/GjcxhnI.png)
 __By__: Rebecca Goodine
  
 
