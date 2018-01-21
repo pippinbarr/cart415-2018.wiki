@@ -322,3 +322,20 @@ _Just recently watched this one but was struck by its mise-en-scène. It's tryin
 -[What Remains of Edith Finch](http://store.steampowered.com/app/501300/What_Remains_of_Edith_Finch/)
  
 _BIG SPOILERS! YOU SHOULD JUST PLAY THIS IF YOU HAVEN'T. A game that sticks to its first person camera almost entirely, the 'fish factory' scene is absolutely amazing. In order to bear the monotony of the factory, the character lets his fantasy world bleed into the real one-- pun intended-- as the fish gutting continues. The player remains in control of both, balancing the first-person and the god's eye viewpoint until the latter overtakes the former. In the end we again have only the first person, but this time its situated solely within the fantasy world. [lewis's story from WROEF](https://www.youtube.com/watch?v=WQBlSnsT5bc)_
+
+# Mélina's Lights, Camera references
+
+## Words
+- Itay Keren. _[Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub?embedded=true)_.
+_Comprehensive guide to analyze various camera techniques used in 2D side-scroller games.
+The author explains the different use of cameras, as well as how it can provide feedbacks, more intuitive controls for the player, and a better understanding of the surroundings. This guide may be use to help any aspiring game developer to come up with solution to their game design and to define their game’s identity._
+
+## Videos
+- Fabien Christen. _[Lighting Mirror's Edge: Catalyst](https://www.youtube.com/watch?v=B0sM7ZU0Nwo)_.
+_Interesting glimpse of a professional (senior lighting artist) workflow.
+An hour-long video about how lighting artists worked around all the demands and constraints of each environment (interior and exterior) in the video game Mirror’s Edge: Catalyst. For example, the artists used complex system which allowed the creation of an artificial sky, including a day and night cycle, to simulate realistic lights. Through all the video, the speaker urged the use of references to obtain better results, and to have a better comprehension of how the light work in each environment._
+
+## Movies
+- Lotte Reiniger. _[The Magic Horse (1953)](https://www.youtube.com/watch?v=myG5Xg0NaQ4)_.
+_*Unfortunately, I couldn’t find any complete video of the Adventures of Prince Achmed. This will do instead.
+Beautiful silhouette animation (Limbo, anyone?)._ (WIP)
