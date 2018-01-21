@@ -181,7 +181,21 @@ To be continued...
 
 ## Words
 
+- Sharon Cahalan's _[Storytelling Through Lighting](http://www.cmiresearch.org.uk/uploads/2/8/9/0/28906783/storytelling_through_lighting.pdf)_ An interesting written piece that explores how lighting can be used to tell stories in computer Graphics. 
+
+- Blain Brown's Cinematography Theory and Practice _[Lighting as Storytelling Section](http://booksite.elsevier.com/samplechapters/9780240805009/9780240805009.PDF)_ This chapter of the whole explores a how lighting can be used in cinematography to tell stories.
+
+- Written by many contributors, the article _[Dynamic Lighting for Tension in Games](http://gamestudies.org/0701/articles/elnasr_niedenthal_knez_almeida_zupko)_ explores how lighting has been used and can be used in order to convey a certain feeling in a genre, in this case horror, in games. 
+
+- Stephen Crane's _[The Red Badge of Courage](http://www.gutenberg.org/ebooks/73)_ Is not a book I am overly fond of and has quite the unlikeable protagonist for a major part of it, But the reason I include it here is due to the description of a particular scene in the story that has stuck to me for a while, In which the protagonist stumbles into a grove in a forest and finds a dead soldier, with lights shining on him from the forest canopy as vines and trees seem to encroach the corpse. The use of lighting in this description, or the version in my mind, has struck me as impactful and I like to see how the opposite can be conveyed as well. Words into images and images into words.
+
 ## Video/Film
+
+- Nerdwriter1's _[How David Fincher Hijacks your eyes](https://www.youtube.com/watch?v=GfqD5WqChUY)_ Explores how a camera can serve as a signature for a director or cinematographer and how it can be used to force viewers into particular viewpoints and states of mind. An entertaining watch.
+
+- Nerdwriter1's _[Akira: How to animate Light](https://www.youtube.com/watch?v=xf0WjeE6eyM)_ Explores how light was animated to compliment scenes in the animated film and is an entertaining watch.
+
+- Guillermo Del Toro's _[Pan's Labyrinth](http://www.imdb.com/title/tt0457430/)_ Has stuck in my mind for a long time due to how the lighting throughout scenes helps it to convey different feelings and emotions. My current obsession with fairy tales has also brought it back to the surface and presented me with how the lighting is used to convey a whimsical and magical feeling and dread to the scenes. I find it hard to explain clearly but it is a great piece.
 
 ## Games
 
