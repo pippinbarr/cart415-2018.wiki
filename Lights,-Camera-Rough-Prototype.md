@@ -1,12 +1,13 @@
 Submit your game on this page using the following template:
 
-# Eye for an eye
-__Team__: Rebecca Goodine
+ # Example Game Name
+ 
+## Screenshot of game
 
-## Screenshot
-![](https://goo.gl/cemdDW)
+![](https://answers.unity.com/storage/temp/67522-1.png)
+__Team__: Jane Doe, John Doe, Jennifer Doe
+ 
 
-## Description
-More soon...
-[Version 1](https://drive.google.com/open?id=1oNnX4uAMzIJG233numuYEZyw_2OwIPYC) 
-[Version 2](https://drive.google.com/open?id=1xIyfGXVndSJ1cxT9jRAVGC-vPKbp2PMN)
+## Description of game
+
+Lorem ipsum.
