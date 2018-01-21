@@ -328,19 +328,19 @@ _BIG SPOILERS! YOU SHOULD JUST PLAY THIS IF YOU HAVEN'T. A game that sticks to i
 ## Words
 - Itay Keren. _[Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](https://docs.google.com/document/d/1iNSQIyNpVGHeak6isbP6AHdHD50gs8MNXF1GCf08efg/pub?embedded=true)_.
 
-_Comprehensive guide to analyze various camera techniques used in 2D side-scroller games.
-The author explains the different use of cameras, as well as how it can provide feedbacks, more intuitive controls for the player, and a better understanding of the surroundings. This guide may be use to help any aspiring game developer to come up with solution to their game design and to define their game’s identity._
+_Comprehensive guide to analyze various camera techniques used in 2D side-scroller games._
+_The author explains the different use of cameras, as well as how it can provide feedbacks, more intuitive controls for the player, and a better understanding of the surroundings. This guide may be use to help any aspiring game developer to come up with solution to their game design and to define their game’s identity._
 
 ## Videos
 - Fabien Christen. _[Lighting Mirror's Edge: Catalyst](https://www.youtube.com/watch?v=B0sM7ZU0Nwo)_.
 
-_Interesting glimpse of a professional (senior lighting artist) workflow.
+_Interesting glimpse of a professional (senior lighting artist) workflow._
 
-An hour-long video about how lighting artists worked around all the demands and constraints of each environment (interior and exterior) in the video game Mirror’s Edge: Catalyst. For example, the artists used complex system which allowed the creation of an artificial sky, including a day and night cycle, to simulate realistic lights. Through all the video, the speaker urged the use of references to obtain better results, and to have a better comprehension of how the light work in each environment._
+_An hour-long video about how lighting artists worked around all the demands and constraints of each environment (interior and exterior) in the video game Mirror’s Edge: Catalyst. For example, the artists used complex system which allowed the creation of an artificial sky, including a day and night cycle, to simulate realistic lights. Through all the video, the speaker urged the use of references to obtain better results, and to have a better comprehension of how the light work in each environment._
 
 ## Movies
 - Lotte Reiniger. _[The Magic Horse (1953)](https://www.youtube.com/watch?v=myG5Xg0NaQ4)_.
 
-_*Unfortunately, I couldn’t find any complete video of the Adventures of Prince Achmed. This will do instead.
+_*Unfortunately, I couldn’t find any complete video of the Adventures of Prince Achmed. This will do instead._
 
-Beautiful silhouette animation (Limbo, anyone?). Reiniger used black papercuts juxtaposed on a much lighter background, to create an important contrast between the light and the shadows. This bring attention to the foreground, where all the animations are. Interesting use of a fixe camera (one axis), which replicate the setting of a theatrical play._
+_Beautiful silhouette animation (Limbo, anyone?). Reiniger used black papercuts juxtaposed on a much lighter background, to create an important contrast between the light and the shadows. This bring attention to the foreground, where all the animations are. Interesting use of a fixe camera (one axis), which replicate the setting of a theatrical play._
