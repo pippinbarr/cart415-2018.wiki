@@ -358,3 +358,19 @@ _An hour-long video about how lighting artists worked around all the demands and
 _*Unfortunately, I couldn’t find any complete video of the Adventures of Prince Achmed. This will do instead._
 
 _Beautiful silhouette animation (Limbo, anyone?). Reiniger used black papercuts juxtaposed on a much lighter background, to create an important contrast between the light and the shadows. This bring attention to the foreground, where all the animations are. Interesting use of a fixe camera (one axis), which replicate the setting of a theatrical play._
+
+# Kyle's References for Lights & Camera
+
+- _["An introduction to Three Point Lighting"](http://tubularinsights.com/three-point-lighting-technique/)_
+
+_An overview on a lighting technique used in photography, film, theatre and computer graphics. This article introduces readers to three types of lights, and their roles in lighting a composition._
+
+- _["Persona 5 - Stealth Mechanic"](https://youtu.be/sOp4yidbIr0?t=3m25s)_
+
+_While dungeon crawling in Persona 5, one must establish an "infiltration route" to a Treasure. The player is encouraged to hide behind walls and similar objects so that they are not discovered by the enemy. Not only does this allow for ambushes, it also keeps the dungeon's security and enemy difficulty low as well. When playing through this game, I felt encouraged to explore the environment as much as possible and make the most out of it. For my lights and camera project, I want to do something similar to this while merging that with the vampire tank concept. An ideal prototype would drain a tank's health in direct sunlight, regenerate it in the shadows, and only allowing it to shoot in the light (this would discourage "camping")._
+
+
+
+- _["Understanding the Importance of Lighting for Games"](https://www.pluralsight.com/blog/film-games/understanding-the-importance-of-lighting-for-games)_
+
+_This article highlights the importance of lighting in film and games, namely the effect lighting has on the mood of the environment and how it can make or break the aesthetic._
