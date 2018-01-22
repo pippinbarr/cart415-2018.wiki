@@ -125,11 +125,11 @@ __By__: Charles Doucet
 
 Projector will be a different game from *TANKS!*. It will play a lot with lights and ambiance. In this game, you are navigating long corridors from awkward camera points of view (kind of like in Resident Evil). While you are finding your path through passages, impotent lights start turning on. The goal is to avoid being exposed. The tank you are controlling has a little light on his antenna that change colour. Green where you're clear and red when you're spotted. Being exposed for too long kill the screen.
 
-# Keep your light, shoot the shadows
+# Keep Your Light, Shoot the Shadows
  
 ## Screenshot of game
 
-![](https://imgur.com/a/alGkQ)
+![](https://i.imgur.com/Er6ZMVB.png)
 __Team__: Mélina Lopez-Racine
  
 
