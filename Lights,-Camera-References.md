@@ -499,14 +499,14 @@ _Small Article regarding principles of lighting in games. They explain what is i
 _ Article with a lot of examples on how lighting has an importance in games. They overview multiple games with interesting lighting principles._
 
 ## Games
-- Outlast- by Red Barrels
+- Outlast- by Red Barrels (http://2.bp.blogspot.com/-RPiQW4t7LYc/UyNQq7x0NYI/AAAAAAAAAMA/8Ay6Yj4EcoE/s1600/2013-08-27_00035-100055877-orig.jpg)
 
 _Outlast is a first person horror game that rely heavily on lighting, or lack of lighting. Most areas of the games has total pitch dark spaces, which helps a lot the hostility of the environment. For the complete dark areas, as a player you need to use your hand camera in night mode, which gives another noisy lighting effect, to understand what is going on. The lack of lighting encourages the player to wonder what is going on in any dark corners._
 
-- Ico by Team Ico
+- Ico by Team Ico (https://static.giantbomb.com/uploads/original/0/8371/482648-ico__4_.jpg)
 
 _A Playstation 2 classic, that integrates darker themed areas and lighter themed areas. Every time, monsters appear in the game, the screen will get darker. As the enemies are shadow monsters, it helps the player to recognize that dark means bad_
 
-- Deadlight by Tequila Works--
+- Deadlight by Tequila Works (https://d37x086vserhlm.cloudfront.net/wp-content/uploads/2015/01/05041652/deadlight.jpg)
 
 _Similar to Inside by Playdead, they incorporate some interesting lighting principles in the background. By making the background, a bit blurry, darker and gray, the it gives the game a sense of depth even if the game is a 2.5 game rather than a 3D game. With that kind of lighting, as the player, you don't really want to explore the depth as it seems to be hopeless. _
