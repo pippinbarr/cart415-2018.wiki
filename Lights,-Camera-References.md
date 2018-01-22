@@ -157,6 +157,12 @@ _The scene I've linked uses forced camera perspective like in the Paths of Glory
 
 # Joshua Murphy's Lights, Camera references
 
+## Words
+
+- Jeremy Birn. _Digital Lighting and Rendering_.
+
+_This textbook details the application of Hollywood lighting techniques to digital animation. It is focused on lighting for pre-rendered scenes, so not all of the practical aspects are applicable to games and other real-time applications. Nonetheless, the theory discussed is fundamental and useful for our purposes. A free excerpt is available here: http://ptgmedia.pearsoncmg.com/images/9780321928986/samplepages/0321928989.pdf_
+
 ## Movies
 - Wait Until Dark (1967). _[Scene 1](https://www.youtube.com/watch?v=qZsnaOQwOlI)_, _[Scene 2](https://www.youtube.com/watch?v=fO8Z0F_CQ_o)_
 
