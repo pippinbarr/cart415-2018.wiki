@@ -92,7 +92,7 @@ A new issue rises when the main display is split into many screens, each display
 
 # Day N Nite
 ## Screenshot
-![](https://imgur.com/a/2Kydo)
+![](https://imgur.com/a/2Kydo.png)
 _By_: Janos Bocsi
 
 ## Description
