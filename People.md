@@ -117,3 +117,7 @@
 - Process Journal: https://hybrid.concordia.ca/l_hirsh/processjournal/cart415.html
 - GitHub: https: https://github.com/lhirsh
 - Web: Near completion!
+
+## Vincent Gagnon
+- [GitHub](https://github.com/skeezy)
+- [Web](skeezy.carbonmade.com)
