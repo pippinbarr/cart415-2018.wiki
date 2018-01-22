@@ -112,11 +112,6 @@ _When going over films that I could use as references of how the camera can add 
 
 _The Petrified Forest is an obscure film from 1936 that features Humphrey Bogart, of Casablanca fame, as a gangster that takes over a roadside diner. It’s a sort of predecessor to the film noir genre, and like many films from its era, is very stage-like in that it takes place within a single location for the majority of its run-time. But despite taking place in one room, the camera angles add a lot of personality to it and its characters: in one shot, Bogart’s character is framed so that the horns of a headdress on the wall in back of him are above his head, emphasizing his devilish nature._
 
-
-# Fadels ' lighting/camera reference (Luigi's Ghost Mansion) (https://www.youtube.com/watch?v=x5hJcjJ1Lb4)
-This is a mini-game found within a Wii U game called NintendoLand, in which the lighting and perspective play a huge role in the game. One person is on a touch pad where they control a ghost trying to catch the other players, where as the other 3 players are on the TV using literally there flashlights in order to find the ghost, and when lightning strikes, the ghost can be seen by everyone .
-
-
 # Rebecca's Lights, Camera References
 ## Words
 _What's in a game (vs a movie)?_
@@ -198,9 +193,9 @@ _Bioshock's lighting is "unrealistic" in the best way. Reminiscent of German exp
 - Justin Dise Filmmaking 101: Camera Shot Types https://www.bhphotovideo.com/explora/video/tips-and-solutions/filmmaking-101-camera-shot-types This article talks about the basic types of camera shots and camera angles as well as it's intended use. A good reference as a starting point and to gain a general understanding of some key concepts in camera work because the shot can make or break the film. This same principle is true for video games to a slightly lesser degree. 
 
 ## Videos
-- 50 Game Camera Mistakes (Talk by John Nesky at GDC 2014) This talk is done by the creator of Journey and goes over some of the common mistakes seen in games with poor camera choices  he also covers some possible fixes for these problems in pseudo code for anyone wanting to attempt to implement his ideas into their project. 
+- 50 Game Camera Mistakes (Talk by John Nesky at GDC 2014) https://www.youtube.com/watch?v=C7307qRmlMI& This talk is done by the creator of Journey and goes over some of the common mistakes seen in games with poor camera choices  he also covers some possible fixes for these problems in pseudo code for anyone wanting to attempt to implement his ideas into their project. 
 
-- How Cameras in Side-Scrollers Work (Talk by Itay Keren at GDC 2015) This is a more technical talk done by the creator of Mushroom 11 where he goes into an in depth look at different camera issue that he had with his game and how he addressed them. He also talks about sensory signals as a method to think about how to scroll in a side scrolling game without making your player sick.
+- How Cameras in Side-Scrollers Work (Talk by Itay Keren at GDC 2015) https://www.youtube.com/watch?v=pdvCO97jOQk& This is a more technical talk done by the creator of Mushroom 11 where he goes into an in depth look at different camera issue that he had with his game and how he addressed them. He also talks about sensory signals as a method to think about how to scroll in a side scrolling game without making your player sick.
 
 ## Games
 -  Electronic Arts (Dead Space 2) https://www.ea.com/games/dead-space/dead-space-2 This game uses some interesting lighting in order to invoke a scary atmosphere with its use of light and shadow.   
@@ -258,7 +253,7 @@ _While this book is pretty much the holy sciptures of comics, it also have a uni
 _A classic film of 17 seconds. This experiment shows the effects of editing (aka montage) in their purest forms. Going back and forth between an actor's dramatic expression and different situations. The actor's footage stays the same throughout the film, but the emotion associated to him changes nontheless._
 
 ## Games
-- SL Clarke. _Rooftop Cop_. [Link](https://www.youtube.com/watch?v=GEcK1TRkPaM)
+- SL Clarke. _Rooftop Cop_. [Link](https://youtu.be/ms5ocw8Ety4?t=7m8s)
 
 _Rooftop Cop is a collection of five experimental game vignettes. I am interested in the fourth one, where the player has to build a raft drifting away. At the center of it: a torch that acts as the only source of lighting. The player can collect resources to feed the fire, and grow it bigger. The interesting aspect of it is that the lighting is controlling the progression of the scene: as the torch grows bigger, it reveals more of the level, and expand possibilities._
 
@@ -504,14 +499,15 @@ _Small Article regarding principles of lighting in games. They explain what is i
 _ Article with a lot of examples on how lighting has an importance in games. They overview multiple games with interesting lighting principles._
 
 ## Games
-- Outlast- by Red Barrels (http://2.bp.blogspot.com/-RPiQW4t7LYc/UyNQq7x0NYI/AAAAAAAAAMA/8Ay6Yj4EcoE/s1600/2013-08-27_00035-100055877-orig.jpg)
+- Outlast- by Red Barrels
 
 _Outlast is a first person horror game that rely heavily on lighting, or lack of lighting. Most areas of the games has total pitch dark spaces, which helps a lot the hostility of the environment. For the complete dark areas, as a player you need to use your hand camera in night mode, which gives another noisy lighting effect, to understand what is going on. The lack of lighting encourages the player to wonder what is going on in any dark corners._
 
-- Ico by Team Ico (https://static.giantbomb.com/uploads/original/0/8371/482648-ico__4_.jpg)
+- Ico by Team Ico
 
 _A Playstation 2 classic, that integrates darker themed areas and lighter themed areas. Every time, monsters appear in the game, the screen will get darker. As the enemies are shadow monsters, it helps the player to recognize that dark means bad_
 
-- Deadlight by Tequila Works (https://d37x086vserhlm.cloudfront.net/wp-content/uploads/2015/01/05041652/deadlight.jpg)
+- Deadlight by Tequila Works--
 
 _Similar to Inside by Playdead, they incorporate some interesting lighting principles in the background. By making the background, a bit blurry, darker and gray, the it gives the game a sense of depth even if the game is a 2.5 game rather than a 3D game. With that kind of lighting, as the player, you don't really want to explore the depth as it seems to be hopeless. _
+
