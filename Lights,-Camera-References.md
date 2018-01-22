@@ -448,3 +448,28 @@ _Famous for it's use of Montage Editing, I used the longing shadows as inspirati
 - [Kingdom: New Lands](http://www.kingdomthegame.com/)
 
 _Kingdom: New Lands builds upon the award-winning gameplay and mystery of Kingdom by introducing an abundance of new content to the IGF-nominated title while maintaining the simplicity and depth that legions of monarchs have come to experience and enjoy._
+
+# Corinne's Lights, Camera references
+
+## Videos
+- PlanetKid, KickThePj (2014) (https://www.youtube.com/watch?v=Q4aoeaGUtPs)
+
+_The story jumps back and forth with the protagonist capturing the lost creatures (black and white) and talking in his room (color). The color scenes feel personal since the camera is close to the characters face, but the black and white Parts allow our quote hero to quote open up and be quote vulnerable to a situation. 
+
+- Strange Christmas,  KickThePj (2014) (https://www.youtube.com/watch?v=COcoZqfu4Ds)
+
+_The character Chef, is constantly bathed in a red light while talking to the protagonist while talking about Santa Claus. The light is an effective tool to show the chefs malicious nature.
+
+- Smokey Saloon, KickThePj (2013) (https://www.youtube.com/watch?v=HHgLe9_Vy6E)
+
+_This video is a great example of telling a good story with light. When the protagonist enters the saloon he is greeted by the bartender and black creatures. The saloon has no light and is smothered and smoked, leaving a creepy and ominous feeling. The protagonist tries to fight off the creatures with the light of a flashlight, but his efforts only stun them for short time. Leaving the audience with a sense of dread.
+
+- Treasure Planet (November 5, 2002) (https://www.youtube.com/watch?v=A24E6-mw6Dg)
+
+_This scene has Jim Hawkins facing off against the Pirates crew. The majority of the film takes place on the RLS Legacy which was created in deep canvas (a 2d character interaction with a 3D environment) Allowing for the animators to save time when needing to do more complicated animations when the entire scene spend a hundred eighty degrees or if a sense of vertigo is needed. 
+
+- Tarzan Deep Canvas Demo (https://www.youtube.com/watch?v=RZA6nitNeYw)
+Explanation of what deep canvas is.
+
+
+## Games
