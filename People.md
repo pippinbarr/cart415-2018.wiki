@@ -107,3 +107,8 @@
 - [Process Journal](https://github.com/talfonsofrancis/cart415/wiki/Process-Journal)
 - [Cart415 GitHub](https://github.com/talfonsofrancis/cart415/wiki)
 - [Bio](https://kidssearch.com/picsearch/images/possum-pic-1024x768-fb26aeb.png)
+
+## Edwin Lucu
+- [Process Journal](https://github.com/caffeinatedstudent/CART415/wiki/Progress-Journal)
+- [GitHub](https://github.com/caffeinatedstudent)
+- [Web](https://hybrid.concordia.ca/e_ucu/)
