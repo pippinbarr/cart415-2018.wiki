@@ -38,6 +38,9 @@ For next week:
 - Studio time for [[Lights, Camera Project]], full prototype due in two weeks
 - Pippin checks each [[Lights, Camera Rough Prototype]] for grading
 
+For tonight:
+- Make sure you put your rough prototype on the [[Lights, Camera Rough Prototype]] page
+
 For next week:
 - Work on the [[Lights, Camera Project]], aim to have something playtestable for class
 
