@@ -397,3 +397,21 @@ _While dungeon crawling in Persona 5, one must establish an "infiltration route"
 - _["Understanding the Importance of Lighting for Games"](https://www.pluralsight.com/blog/film-games/understanding-the-importance-of-lighting-for-games)_
 
 _This article highlights the importance of lighting in film and games, namely the effect lighting has on the mood of the environment and how it can make or break the aesthetic._
+
+# Vito Lapolla's Lights, Camera References
+
+## Video
+
+* [The Godfather Explained: Cinematography of Shadows](https://www.youtube.com/watch?v=reaU40elX7c)
+
+The lighting in The Godfather is impeccable. The lighting evolves throughout the movie and is and so well thought out in every single scene. The video goes though and explains in great detail the thoughts and reasoning behind the lighting and cinematography in the film.
+
+## Games
+
+* [Everything Is Better In First Person](https://kotaku.com/everything-is-better-in-first-person-1786152938)
+
+This article contains a collection of games that utilize the camera in the first person and the author is out to prove that every game idea is improved by putting it in first person. The article ends with a link to an interesting version of first person Tetris.
+
+* [FPS-MAN | First Person Pac-Man](https://youtu.be/E2JVzioS1Fc)
+
+FPS-MAN was one of the games in the previous article listed and is my favorite because of the way it subverts the classic Pac-Man game we grew up playing. The first person camera creates suspense when walking down the narrow hallways and turning the corner because you know that the ghosts are coming.
