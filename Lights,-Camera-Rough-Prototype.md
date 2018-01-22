@@ -37,17 +37,17 @@ For my lights, camera prototype, I wanted to create an experience in which camer
 
  # From the Shadows
  
-## Screenshots of game
+## Screenshots
 
 ![](https://i.imgur.com/Fnlf7pr.png)
 ![](https://i.imgur.com/R7bJqEe.png)
 __By__: Edwin Lucu
  
 
-## Description of game
+## Description
 [Link to Rough Prototype](https://github.com/caffeinatedstudent/CART415/tree/Lights%2C-Camera-Project)
 
-A different take on the game that grants the player(s) an increased sense of urgency. The directional light rotates around the scene and once the shadows of certain objects are set to a certain length or, in other words, the angle of the directional light specifically, the ambient color will switch to a red color, and enemies will spawn at predestined locations. This will mean more enemies to fight to achieve victory. Of course, this also gives the player(s) an incentive to finish the match more quickly
+A different take on the game that grants the player(s) an increased sense of urgency. The directional light rotates around the scene and once the shadows of certain objects are set to a certain length or, the angle of the directional light specifically, the ambient color will switch to a red color, and enemies will spawn at predestined locations. This will mean more enemies to fight to achieve victory. Of course, this also gives the player(s) an incentive to finish the match more quickly
 
 
 
