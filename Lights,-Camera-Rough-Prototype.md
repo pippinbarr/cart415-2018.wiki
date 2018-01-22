@@ -72,8 +72,8 @@ You are a camera located on a tanks highway but you are stuck in traffic. Your a
  # Don’t do it
 ## Screenshots
 
-![](https://imgur.com/BTFeU9X)
-![](https://imgur.com/kIjhr8N)
+![](http://i66.tinypic.com/24lmmgi.png)
+![](http://i66.tinypic.com/1zez0ht.jpg)
 __By__: Laura Hirsh
 
 ## Description
