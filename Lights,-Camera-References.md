@@ -158,12 +158,15 @@ _The scene I've linked uses forced camera perspective like in the Paths of Glory
 # Joshua Murphy's Lights, Camera references
 
 ## Words
-
 - Jeremy Birn. _Digital Lighting and Rendering, 3rd ed._.
 
 _This textbook details the application of Hollywood lighting techniques to digital animation. It is focused on lighting for pre-rendered scenes, so not all of the practical aspects are applicable to games and other real-time applications. Nonetheless, the theory discussed is fundamental and useful for our purposes. A free pdf of the first edition is available here (I'm not sure how much difference there is between this and the 3rd edition): https://theswissbay.ch/pdf/Gentoomen%20Library/Game%20Development/Designing/Digital%20Lighting%20and%20Rendering.pdf_
 
 ## Movies
+- _[Cosmic Zoom (1968).](https://www.youtube.com/watch?v=VgfwCrKe_Fk)_
+
+_This short film from the National Film Board of Canada starts at human scale, then slowly zooms out and out until it reaches the limits of our understanding of the universe. It quickly reverts to human scale, then slowly zooms in and in until it is depicting subatomic particles. This film shows how effective it can be to focus on a single camera technique and push it beyond its normal uses._
+
 - Wait Until Dark (1967). _[Scene 1](https://www.youtube.com/watch?v=qZsnaOQwOlI)_, _[Scene 2](https://www.youtube.com/watch?v=fO8Z0F_CQ_o)_
 
 _A blind woman (Audrey Hepburn) is harassed in her own home by some thugs (led by Alan Arkin). She breaks all of the lights in the house so as to gain an advantage in the familiar surroundings. However, she forgets about the refrigerator light, which nearly leads to her death. Wait Until Dark flips the notion that darkness favors the predator._
@@ -171,13 +174,14 @@ _A blind woman (Audrey Hepburn) is harassed in her own home by some thugs (led b
 ![](https://i.imgur.com/0karO3H.gif)
 
 ## Games
-- 2K. _[Bioshock](https://www.2kgames.com/bioshock/)_
+- 2K Games. _[Bioshock (2007)](https://www.2kgames.com/bioshock/)_
 
-_Bioshock's lighting is "unrealistic" in the best way. Reminiscent of German expressionist cinema, the game uses high contrast lighting and twisted shadows to evoke horror and disgust in a poisoned and rotting utopia. Note the similarity between the screenshots below, one from Bioshock in 2007 and the other from F.W. Murnau's Nosferatu from 1922._
+_Bioshock's lighting is "unrealistic" in the best way. Reminiscent of German expressionist cinema, the game uses high contrast lighting and twisted shadows to evoke horror and disgust in a poisoned and rotting utopia. Note the similarity between the screenshots below, one from Bioshock and the other from F.W. Murnau's Nosferatu (1922)._
 
 ![](http://news.softpedia.com/images/extra/GAMES/large/Bioshock_rew_003-large.jpg)
 
 ![](http://dev.centerforcreativemedia.com/wp-content/uploads/2015/01/WorldofLightandShadow_4.jpg)
+
 
 # Janos Bocsi's Lights, Camera references
 
