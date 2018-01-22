@@ -162,7 +162,12 @@ _The scene I've linked uses forced camera perspective like in the Paths of Glory
 
 _A blind woman (Audrey Hepburn) is harassed in her own home by some thugs (led by Alan Arkin). She breaks all of the lights in the house so as to gain an advantage in the familiar surroundings. However, she forgets about the refrigerator light, which nearly leads to her death. Wait Until Dark flips the notion that darkness favors the predator._
 
-To be continued...
+## Games
+- 2K. _[Bioshock](https://www.2kgames.com/bioshock/)_
+
+_Bioshock's lighting is "unrealistic" in the best way. Reminiscent of German expressionist cinema, the game uses high contrast lighting and twisted shadows to evoke horror and disgust in a poisoned and rotting utopia._
+
+![](http://news.softpedia.com/images/extra/GAMES/large/Bioshock_rew_003-large.jpg)
 
 # Janos Bocsi's Lights, Camera references
 
