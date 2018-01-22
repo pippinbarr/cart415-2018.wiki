@@ -429,3 +429,22 @@ _A short, experimental 3D animated film from 2008 about a "troubled relationship
 - Gears for Breakfast. _[A Hat in Time](http://hatintime.com/)_
 
 _A really cute 3D platformer that came out in late 2017. I think it's a great example of effective lighting in a more cartoon-styled video game. It's both functional and very atmospheric at times; it utilizes fog and extreme light and shadows when necessary (and even makes reference to genres such as film noir), but also knows when to show restraint and just let the game be fun and accessible to play. The colour palette is also quite delightful at times!_
+
+# Edwin's Lights, Camera references
+
+## Words
+-  [Ambient Lighting](https://unity3d.com/learn/tutorials/topics/graphics/ambient-lighting?playlist=17102)
+
+_Unity resource and introduction ambient lighting._
+
+
+## Videos
+- [Odessa Steps sequence of Battleship Potemkin](https://www.youtube.com/watch?v=JecXKK2rmCc)
+
+_Famous for it's use of Montage Editing, I used the longing shadows as inspiration, the sense of urgency that came with it in my lights, camera project._
+
+## Games
+
+- [Kingdom: New Lands] (http://www.kingdomthegame.com/)
+
+_Kingdom: New Lands builds upon the award-winning gameplay and mystery of Kingdom by introducing an abundance of new content to the IGF-nominated title while maintaining the simplicity and depth that legions of monarchs have come to experience and enjoy._
