@@ -68,3 +68,18 @@ __By__: Sam Bourgault
 
 ## Description
 You are a camera located on a tanks highway but you are stuck in traffic. Your ability to pierce the most solid carcass with your sight lets you see inside the tanks that are moving slowly towards an end. This prototype strives to discover the humanity within the metal frame of the destroying machine. It could be pushed further by adding conversation between the pilots of the tanks.
+
+ # Don’t do it
+## Screenshots
+
+![](https://imgur.com/BTFeU9X)
+![](https://imgur.com/kIjhr8N)
+__By__: Laura Hirsh
+
+## Description
+[Link to Rough Prototype](https://drive.google.com/file/d/1hE0SxIuJqrgJjwGUIcgZvbgg6ovsry62/view?usp=sharing)
+
+Through the use of a rotating camera, flashing lights, and vocal annoyances it’s intended that the players find it nearly impossible to come near one another and hit one another, thus defeating their purpose as tanks. In another version, the game plane expands as they explore the world rather than face each other as opponents (can’t get build to work for the expanding boundaries game), however the lighting and camera effects of this game make for increasing difficulty for players intending to shoot one another. 
+
+
+
