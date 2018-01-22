@@ -101,3 +101,14 @@ _By_: Janos Bocsi
 I implemented a day and night cycle with a particle star field in order to create a game where the tank is being chased in the dark. During the day there would be a rest where the tank can prepare for the night. This idea came about from a game of cat and mouse but I wanted to try and give it an interesting twist. 
 
 
+
+# Out of the Darkness
+ 
+![](https://imgur.com/a/YG8H0)
+__By__: Joshua Murphy
+ 
+
+## Description
+[Builds](https://github.com/jcfmurphy/415-Builds)
+
+For this prototype I wanted to flip the idea that darkness favors the predator over the prey. The map starts in darkness, but each shell leaves behind a point light when it impacts, so the world gets illuminated as the tanks shoot at one another. The tanks take turns being the "predator", with each turn lasting 5 seconds or until the player shoots. The "prey" has its UI turned off so that it can hide in the darkness. As the map lights up there are fewer and fewer places to hide, however. 
