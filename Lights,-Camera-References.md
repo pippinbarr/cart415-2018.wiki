@@ -532,30 +532,30 @@ _ A look at the unity documentation site to get a better sense of camera functio
  
 ## Film
 
-- Stanley Kubrick. _[A Space Odyssey](https://www.youtube.com/watch?v=-RGGK2uyJOw)_
-_ Much of the concept of my breakout surrounds itself in the ability to make players feel confused and disoriented when close to one another. I began with thinking in the direction of a rotating camera and thinking about disorienting shots in movies. This scene from A Space Odyssey inspired a rotating camera in my game (although much slower in the film.)_
+- Stanley Kubrick. _[A Space Odyssey] (https://www.youtube.com/watch?v=-RGGK2uyJOw)_
+_ -Much of the concept of my breakout surrounds itself in the ability to make players feel confused and disoriented when close to one another. I began with thinking in the direction of a rotating camera and thinking about disorienting shots in movies. This scene from A Space Odyssey inspired a rotating camera in my game (although much slower in the film.)_
 
 
 - Camera _[ Gopro orbit ] (https://www.youtube.com/watch?v=4Eg231FGwRo)_ 
-_Recently people have been attaching Gopro cameras to selfie sticks or ropes for a panning effect that follows a target (the one holding the gopro) and quickly shifts around the surrounding area._
-_ I wanted to mimic this effect in my own game as the intention was to disorient the players once their tanks moved close together. If the tanks meet one another, the same of this go pro camera orbit effect is achieved._
+_ - Recently people have been attaching Gopro cameras to selfie sticks or ropes for a panning effect that follows a target (the one holding the gopro) and quickly shifts around the surrounding area._
+_ - I wanted to mimic this effect in my own game as the intention was to disorient the players once their tanks moved close together. If the tanks meet one another, the same of this go pro camera orbit effect is achieved._
 
 
-- Tim Sessler and Brandon Bray. _[Balance](http://www.timsessler.com/balance-1/)_
-_Drone and helicopter aerials_
-_Again another example of disorientation accomplished by a rotating camera, use of focal points also used._
+- Tim Sessler and Brandon Bray. _[Balance] (http://www.timsessler.com/balance-1/)_
+_ - Drone and helicopter aerials_
+_ - Again another example of disorientation accomplished by a rotating camera, use of focal points also used._
 
 
 - David Sandberg. _[Lights Out] (https://www.youtube.com/watch?v=6LiKKFZyhRU)_
-_ Drastic change in lighting from full light to no light (no light typically being associated with danger) can lead to eerie discomfort. Making it difficult to see also makes it more difficult to play the game, thus the idea is that players will take better to the well lit environment._
+_ - Drastic change in lighting from full light to no light (no light typically being associated with danger) can lead to eerie discomfort. Making it difficult to see also makes it more difficult to play the game, thus the idea is that players will take better to the well lit environment._
 
 
 - Lighting _[Strobe Lights] (https://www.youtube.com/watch?v=hFmBafka0kc)_
-_ A scene from the movie Kickass directed by Matthew Vaughn._
-_ Strobe lights easily confuse and alarm making them an ideal influence to the lighting system in my game._
+_ -A scene from the movie Kickass directed by Matthew Vaughn._
+_ -Strobe lights easily confuse and alarm making them an ideal influence to the lighting system in my game._
 
 ## Games
 
 - Unreal Engine. _[Goat Simulator] (https://www.youtube.com/watch?v=BC-dWO5O7_E)_ 
-_ A glitch_
-_ Most games try to avoid a crazy rotating camera because it makes for playing the game frustrating and confusing. I wanted this effect._
+_ -A glitch_
+_ -Most games try to avoid a crazy rotating camera because it makes for playing the game frustrating and confusing. I wanted this effect._
