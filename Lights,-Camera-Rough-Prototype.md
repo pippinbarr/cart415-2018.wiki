@@ -82,7 +82,7 @@ __By__: Laura Hirsh
 
 Through the use of a rotating camera, flashing lights, and vocal annoyances it’s intended that the players find it nearly impossible to come near one another and hit one another, thus defeating their purpose as tanks. In another version, the game plane expands as they explore the world rather than face each other as opponents (can’t get build to work for the expanding boundaries game), however the lighting and camera effects of this game make for increasing difficulty for players intending to shoot one another. 
 
-# Distortion Tank
+# Distortion World
 ## Screenshot
 ![](https://i.imgur.com/dk2mv81.jpg)
 _By_: Roberto Gutierrez
