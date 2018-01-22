@@ -559,3 +559,29 @@ _ -Strobe lights easily confuse and alarm making them an ideal influence to the 
 - Unreal Engine. _[Goat Simulator] (https://www.youtube.com/watch?v=BC-dWO5O7_E)_ 
 _ -A glitch_
 _ -Most games try to avoid a crazy rotating camera because it makes for playing the game frustrating and confusing. I wanted this effect._
+
+#Patrick Vasile's Lights, Camera References
+
+##Videos
+
+- Saw (2004) (Adams Apartment Scene) https://www.youtube.com/watch?v=_-x9YSz2Y3o
+
+_A scene from the film Saw which involves the character Adam using his cameras flash in order to light up his dark apartment. The video speaks for itself.
+
+- Military Flare: Let there be light https://www.youtube.com/watch?v=MQzaT1CLHcw
+
+_In this video it displays the use of a military flare, and the illuminating power it has. Playing on the idea of military being blind without their military devices.
+
+##Games
+
+- Outlast (2013) https://youtu.be/Q6zKMX3eNpE?t=10m9s
+
+This is a game that plays on the aspect of being in the dark, which i enjoy and find interesting. Allowing for the player to be in complete darkness at times (if they chose not to use their camera light)
+
+- Amnesia: The Dark Descent (2010) https://www.youtube.com/watch?v=JEHPwAvrc_U
+
+Here is another game that creates an another interesting environment for the player to navigate mainly due to the nature of the lighting. The lighting itself allows for the player to for one, feel scared that anything can pop out at any given moment, but also allow for the player to swallowed by the darkness to which they can't tell what is going on around them.
+
+- GoldenEye 007 (1997) https://www.youtube.com/watch?v=fVD8G3whV6U
+
+The use of split screen is something that has almost fully died due to the nature of online multiplayer games. It seems as if its a relic in which we hardly see in games anymore.
