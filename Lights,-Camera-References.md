@@ -560,9 +560,9 @@ _ -Strobe lights easily confuse and alarm making them an ideal influence to the 
 _ -A glitch_
 _ -Most games try to avoid a crazy rotating camera because it makes for playing the game frustrating and confusing. I wanted this effect._
 
-#Patrick Vasile's Lights, Camera References
+# Patrick Vasile's Lights, Camera References
 
-##Videos
+## Videos
 
 - Saw (2004) (Adams Apartment Scene) https://www.youtube.com/watch?v=_-x9YSz2Y3o
 
@@ -572,7 +572,7 @@ _A scene from the film Saw which involves the character Adam using his cameras f
 
 _In this video it displays the use of a military flare, and the illuminating power it has. Playing on the idea of military being blind without their military devices.
 
-##Games
+## Games
 
 - Outlast (2013) https://youtu.be/Q6zKMX3eNpE?t=10m9s
 
