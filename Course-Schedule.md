@@ -17,14 +17,14 @@ For next week:
 
 ---
 
-# Week 02 - 15 January 2018 - [[Lights, Camera]] I
+# ~~Week 02 - 15 January 2018 - [[Lights, Camera]] I~~
 
 - [[Week 02 Schedule]]
 - The [[Lights, Camera Project]] is assigned, rough prototype due next week
 - Studio time
 
 For next week:
-- Complete the [[Lights, Camera Project]] Rough Prototype
+- Complete the [[Lights, Camera Project Rough Prototype]]
 - Submit information on the [[Lights, Camera Rough Prototype]] page
 - Contribute your references to the [[Lights, Camera References]] page
 - Be ready to help lead and shape the discussion according to your references
@@ -33,10 +33,10 @@ For next week:
 
 # Week 03 - 22 January 2018 - [[Lights, Camera]] II
 
-- Playtesting and class discussion of rough [[Lights, Camera Project]] prototypes
-- Students lead further discussion of lighting and cameras (see [[Lights, Camera References]])
-- [[Lights, Camera Project]] continues, completed prototype is due in two weeks
-- Studio time
+- Student-led discussion of lighting and cameras via [[Lights, Camera References]])
+- Demonstration of Pippin's approach to building on top of the tutorial project with new prefabs and script subclassing
+- Studio time for [[Lights, Camera Project]], full prototype due in two weeks
+- Pippin checks each [[Lights, Camera Rough Prototype]] for grading
 
 For next week:
 - Work on the [[Lights, Camera Project]], aim to have something playtestable for class
@@ -46,7 +46,7 @@ For next week:
 # Week 04 - 29 January 2018 - [[Lights, Camera]] III
 
 - Playtesting and class discussion of any new prototypes or progress people have to show
-- [[Lights, Camera Project]] continues, completed prototype is due next week
+- [[Lights, Camera Project]] continues, [[Lights, Camera Full Prototype]] is due next week
 - Studio time
 
 For next week:
@@ -57,9 +57,9 @@ For next week:
 
 # Week 05 - 5 February 2018 - [[Sound]] I
 
-- Playtesting and class discussion of completed [[Lights, Camera Project]] prototypes
+- Playtesting and class discussion of completed [[Lights, Camera Project Full Prototype]]
 - Pippin leads discussion of sound (see [[Sound References]])
-- The [[Sound Project]] is assigned, rough prototype due next week
+- The [[Sound Project]] is assigned, [[Sound Rough Prototype]] due next week
 - Studio time
 
 ---
