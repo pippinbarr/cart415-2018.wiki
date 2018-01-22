@@ -45,7 +45,8 @@ __By__: Edwin Lucu
  
 
 ## Description
-[Link to Rough Prototype](https://github.com/caffeinatedstudent/CART415/tree/Lights%2C-Camera-Project)
+[Link to Project Branch with Rough Prototype](https://github.com/caffeinatedstudent/CART415/tree/Lights%2C-Camera-Project)
+[[Standalone Rough Prototype Build]](https://github.com/caffeinatedstudent/CART415/tree/Rough-Prototype-Build)
 
 A different take on the game that grants the player(s) an increased sense of urgency. The directional light rotates around the scene and once the shadows of certain objects are set to a certain length or, the angle of the directional light specifically, the ambient color will switch to a red color, and enemies will spawn at predestined locations. This will mean more enemies to fight to achieve victory. Of course, this also gives the player(s) an incentive to finish the match more quickly.
 
