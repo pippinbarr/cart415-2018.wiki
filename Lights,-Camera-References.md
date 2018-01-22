@@ -473,3 +473,15 @@ Explanation of what deep canvas is.
 
 
 ## Games
+
+- Kingdom Hearts 1 (March 28, 2002)
+Opening Cinematic
+(https://www.youtube.com/watch?v=0nKizH5TV_g)
+
+- Final Fantasy 8 (1999)
+Opening Cinematic
+(https://www.youtube.com/watch?v=XyBensMp_MA)
+
+Most games that I've played will jump straight into the gameplay, especially if the game is predominantly story-based. However, without much / any dialogue the audience is introduced to the protagonist and secondary characters that give the audience an idea of what is to expect based on the tone.
+ Both openings benefits from creative transitions to help tell their respective stories. In Kingdom Hearts, Sora the protagonist, comes across his friends Riku and Kairi. In both instances he is separated from both of them, but he tries to reach out to them as they get further away. The theme of finding lost friends is a major plot Point throughout the game.
+ In Final Fantasy 8  the protagonist, Squall, is seen fighting with his rival Seifer. However, this is not the the only time we see the two fight as Seifer will show up on multiple occasions to hinder Squall in his missions. 
