@@ -104,7 +104,7 @@ I implemented a day and night cycle with a particle star field in order to creat
 
 # Out of the Darkness
  
-![](https://imgur.com/a/YG8H0)
+![](https://imgur.com/AqVb8Fh)
 __By__: Joshua Murphy
  
 
