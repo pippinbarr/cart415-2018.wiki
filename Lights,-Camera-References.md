@@ -167,9 +167,11 @@ _A blind woman (Audrey Hepburn) is harassed in her own home by some thugs (led b
 ## Games
 - 2K. _[Bioshock](https://www.2kgames.com/bioshock/)_
 
-_Bioshock's lighting is "unrealistic" in the best way. Reminiscent of German expressionist cinema, the game uses high contrast lighting and twisted shadows to evoke horror and disgust in a poisoned and rotting utopia._
+_Bioshock's lighting is "unrealistic" in the best way. Reminiscent of German expressionist cinema, the game uses high contrast lighting and twisted shadows to evoke horror and disgust in a poisoned and rotting utopia. Note the similarity between the screenshots below, one from Bioshock in 2007 and the other from F.W. Murnau's Nosferatu from 1922._
 
 ![](http://news.softpedia.com/images/extra/GAMES/large/Bioshock_rew_003-large.jpg)
+
+![](http://dev.centerforcreativemedia.com/wp-content/uploads/2015/01/WorldofLightandShadow_4.jpg)
 
 # Janos Bocsi's Lights, Camera references
 
