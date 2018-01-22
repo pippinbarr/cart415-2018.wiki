@@ -200,6 +200,8 @@ _Bioshock's lighting is "unrealistic" in the best way. Reminiscent of German exp
 ## Games
 -  Electronic Arts (Dead Space 2) https://www.ea.com/games/dead-space/dead-space-2 This game uses some interesting lighting in order to invoke a scary atmosphere with its use of light and shadow.   
 
+-  Square Enix (Drakengard) https://www.youtube.com/watch?v=oDk4gRLVmcc transition of flying to ground player.
+
 # Roberto Gutierrez Lights, Camera references
 
 ## Words
