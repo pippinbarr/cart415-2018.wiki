@@ -26,7 +26,7 @@ __By__: Rebecca Goodine
 
 With this week’s rough prototype I focused on narrowing my project towards a single thematic approach: <i> “an eye for an eye makes the whole world blind.”</i> Above are two of the experiments made with this direction. In the first linked file I’ve taken the space bar and return keys normally used for shooting and instead added a new camera that blocks the enemy target from the shooter's sight. In the second, I’ve also made it so that the main directional lighting source in the environment leaves the scene when the other player is killed. 
 
- # War Projectors
+ # War Projections
 
 ![](https://i.imgur.com/DEdXok4.png)
 __By__: Alexander Kozina
