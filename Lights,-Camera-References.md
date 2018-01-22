@@ -505,9 +505,10 @@ _ Article with a lot of examples on how lighting has an importance in games. The
 
 _Outlast is a first person horror game that rely heavily on lighting, or lack of lighting. Most areas of the games has total pitch dark spaces, which helps a lot the hostility of the environment. For the complete dark areas, as a player you need to use your hand camera in night mode, which gives another noisy lighting effect, to understand what is going on. The lack of lighting encourages the player to wonder what is going on in any dark corners._
 
-- Ico by Team Ico
 
-_A Playstation 2 classic, that integrates darker themed areas and lighter themed areas. Every time, monsters appear in the game, the screen will get darker. As the enemies are shadow monsters, it helps the player to recognize that dark means bad_
+- Shadow of the Colossus by Team Ico (https://www.youtube.com/watch?v=IZ9Q34MZkRw)
+
+The camera is heavily used to help make a comparison of height between the main character and the Colossi. Specially when the main character is in combat and trying to defeat a Colossus. The camera looks up to this huge stone Colossus and really makes you feel small and wonder how you are going to take it down._
 
 - Deadlight by Tequila Works--
 
