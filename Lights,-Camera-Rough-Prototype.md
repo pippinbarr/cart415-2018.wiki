@@ -163,3 +163,16 @@ __Team__: Kyle Gapulan
 ## Description
 
 For the first lights and camera prototype, I want to give the environment more importance since its current state does not encourage players to explore it. To do so, I want to emphasize shadows by extending them and giving them a purpose in TANKS. Because most of the action currently takes place in the same general area (a space that is fairly open), I want to push tanks into areas they normally probably wouldn’t be in in the base version of the game. To do so, I want to make tanks have their health drain when they are in direct sunlight and have their health regenerate in the shadows. I realize that this may cause players to “camp” in certain areas and attempt to take the opponent down that way. To discourage that, tanks are only allowed to shoot while they are not hiding in the shadows and regenerating health. I am also considering modifying the LevelArt for better strategizing.
+
+# Lonely Tank (WIP title)
+ 
+![](https://i.imgur.com/s2AaIyC.png)
+![](https://i.imgur.com/JM2DYc4.png)
+
+__By__: Pandora Alcorn
+ 
+
+## Description
+[Build](link)
+
+Play as a lonely tank who's searching a bleak, expressionistic landscape in the hopes of finding a friend. Currently you can switch between first person and third person view with the space bar, and the first person view contains a glitch effect. For next week, you'll be able to peer into the buildings around you, observing other tanks in their homes. The other tanks will interact and have brief dialogues with one another, but as the lonely tank, you'll only be able to observe.
