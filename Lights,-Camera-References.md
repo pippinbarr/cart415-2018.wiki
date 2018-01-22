@@ -158,6 +158,10 @@ _The scene I've linked uses forced camera perspective like in the Paths of Glory
 # Joshua Murphy's Lights, Camera references
 
 ## Words
+- [_Introduction to Lighting and Rendering_](https://unity3d.com/learn/tutorials/topics/graphics/introduction-lighting-and-rendering)
+
+_This Unity tutorial is a practical beginner's guide to lighting in Unity. It discusses several tools and settings that I did not know about beforehand._
+
 - Jeremy Birn. _Digital Lighting and Rendering, 3rd ed._.
 
 _This textbook details the application of Hollywood lighting techniques to digital animation. It is focused on lighting for pre-rendered scenes, so not all of the practical aspects are applicable to games and other real-time applications. Nonetheless, the theory discussed is fundamental and useful for our purposes. A free pdf of the first edition is available here (I'm not sure how much difference there is between this and the 3rd edition): https://theswissbay.ch/pdf/Gentoomen%20Library/Game%20Development/Designing/Digital%20Lighting%20and%20Rendering.pdf_
