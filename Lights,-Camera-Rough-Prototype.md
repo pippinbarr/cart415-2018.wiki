@@ -82,5 +82,13 @@ __By__: Laura Hirsh
 
 Through the use of a rotating camera, flashing lights, and vocal annoyances it’s intended that the players find it nearly impossible to come near one another and hit one another, thus defeating their purpose as tanks. In another version, the game plane expands as they explore the world rather than face each other as opponents (can’t get build to work for the expanding boundaries game), however the lighting and camera effects of this game make for increasing difficulty for players intending to shoot one another. 
 
+# Distortion Tank
+## Screenshot
+![](file:///Users/r_utierr/Desktop/Screen%20Shot%202018-01-22%20at%203.33.18%20PM.png)
+_By_: Roberto Gutierrez
+
+## Descripton
+A new issue rises when the main display is split into many screens, each displaying different parts out of sequence. This creates a sort of camera maze in which players must navigate from one place to another by keeping track of the many screens. With each camera displaying a separate level this could result in interesting ways to navigate through the game. With the World feeling distorted and disorienting. Cameras of different sizes and orientations could further add to the confusion. Even more so if they also happen to move.
+
 
 
