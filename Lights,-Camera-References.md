@@ -445,6 +445,6 @@ _Famous for it's use of Montage Editing, I used the longing shadows as inspirati
 
 ## Games
 
-- [Kingdom: New Lands] (http://www.kingdomthegame.com/)
+- [Kingdom: New Lands](http://www.kingdomthegame.com/)
 
 _Kingdom: New Lands builds upon the award-winning gameplay and mystery of Kingdom by introducing an abundance of new content to the IGF-nominated title while maintaining the simplicity and depth that legions of monarchs have come to experience and enjoy._
