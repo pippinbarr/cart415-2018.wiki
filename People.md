@@ -28,7 +28,7 @@
 - GitHub: https://github.com/pandoraalcorn
 
 ## Timothy Thomasson
-- Process Journal: http://timothythomasson.com/CART415/
+- Process Journal: https://github.com/TimothyThomasson/CART415/wiki/Process-Journal
 - Web: http://timothythomasson.com/
 - GitHub: https://github.com/TimothyThomasson
 - Instagram:
