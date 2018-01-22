@@ -124,3 +124,17 @@ __By__: Charles Doucet
 ## Description
 
 Projector will be a different game from *TANKS!*. It will play a lot with lights and ambiance. In this game, you are navigating long corridors from awkward camera points of view (kind of like in Resident Evil). While you are finding your path through passages, impotent lights start turning on. The goal is to avoid being exposed. The tank you are controlling has a little light on his antenna that change colour. Green where you're clear and red when you're spotted. Being exposed for too long kill the screen.
+
+# Keep your light, shoot the shadows
+ 
+## Screenshot of game
+
+![](https://imgur.com/a/alGkQ)
+__Team__: Mélina Lopez-Racine
+ 
+
+## Description of game
+
+Your light is your life, and evil shadow hands want to steal it. Shoot the shadow hands back to kill them, shoot your teammates to save them.
+
+Obviously, still WIP. Players take damage as hands reach them; rather than having a UI to show the health, the light will decrease when players take damage, and will increase as players shoot each other. I'm currently working on the light/dark/shadow to create a more menacing environment + add animation for the hands. Also, Shadow hands spawn randomly across the map. I'll add more spawn points (currently there is 3 points) as players progress. 
