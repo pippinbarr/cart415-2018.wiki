@@ -485,3 +485,29 @@ Opening Cinematic
 Most games that I've played will jump straight into the gameplay, especially if the game is predominantly story-based. However, without much / any dialogue the audience is introduced to the protagonist and secondary characters that give the audience an idea of what is to expect based on the tone.
  Both openings benefits from creative transitions to help tell their respective stories. In Kingdom Hearts, Sora the protagonist, comes across his friends Riku and Kairi. In both instances he is separated from both of them, but he tries to reach out to them as they get further away. The theme of finding lost friends is a major plot Point throughout the game.
  In Final Fantasy 8  the protagonist, Squall, is seen fighting with his rival Seifer. However, this is not the the only time we see the two fight as Seifer will show up on multiple occasions to hinder Squall in his missions. 
+
+# Vincent Gagnon's Lights, Camera references
+
+## Words
+
+-  Lighting Principles for Game Design-- (http://www.peachpit.com/articles/article.aspx?p=174370)
+
+_Small Article regarding principles of lighting in games. They explain what is important and is helpful and it's impact towards game design._
+
+- Light Up Your World: How Lighting Makes All the Difference for Games -- (https://www.pluralsight.com/blog/film-games/understanding-the-importance-of-lighting-for-games )
+
+_ Article with a lot of examples on how lighting has an importance in games. They overview multiple games with interesting lighting principles._
+
+## Games
+- Outlast- by Red Barrels
+
+_Outlast is a first person horror game that rely heavily on lighting, or lack of lighting. Most areas of the games has total pitch dark spaces, which helps a lot the hostility of the environment. For the complete dark areas, as a player you need to use your hand camera in night mode, which gives another noisy lighting effect, to understand what is going on. The lack of lighting encourages the player to wonder what is going on in any dark corners._
+
+- Ico by Team Ico
+
+_A Playstation 2 classic, that integrates darker themed areas and lighter themed areas. Every time, monsters appear in the game, the screen will get darker. As the enemies are shadow monsters, it helps the player to recognize that dark means bad_
+
+- Deadlight by Tequila Works--
+
+_Similar to Inside by Playdead, they incorporate some interesting lighting principles in the background. By making the background, a bit blurry, darker and gray, the it gives the game a sense of depth even if the game is a 2.5 game rather than a 3D game. With that kind of lighting, as the player, you don't really want to explore the depth as it seems to be hopeless. _
+
