@@ -112,3 +112,8 @@
 - [Process Journal](https://github.com/caffeinatedstudent/CART415/wiki/Progress-Journal)
 - [GitHub](https://github.com/caffeinatedstudent)
 - [Web](https://hybrid.concordia.ca/e_ucu/)
+
+## Laura Hirsh
+- Process Journal: https://hybrid.concordia.ca/l_hirsh/processjournal/cart415.html
+- GitHub: https: https://github.com/lhirsh
+- Web: Near completion!
