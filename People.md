@@ -120,4 +120,4 @@
 
 ## Vincent Gagnon
 - [GitHub](https://github.com/skeezy)
-- [Web](skeezy.carbonmade.com)
+- [Web](https://skeezy.carbonmade.com/)
