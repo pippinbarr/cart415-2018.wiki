@@ -138,3 +138,16 @@ __Team__: Mélina Lopez-Racine
 Your light is your life, and evil shadow hands want to steal it. Shoot the shadow hands back to kill them, shoot your teammates to save them.
 
 Obviously, still WIP. Players take damage as hands reach them; rather than having a UI to show the health, the light will decrease when players take damage, and will increase as players shoot each other. I'm currently working on the light/dark/shadow to create a more menacing environment + add animation for the hands. Also, Shadow hands spawn randomly across the map. I'll add more spawn points (currently there is 3 points) as players progress. 
+
+# Spotlights In the Darkness & Atmospheric Aesthetic
+ 
+![](https://i.imgur.com/G0d2oLz.png)
+![](https://i.imgur.com/zgjFNZ8.png)
+
+__By__: Fadel Ragheb
+ 
+
+## Description
+
+In the First prototype, it's the TANKS! game, but in complete darkness (including the map objects & health bar for the tanks), and the only way the players can find each other are via mini spotlights moving around the map. The goal is to create a sense of fear and urgency when players are wandering around without knowing where there opponent is so that it feels almost like a creepy stealth mission.
+In the Second prototype, the TANKS! game is also in darkness, but this time, the tanks themselves are glowing with an eerie red light colour. This is a more aesthetically pleasing look to the game, while not adding much in terms of gameplay.
