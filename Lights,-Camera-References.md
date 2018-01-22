@@ -253,7 +253,7 @@ _While this book is pretty much the holy sciptures of comics, it also have a uni
 _A classic film of 17 seconds. This experiment shows the effects of editing (aka montage) in their purest forms. Going back and forth between an actor's dramatic expression and different situations. The actor's footage stays the same throughout the film, but the emotion associated to him changes nontheless._
 
 ## Games
-- SL Clarke. _Rooftop Cop_. [Link](https://youtu.be/ms5ocw8Ety4?t=7m8s)
+- SL Clarke. _Rooftop Cop_. [Link](https://www.youtube.com/watch?v=GEcK1TRkPaM)
 
 _Rooftop Cop is a collection of five experimental game vignettes. I am interested in the fourth one, where the player has to build a raft drifting away. At the center of it: a torch that acts as the only source of lighting. The player can collect resources to feed the fire, and grow it bigger. The interesting aspect of it is that the lighting is controlling the progression of the scene: as the torch grows bigger, it reveals more of the level, and expand possibilities._
 
@@ -510,4 +510,3 @@ _A Playstation 2 classic, that integrates darker themed areas and lighter themed
 - Deadlight by Tequila Works--
 
 _Similar to Inside by Playdead, they incorporate some interesting lighting principles in the background. By making the background, a bit blurry, darker and gray, the it gives the game a sense of depth even if the game is a 2.5 game rather than a 3D game. With that kind of lighting, as the player, you don't really want to explore the depth as it seems to be hopeless. _
-
