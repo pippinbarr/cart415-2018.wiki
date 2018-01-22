@@ -97,7 +97,7 @@ _One thing that has peaked my interest is how different camera perspectives can 
 ## Games
 - Nintendo. _[Super Paper Mario - "flipping" mechanic](https://youtu.be/NX3dd0Gj6M8?t=4m14s)_
 
-_Super Paper Mario features an incredible mechanic: with the press of a button, Mario can “flip” the camera’s perspective and turn the game’s normally 2D environments into 3D environments. Like the example above, this trick completely transforms the physicality of the game’s environment; hills that were previously just background objects gain a physical presence, while larger, deadly pitfalls become small and easy to avoid._
+_Super Paper Mario features an incredible mechanic: with the press of a button, Mario can “flip” the camera’s perspective and turn the game’s normally 2D environments into 3D environments. Like the example above, this trick completely transforms the physicality of the game’s environment; hills that were previously just background objects gain a physical presence, while larger, deadly pitfalls become small and easy to avoid. (As discussed in class, it references the constructed nature of Mario's environments, by breaking the fourth wall.)_
 
 - Konami. _[Metal Gear Solid 3 - hidden first-person moments](https://youtu.be/Io8kv2-o8uw?t=2m36s)_
 
@@ -501,7 +501,7 @@ _Small Article regarding principles of lighting in games. They explain what is i
 _ Article with a lot of examples on how lighting has an importance in games. They overview multiple games with interesting lighting principles._
 
 ## Games
-- Outlast- by Red Barrels (https://youtu.be/8YHi4-Nh6VY?t=10m17s)
+- Outlast- by Red Barrels
 
 _Outlast is a first person horror game that rely heavily on lighting, or lack of lighting. Most areas of the games has total pitch dark spaces, which helps a lot the hostility of the environment. For the complete dark areas, as a player you need to use your hand camera in night mode, which gives another noisy lighting effect, to understand what is going on. The lack of lighting encourages the player to wonder what is going on in any dark corners._
 
