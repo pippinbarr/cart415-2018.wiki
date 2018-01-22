@@ -87,8 +87,17 @@ Through the use of a rotating camera, flashing lights, and vocal annoyances itâ€
 ![](https://i.imgur.com/dk2mv81.jpg)
 _By_: Roberto Gutierrez
 
-## Descripton
+## Description
 A new issue rises when the main display is split into many screens, each displaying different parts out of sequence. This creates a sort of camera maze in which players must navigate from one place to another by keeping track of the many screens. With each camera displaying a separate level this could result in interesting ways to navigate through the game. With the World feeling distorted and disorienting. Cameras of different sizes and orientations could further add to the confusion. Even more so if they also happen to move.
 
+# Day N Nite
+## Screenshot
+![](https://imgur.com/GINxkqq)
+![](https://imgur.com/FKCn83W)
+![](https://imgur.com/OlbrJ3g)
+_By_: Janos Bocsi
+
+## Description
+I implemented a day and night cycle with a particle star field in order to create a game where the tank is being chased in the dark. During the day there would be a rest where the tank can prepare for the night. This idea came about from a game of cat and mouse but I wanted to try and give it an interesting twist. 
 
 
