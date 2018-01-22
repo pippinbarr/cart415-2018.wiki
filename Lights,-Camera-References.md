@@ -501,7 +501,7 @@ _Small Article regarding principles of lighting in games. They explain what is i
 _ Article with a lot of examples on how lighting has an importance in games. They overview multiple games with interesting lighting principles._
 
 ## Games
-- Outlast- by Red Barrels
+- Outlast- by Red Barrels (https://youtu.be/8YHi4-Nh6VY?t=10m17s)
 
 _Outlast is a first person horror game that rely heavily on lighting, or lack of lighting. Most areas of the games has total pitch dark spaces, which helps a lot the hostility of the environment. For the complete dark areas, as a player you need to use your hand camera in night mode, which gives another noisy lighting effect, to understand what is going on. The lack of lighting encourages the player to wonder what is going on in any dark corners._
 
