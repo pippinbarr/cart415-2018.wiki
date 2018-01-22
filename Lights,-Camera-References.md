@@ -162,6 +162,8 @@ _The scene I've linked uses forced camera perspective like in the Paths of Glory
 
 _A blind woman (Audrey Hepburn) is harassed in her own home by some thugs (led by Alan Arkin). She breaks all of the lights in the house so as to gain an advantage in the familiar surroundings. However, she forgets about the refrigerator light, which nearly leads to her death. Wait Until Dark flips the notion that darkness favors the predator._
 
+![](https://i.imgur.com/0karO3H.gif)
+
 ## Games
 - 2K. _[Bioshock](https://www.2kgames.com/bioshock/)_
 
