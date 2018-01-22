@@ -420,7 +420,7 @@ FPS-MAN was one of the games in the previous article listed and is my favorite b
 
 - Charles Laughton. _[The Night of the Hunter](https://www.youtube.com/watch?v=-N9LnkKQfuc)_
 
-_A black and white movie from 1955, which uses lighting, camera angles and motifs from German Expressionism. High contrast, surrealism and intense shadows all lend to the overarching sinister tones and themes of the movie. _
+_A black and white movie from 1955, which uses lighting, camera angles and motifs from German Expressionism. High contrast, surrealism and intense shadows all lend to the overarching sinister tones and themes of the movie._
 
 - David O'Reilly. _[Please Say Something](http://www.davidoreilly.com/please-say-something/)_
 
