@@ -151,3 +151,15 @@ __By__: Fadel Ragheb
 
 In the First prototype, it's the TANKS! game, but in complete darkness (including the map objects & health bar for the tanks), and the only way the players can find each other are via mini spotlights moving around the map. The goal is to create a sense of fear and urgency when players are wandering around without knowing where there opponent is so that it feels almost like a creepy stealth mission.
 In the Second prototype, the TANKS! game is also in darkness, but this time, the tanks themselves are glowing with an eerie red light colour. This is a more aesthetically pleasing look to the game, while not adding much in terms of gameplay.
+
+# Sneak Attank
+ 
+## Screenshot 
+
+![](https://github.com/kgapula/cart415/blob/lights-assignment-prototype/lights-assignment-proto/tankses-experiments-light/Assets/Documentation/screenshot.png)
+__Team__: Kyle Gapulan
+ 
+
+## Description
+
+For the first lights and camera prototype, I want to give the environment more importance since its current state does not encourage players to explore it. To do so, I want to emphasize shadows by extending them and giving them a purpose in TANKS. Because most of the action currently takes place in the same general area (a space that is fairly open), I want to push tanks into areas they normally probably wouldn’t be in in the base version of the game. To do so, I want to make tanks have their health drain when they are in direct sunlight and have their health regenerate in the shadows. I realize that this may cause players to “camp” in certain areas and attempt to take the opponent down that way. To discourage that, tanks are only allowed to shoot while they are not hiding in the shadows and regenerating health. I am also considering modifying the LevelArt for better strategizing.
