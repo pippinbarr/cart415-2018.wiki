@@ -84,7 +84,7 @@ Through the use of a rotating camera, flashing lights, and vocal annoyances itâ€
 
 # Distortion Tank
 ## Screenshot
-![](file:///Users/r_utierr/Desktop/Screen%20Shot%202018-01-22%20at%203.33.18%20PM.png)
+![](https://i.imgur.com/dk2mv81.jpg)
 _By_: Roberto Gutierrez
 
 ## Descripton
