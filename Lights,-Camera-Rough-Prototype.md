@@ -112,3 +112,16 @@ __By__: Joshua Murphy
 [Builds](https://github.com/jcfmurphy/415-Builds)
 
 For this prototype I wanted to flip the idea that darkness favors the predator over the prey. The map starts in darkness, but each shell leaves behind a point light when it impacts, so the world gets illuminated as the tanks shoot at one another. The tanks take turns being the "predator", with each turn lasting 5 seconds or until the player shoots. The "prey" has its UI turned off so that it can hide in the darkness. As the map lights up there are fewer and fewer places to hide, however. 
+
+
+
+# Projector
+ 
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/spotted_roughPrototype.png)
+__By__: Charles Doucet
+ 
+
+## Description
+[Builds](https://github.com/charlesDouc/CART-415/tree/master/TANKS!)
+
+Projector will be a different game from *TANKS!*. It will play a lot with lights and ambiance. In this game, you are navigating long corridors from awkward camera points of view (kind of like in Resident Evil). While you are finding your path through passages, impotent lights start turning on. The goal is to avoid being exposed. The tank you are controlling has a little light on his antenna that change colour. Green where you're clear and red when you're spotted. Being exposed for too long kill the screen.
