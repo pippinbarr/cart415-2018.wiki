@@ -112,6 +112,11 @@ _When going over films that I could use as references of how the camera can add 
 
 _The Petrified Forest is an obscure film from 1936 that features Humphrey Bogart, of Casablanca fame, as a gangster that takes over a roadside diner. It’s a sort of predecessor to the film noir genre, and like many films from its era, is very stage-like in that it takes place within a single location for the majority of its run-time. But despite taking place in one room, the camera angles add a lot of personality to it and its characters: in one shot, Bogart’s character is framed so that the horns of a headdress on the wall in back of him are above his head, emphasizing his devilish nature._
 
+
+# Fadels ' lighting/camera reference (Luigi's Ghost Mansion) (https://www.youtube.com/watch?v=x5hJcjJ1Lb4)
+This is a mini-game found within a Wii U game called NintendoLand, in which the lighting and perspective play a huge role in the game. One person is on a touch pad where they control a ghost trying to catch the other players, where as the other 3 players are on the TV using literally there flashlights in order to find the ghost, and when lightning strikes, the ghost can be seen by everyone .
+
+
 # Rebecca's Lights, Camera References
 ## Words
 _What's in a game (vs a movie)?_
