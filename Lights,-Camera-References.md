@@ -415,3 +415,17 @@ This article contains a collection of games that utilize the camera in the first
 * [FPS-MAN | First Person Pac-Man](https://youtu.be/E2JVzioS1Fc)
 
 FPS-MAN was one of the games in the previous article listed and is my favorite because of the way it subverts the classic Pac-Man game we grew up playing. The first person camera creates suspense when walking down the narrow hallways and turning the corner because you know that the ghosts are coming.
+
+# Pandora's Lights, Camera references
+
+- Charles Laughton. _[The Night of the Hunter](https://www.youtube.com/watch?v=-N9LnkKQfuc)_
+
+_A black and white movie from 1955, which uses lighting, camera angles and motifs from German Expressionism. High contrast, surrealism and intense shadows all lend to the overarching sinister tones and themes of the movie. _
+
+- David O'Reilly. _[Please Say Something](http://www.davidoreilly.com/please-say-something/)_
+
+_A short, experimental 3D animated film from 2008 about a "troubled relationship between a cat and a mouse set in the distant future". The way the film is edited - through the use of glitching and jumping between timelines and potential realities - helps put the viewer into the mindset of the main characters. The continual use of the fixed, third-person view gives the film a very video game-y feel, which contributes to the vaguely futuristic, dystopian digital feeling it is aiming for._
+
+- Gears for Breakfast. _[A Hat in Time](http://hatintime.com/)_
+
+_A really cute 3D platformer that came out in late 2017. I think it's a great example of effective lighting in a more cartoon-styled video game. It's both functional and very atmospheric at times; it utilizes fog and extreme light and shadows when necessary (and even makes reference to genres such as film noir), but also knows when to show restraint and just let the game be fun and accessible to play. The colour palette is also quite delightful at times!_
