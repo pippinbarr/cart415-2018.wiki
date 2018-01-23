@@ -86,8 +86,9 @@
 - Twitter: https://twitter.com/gmers
 
 ## Dougy Hérard
-¡Under construction!
 - GitHub: https://github.com/dougher/cart415
+- Process Journal: https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/Wiki/Process%20Journal
+- Somewhat abandoned video portfolio: http://dougher.wixsite.com/portfolio
 
 ## Patrick Vasile
 - Process Journal: n/a yet
