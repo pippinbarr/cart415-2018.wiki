@@ -71,20 +71,24 @@ _Film composed of long takes where the frame is always focused on the protagonis
 
 # Dougy's Lights, Camera references
 
+## Video
+
 - Normand McLaren-- _["Pas de deux"](https://www.youtube.com/watch?v=WopqmACy5XI)_
 
 _This classic NFB short film by seasoned animator Norman McLaren (Neighours, Synchromy) centers on exploration in light and movement. Though the two-point light is what separates the dancer from the opaque background, its source is hidden and, similar to James Turrell's work, plays with our perception of space. With the help of the keyed out environment, it creates a surreal experience for the viewer where all that matters is the dancers' ethereal silhouettes._
 
-- FKA twigs-- _["Papi pacify"](https://www.youtube.com/watch?v=OydK91JjFOw)_
+- FKA twigs _["Papi pacify"](https://www.youtube.com/watch?v=OydK91JjFOw)_
 
 _On a different spectrum of feelings, the contrast light and darkness is used in this video to create a claustrophobic sense of a relationship that seems to be both enjoyed and unhealthy. The two lovers alternate between being fully lit and mostly in shadows to create diverging feelings about the two characters._
 
-To be continued...
+## Words
+- Chiaroscuro _["on Widewalls"](https://www.widewalls.ch/chiaroscuro/)_, _["on Wikipedia"](https://en.wikipedia.org/wiki/Chiaroscuro)_, _["on Fine Arts Encyclopedia"](https://en.wikipedia.org/wiki/Chiaroscuro)_
 
+_A technique used mainly in 17th century paintings and drawings, though it is still given to some contemporary practices that are inspired by it. This whole idea of experimenting with lighting as pushed my interest in the technique, which I had read a little bit about but never fully explore before it came back into my consciousness through its similarity with what I want to try for the prototyping. The sharpening of shapes through high contrast is something I'd like to explore in Unity's engine and its fast ability to setup complicated light arrangements._
 
 # Alexander Kozina's Lights, Camera references
 
-## Words
+##Word
 
 - Adam Ruch. _[First or Third Person - What's Your Perspective?](https://www.kotaku.com.au/2011/04/first-or-third-person-whats-your-perspective/)_
 
