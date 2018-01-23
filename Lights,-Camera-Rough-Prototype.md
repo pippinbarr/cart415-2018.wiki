@@ -185,3 +185,13 @@ __Team__: Teagan
 For the first prototype, I started by looking at old experimental and surreal black and white films (Maya Deren, Ingmar Bergman) mainly because lighting is an unavoidably central component in black and white media.  This prototype features augmentations that evoke a more cinematic look and prioritize atmosphere over gameplay.   Shadows are long and pronounced, the camera pans slowly so that the viewer can absorb all the details of the scene (not a lot of detail... but more that can be seen with the steady pan).  Lights flicker mimicking the aged quality of film.  For the lighting and camera intervention, I plan to keep experimenting and push the film like, dreamy aspect.
 
 
+# Obstacles
+ 
+![](https://i.imgur.com/FYpJxFh.png)
+__By__: Vito Lapolla
+ 
+
+## Description
+
+Defeat the tank on the opposite side of the map. Playing in the third person you must attack the player on the other side and plow through the obstacles in your way. Objects have different densities and you may loose some health if you bump into too many obstacles. In the dimly lit arena the main light source is your headlight. Turn off your light to sneak up  the enemy.
+
