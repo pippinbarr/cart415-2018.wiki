@@ -176,3 +176,12 @@ __By__: Pandora Alcorn
 [Build](link)
 
 Play as a lonely tank who's searching a bleak, expressionistic landscape in the hopes of finding a friend. Currently you can switch between first person and third person view with the space bar, and the first person view contains a glitch effect. For next week, you'll be able to peer into the buildings around you, observing other tanks in their homes. The other tanks will interact and have brief dialogues with one another, but as the lonely tank, you'll only be able to observe.
+
+
+# Prototype 1?
+![](https://www.dropbox.com/s/unguq46mx4l1bqz/Screen%20Shot%202018-01-22%20at%205.18.24%20PM.png?dl=0)
+__Team__: Teagan
+## Description
+For the first prototype, I started by looking at old experimental and surreal black and white films (Maya Deren, Ingmar Bergman) mainly because lighting is an unavoidably central component in black and white media.  This prototype features augmentations that evoke a more cinematic look and prioritize atmosphere over gameplay.   Shadows are long and pronounced, the camera pans slowly so that the viewer can absorb all the details of the scene (not a lot of detail... but more that can be seen with the steady pan).  Lights flicker mimicking the aged quality of film.  For the lighting and camera intervention, I plan to keep experimenting and push the film like, dreamy aspect.
+
+
