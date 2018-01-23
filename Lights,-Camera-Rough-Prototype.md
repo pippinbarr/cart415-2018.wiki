@@ -214,3 +214,13 @@ I think the instigator for this scene is Pippin's "white light at the end of the
 __By__: Simon-Albert Boudreault
 
 _Loneliness_ was the objective, here. I suspect a tank surrounded in darkness might be a popular idea in the class, but I was still interested in the execution of it. In this scene, the camera starts centered on the tank. As the tank moves, the camera zooms out and reveal more of the scene. Well, it _would_ reveal the scene if it wasn't unlit like that. However, as the camera zooms out, the tank shrinks, and shrinks, to the point where it is only a blimp on a pitch black canvas. This frenetic exploration, coupled with a slow zoom (and potentially a slow sad piano song) could have a great effect. The small tank is desperate for its opponent, and is looking everywhere, but the world is large and the night is dark and full of----- yeah. I'm especially attracted with how the camera is pacing the narrative (vast world, hopeless search) and that pacing is determined by the player's movement. I should be paying more attention to these potential "player-mapped pacing" moments.
+
+
+ # Mis-en-scène
+
+![](https://www.dropbox.com/s/0rn0b9dfd084zw3/Mis-en-sc%C3%A8ne.png?dl=0)
+__By__: Dougy Hérard
+
+[Link](https://github.com/dougher/cart415/Tanks!/Tanks/)
+ 
+The text on light theory by Robert Yang inspired this experiment which strives to make lighting part of the gameplay. I wanted to move away from the usual lighting setup used in game to create a static mood and mess around with the "debate" of ludology vs. narratology in video games. While light has always been used in both sides - either to guide the player as per Magnar Jenssen's "Functional Lighting" or to influence the story-line - the player rarely affects it. I wanted to put the choice of lighting squarely in the hands of the player, making most of their interaction with the game changing the light scheme.  Now that the foundation of this is put and that the tank's motion enables and disables different spotlights, I will be able to explore more deeply how to create different types of moods with each light, combining the players' inputs and seeing how much further from fighting this light experiment can bring Tanks.
