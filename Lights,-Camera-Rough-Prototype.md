@@ -179,7 +179,9 @@ Play as a lonely tank who's searching a bleak, expressionistic landscape in the 
 
 
 # Prototype 1?
-![](https://imgur.com/a/4sqZf)
+
+![](https://i.imgur.com/AZt9a94l.png)
+
 __Team__: Teagan C
 ## Description
 For the first prototype, I started by looking at old experimental and surreal black and white films (Maya Deren, Ingmar Bergman) mainly because lighting is an unavoidably central component in black and white media.  This prototype features augmentations that evoke a more cinematic look and prioritize atmosphere over gameplay.   Shadows are long and pronounced, the camera pans slowly so that the viewer can absorb all the details of the scene (not a lot of detail... but more that can be seen with the steady pan).  Lights flicker mimicking the aged quality of film.  For the lighting and camera intervention, I plan to keep experimenting and push the film like, dreamy aspect.
