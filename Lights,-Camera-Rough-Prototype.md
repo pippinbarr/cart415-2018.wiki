@@ -276,7 +276,7 @@ In the first prototype of Tanks!, "Stealth Battle" is geared around incorporatin
 
  # Tanks: The Dark Descent
 
-![]https://github.com/pvasile/CART415/blob/master/Screen%20Shot%202018-01-24%20at%203.25.49%20PM.png
+![](https://github.com/pvasile/CART415/blob/master/Screen%20Shot%202018-01-24%20at%203.25.49%20PM.png)
 
  ## Description of game
 
