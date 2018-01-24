@@ -260,3 +260,15 @@ __By__: Steven Sych
  
 ## Description of game
 My initial idea was to make the player be a small FPS controller that would be chased and harassed by both tanks. In my attempts to make the game feel tense and embodied, I decided to make it such that you could hide under the table and watch the AI action unfold. My goal now is to create a sense of the imaginative world of a child bleeding in to the 'real' world: I want to begin with a domestic scene (a kind of translation of the TANKS! map), before allowing the player to hide and meditate underneath table. Each time the player dos so, the world will become more and more TANKS!-y, slowly shifting from domestic to the videogame world. 3D Modelling will do much of this work but I'm also interested in how to sell this using lighting and other camera effects. At present I have a functional/animated table, and I'm exporting the TANKS! models and trying to corrupt them into domestic equivalents (the radio tower has become a golf trophy etc.)
+
+ # Stealth Battle
+ 
+## Screenshot of game
+
+![ScreenShot 1](https://github.com/antho247/CART_415/blob/master/Screen%20Shot_1.png)
+__By:__: Anthony Dupont
+ 
+
+## Description of game
+
+In the first prototype of Tanks!, "Stealth Battle" is geared around incorporating a 'night mode' as when as a 'stealth-like' mode to alter how players interact with the game. With the options of night and day available, the players can choose to play in the dark or in the day. Once in night mode, certain spotlights are then enabled illuminating a few areas of the map while also projecting tile-like textures to once again change how players view the map. The tanks themselves have headlights that can be enabled and disabled. As for the 'stealth' aspect, I have incorporated an option to disable the health slider in order to hide a players health and hide the exposing color surrounding the tanks. Therefore, the general idea is to make these modes available to the players during gameplay to add a possible distraction for the players.
