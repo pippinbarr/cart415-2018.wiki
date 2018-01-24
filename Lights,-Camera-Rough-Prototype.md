@@ -236,3 +236,13 @@ __Team__: Vincent Gagnon
 ## Description of game
 
 Lorem ipsum.
+
+
+
+# (kaleido) Tanks
+ 
+![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/KaelidoTanks3.JPG)
+__By__: Timothy Thomasson
+ 
+
+My idea behind this process was to remove the camera as an object whose existence is to serve game-play. Instead, the camera makes the game almost unplayable in favor of an interesting distorting visual experience. The game then becomes a canvas for visual experimentation on the part of the user. Right now, the experiment could be pushed forward by introducing AIs to ALL of the Tanks so that the Kaleidoscopic effects is moving by itself, organically. Users could then input parameters into the effect -- maybe changing how fragmented the image gets, how fast it moves, etc. I am also interested in thinking of ways lighting effects can be introduced into this prototype -- and how they may push forward the this interactive visual canvas.  
