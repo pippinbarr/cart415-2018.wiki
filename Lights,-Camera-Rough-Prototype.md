@@ -266,6 +266,8 @@ My initial idea was to make the player be a small FPS controller that would be c
 ## Screenshot of game
 
 ![ScreenShot 1](https://github.com/antho247/CART_415/blob/master/Screen%20Shot_1.png)
+![ScreenShot 2](https://github.com/antho247/CART_415/blob/master/Screen%20Shot_2.png)
+![ScreenShot 3](https://github.com/antho247/CART_415/blob/master/Screen%20Shot_3.png)
 __By:__: Anthony Dupont
  
 
