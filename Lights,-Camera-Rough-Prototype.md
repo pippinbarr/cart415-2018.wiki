@@ -252,7 +252,8 @@ My idea behind this prototype development was to remove the camera as an object 
  
 ## Screenshot of game
 
-[Screen 2](https://drive.google.com/open?id=1dZafVngMIji84hcoXRiPG4A21xpcstUY)
+[Screen 1](https://drive.google.com/open?id=1dZafVngMIji84hcoXRiPG4A21xpcstUY)
+
 [Screen 2](https://drive.google.com/open?id=19j9tKXI1vir2_fDSeo_Ijp8JHRQ563z5)
 __By__: Steven Sych
  
