@@ -270,7 +270,15 @@ My initial idea was to make the player be a small FPS controller that would be c
 ![ScreenShot 3](https://github.com/antho247/CART_415/blob/master/Screen%20Shot_3.png)
 __By:__: Anthony Dupont
  
-
 ## Description of game
 
 In the first prototype of Tanks!, "Stealth Battle" is geared around incorporating a 'night mode' as when as a 'stealth-like' mode to alter how players interact with the game. With the options of night and day available, the players can choose to play in the dark or in the day. Once in night mode, certain spotlights are then enabled illuminating a few areas of the map while also projecting tile-like textures to once again change how players view the map. The tanks themselves have headlights that can be enabled and disabled. As for the 'stealth' aspect, I have incorporated an option to disable the health slider in order to hide a players health and hide the exposing color surrounding the tanks. Therefore, the general idea is to make these modes available to the players during gameplay to add a possible distraction for the players.
+
+ # Tanks: The Dark Descent
+
+https://github.com/pvasile/CART415/blob/master/Screen%20Shot%202018-01-24%20at%203.25.49%20PM.png
+
+ ## Description of game
+
+ For the prototype I aimed to create something that interested me with an interesting camera a lighting system. Pulling from games such as Outlast, and Amnesia: The Dark Descent I came up with "Tanks: The Dark Descent". The game much like the original or other games of the same style, uses the dark to its advantage, allowing for players to hide from the enemy such as a monster, or in this case a tank. At the time of screens hotting this picture, my game was broken, and I was trying to fix it. Also you can see that there are two cameras in a split screen fashion because I had also thought about making this game a first person versus mode.
+__By:__:Patrick Vasile
