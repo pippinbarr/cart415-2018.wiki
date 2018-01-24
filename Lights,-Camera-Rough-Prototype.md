@@ -231,12 +231,12 @@ The text on light theory by Robert Yang inspired this experiment which strives t
 ## Screenshot of game
 
 ![](https://answers.unity.com/storage/temp/67522-1.png)
-__Team__: Vincent Gagnon
+__by__: Vincent Gagnon
  
 
 ## Description of game
 
-Lorem ipsum.
+Tanks meet King of the Hills, classic game mode from Halo series where you got to control a particular zone (hill) in this case is showing as a bright light in the fog. The lighting has been adjusted to a darker lighting to replicate night but also to make the light objectives pop out more. A foggy camera effect has been added so that parts of the maps are harder to see.
 
 
 
