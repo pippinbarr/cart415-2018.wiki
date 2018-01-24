@@ -224,3 +224,15 @@ __By__: Dougy Hérard
 [Link](https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/)
  
 The text on light theory by Robert Yang inspired this experiment which strives to make lighting part of the gameplay. I wanted to move away from the usual lighting setup used in game to create a static mood and mess around with the "debate" of ludology vs. narratology in video games. While light has always been used in both sides - either to guide the player as per Magnar Jenssen's "Functional Lighting" or to influence the story-line - the player rarely affects it. I wanted to put the choice of lighting squarely in the hands of the player, making most of their interaction with the game changing the light scheme.  Now that the foundation of this is put and that the tank's motion enables and disables different spotlights, I will be able to explore more deeply how to create different types of moods with each light, combining the players' inputs and seeing how much further from fighting this light experiment can bring Tanks.
+
+# Tanks! of the Hills
+ 
+## Screenshot of game
+
+![](https://answers.unity.com/storage/temp/67522-1.png)
+__Team__: Vincent Gagnon
+ 
+
+## Description of game
+
+Lorem ipsum.
