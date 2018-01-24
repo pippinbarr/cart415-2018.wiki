@@ -277,8 +277,8 @@ In the first prototype of Tanks!, "Stealth Battle" is geared around incorporatin
  # Tanks: The Dark Descent
 
 ![](https://github.com/pvasile/CART415/blob/master/Screen%20Shot%202018-01-24%20at%203.25.49%20PM.png)
+__By:__:Patrick Vasile
 
  ## Description of game
 
  For the prototype I aimed to create something that interested me with an interesting camera a lighting system. Pulling from games such as Outlast, and Amnesia: The Dark Descent I came up with "Tanks: The Dark Descent". The game much like the original or other games of the same style, uses the dark to its advantage, allowing for players to hide from the enemy such as a monster, or in this case a tank. At the time of screens hotting this picture, my game was broken, and I was trying to fix it. Also you can see that there are two cameras in a split screen fashion because I had also thought about making this game a first person versus mode.
-__By:__:Patrick Vasile
