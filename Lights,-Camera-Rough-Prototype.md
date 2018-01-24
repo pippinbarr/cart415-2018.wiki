@@ -247,3 +247,14 @@ __By__: Timothy Thomasson
  
 
 My idea behind this prototype development was to remove the camera as an object whose existence is to serve game-play. Instead, the camera makes the game almost unplayable in favor of an interesting distorting visual experience. The game then becomes a canvas for visual experimentation on the part of the user. Right now, the experiment could be pushed forward by introducing AIs to ALL of the Tanks so that the Kaleidoscopic effects is moving by itself, organically. Users could then input parameters into the effect -- maybe changing how fragmented the image gets, how fast it moves, etc. I am also interested in thinking of ways lighting effects can be introduced into this prototype -- and how they may push forward the this interactive visual canvas.  
+
+# Failure to Thrive
+ 
+## Screenshot of game
+
+![](https://drive.google.com/open?id=1dZafVngMIji84hcoXRiPG4A21xpcstUY)
+![](https://drive.google.com/open?id=19j9tKXI1vir2_fDSeo_Ijp8JHRQ563z5)
+__By__: Steven Sych
+ 
+## Description of game
+My initial idea was to make the player be a small FPS controller that would be chased and harassed by both tanks. In my attempts to make the game feel tense and embodied, I decided to make it such that you could hide under the table and watch the AI action unfold. My goal now is to create a sense of the imaginative world of a child bleeding in to the 'real' world: I want to begin with a domestic scene (a kind of translation of the TANKS! map), before allowing the player to hide and meditate underneath table. Each time, the world will become more and more TANKS!-y. Modeling will do much of this work but I'm also interested in how to sell this using lighting and other camera effects.
