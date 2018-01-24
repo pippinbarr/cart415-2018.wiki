@@ -242,6 +242,7 @@ Lorem ipsum.
 # (kaleido) Tanks
  
 ![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/KaelidoTanks3.JPG)
+![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/KaelidoTanks2.JPG)
 __By__: Timothy Thomasson
  
 
