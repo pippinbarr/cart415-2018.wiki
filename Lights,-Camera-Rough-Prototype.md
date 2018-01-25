@@ -208,7 +208,7 @@ Little tanksy guy is marching off to destruction. You are in the way. Contre-plo
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/hangar.png)
 __By__: Simon-Albert Boudreault
 
-A prelude to Pippin's "white light at the end of the tunnel" idea. What led to this conflict? Where does all of these tanks come from? What are they waiting for?
+What led to this conflict? Where does all of these tanks come from? What are they waiting for?A prelude to Pippin's "white light at the end of the tunnel" idea.
 
 # Searching for Red Tank
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/camtransluscent2.png)
