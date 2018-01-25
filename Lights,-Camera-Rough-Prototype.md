@@ -198,7 +198,7 @@ __By__: Vito Lapolla
 
 Defeat the tank on the opposite side of the map. Playing in the third person you must attack the player on the other side and plow through the obstacles in your way. Objects have different densities and you may loose some health if you bump into too many obstacles. In the dimly lit arena the main light source is your headlight. Turn off your light to sneak up  the enemy.
 
-# The Tiananmen square face-off (failed experiment I)
+# The Tiananmen face-off (failed experiment I)
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/headlights.png)
 __By__: Simon-Albert Boudreault
 
