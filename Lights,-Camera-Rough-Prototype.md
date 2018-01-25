@@ -202,20 +202,19 @@ Defeat the tank on the opposite side of the map. Playing in the third person you
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/headlights.png)
 __By__: Simon-Albert Boudreault
 
-Came up with this when I made the camera face the tank. The closed-up version of its cannon instantly made it feel more intimidating. To accentuate the feeling, I scaled the tank up and pushed the camera down, as if it was from a human's perspective. At that moment, I instantly associated it to the Tiananmen Square Tank Man picture, where a single man is blocking off a tank column. I suppose that sets the tone for the rest of my experiments: I want the player to look at the tank differently. Not as this cutesy toy but as a machine of destruction. The next ideas is also based on the perception we have of the little tanksy guy.
+Little tanksy guy is now a large machine marching off to destruction. Contre-plongée experiment.
 
 # The tank hangar (failed experiment II)
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/hangar.png)
 __By__: Simon-Albert Boudreault
 
-I think the instigator for this scene is Pippin's "white light at the end of the tunnel" idea. More precisely, I was really interested in adding some sort of narrative around the minigame. Like, in his example, what happens _after_. This is a take on what happens _before_. I started parking tanks next to one another, colourless, and it already felt like some pre-match lobby, where players are waiting for the fight. I added walls around, and used a spotlight as the only source of lighting. The spotlight would be flickering as explosions are heard from the outside. After an explosion, the player would have control over a parked tank, and would need to drive it out, and then controls would be locked, until the next explosion, and so on and so forth...
+A prelude to Pippin's "white light at the end of the tunnel" idea. What led to this conflict? Where does all of these tanks come from? What are they waiting for?
 
 # Searching for Red Tank
-![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/desert.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/camtransluscent2.png)
 __By__: Simon-Albert Boudreault
 
-_Loneliness_ was the objective, here. I suspect a tank surrounded in darkness might be a popular idea in the class, but I was still interested in the execution of it. In this scene, the camera starts centered on the tank. As the tank moves, the camera zooms out and reveal more of the scene. Well, it _would_ reveal the scene if it wasn't unlit like that. However, as the camera zooms out, the tank shrinks, and shrinks, to the point where it is only a blimp on a pitch black canvas. This frenetic exploration, coupled with a slow zoom (and potentially a slow sad piano song) could have a great effect. The small tank is desperate for its opponent, and is looking everywhere, but the world is large and the night is dark and full of----- yeah. I'm especially attracted with how the camera is pacing the narrative (vast world, hopeless search) and that pacing is determined by the player's movement. I should be paying more attention to these potential "player-mapped pacing" moments.
-
+Where is Red Tank? Why isn't it coming to play? You've been searching all day. The more you search, the more you know. But the world is vast, so maybe your search is useless. But you should keep going on, just to make sure. Even tanks get lonely.
 
  # Mis-en-scène
 
