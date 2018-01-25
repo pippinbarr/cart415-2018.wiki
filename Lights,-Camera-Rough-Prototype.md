@@ -230,7 +230,7 @@ The text on light theory by Robert Yang inspired this experiment which strives t
  
 ## Screenshot of game
 
-![](https://drive.google.com/open?id=1dKE1vcMGiWPWqS8I2Hc_iwTRojmliHdX)
+![](https://github.com/Skeezy/tanksProtos/blob/master/LightCameraProtoVG.png)
 __by__: Vincent Gagnon
  
 
