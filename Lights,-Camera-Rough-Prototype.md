@@ -214,7 +214,7 @@ What led to this conflict? Where does all of these tanks come from? What are the
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/camtransluscent2.png)
 __By__: Simon-Albert Boudreault
 
-Where is Red Tank? Why isn't it coming to play? You've been searching all day. The more you search, the more you know. But the world is vast, so maybe your search is useless. But you should keep going on, just to make sure. Even tanks get lonely.
+Where is Red Tank? Why isn't it coming to play? You've been searching all day. The more you search, the more you know. But the world is vast, so maybe your search is useless. Still, you should keep going on, just to make sure, for even tanks get lonely.
 
  # Mis-en-scène
 
