@@ -202,7 +202,7 @@ Defeat the tank on the opposite side of the map. Playing in the third person you
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/headlights.png)
 __By__: Simon-Albert Boudreault
 
-Little tanksy guy is now a large machine marching off to destruction. Contre-plongée experiment.
+Little tanksy guy is marching off to destruction. You are in the way. Contre-plongée experiment.
 
 # The tank hangar (failed experiment II)
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/hangar.png)
