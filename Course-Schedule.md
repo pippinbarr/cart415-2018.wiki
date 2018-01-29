@@ -48,7 +48,8 @@ For next week:
 
 # Week 04 - 29 January 2018 - [[Lights, Camera]] III
 
-- Playtesting and discussion of any new prototypes or progress people have to show
+- Reminder that the [[Process Journal]] requires six entries for each project
+- Playtesting any new prototypes people want to show, project-related discussion and questions
 - [[Lights, Camera Project]] continues, [[Lights, Camera Full Prototype]] is due next week
 - Studio time
 
