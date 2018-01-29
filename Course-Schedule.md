@@ -66,6 +66,9 @@ For next week:
 - The [[Sound Project]] is assigned, [[Sound Rough Prototype]] due next week
 - Studio time
 
+For tonight:
+- Make sure you put your full prototype on the [[Lights, Camera Full Prototype]] page before midnight
+
 For next week:
 - Complete the [[Sound Rough Prototype]]
 - Submit information on the [[Sound Rough Prototype]] page
