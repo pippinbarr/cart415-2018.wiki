@@ -1,7 +1,8 @@
 __Assigned__: Monday, 15 January 2018  
 __Rough prototype due__: in class, Monday, 22 January 2018  
 __References due__: in class, Monday, 22 January 2018  
-__Full prototype due__: in class, Monday, 5 February 2018
+__Full prototype due__: in class, Monday, 5 February 2018  
+__Process journal due__: end of course  
 
 __Components of this project__:
 - [References](#references) (2.5% of final grade)
