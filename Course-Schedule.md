@@ -50,6 +50,7 @@ For next week:
 
 - Reminder that the [[Process Journal]] requires six entries for each project
 - Playtesting any new prototypes people want to show, project-related discussion and questions
+  - Pippin on [tankses-ii](https://github.com/pippinbarr/tankses-ii)
 - [[Lights, Camera Project]] continues, [[Lights, Camera Full Prototype]] is due next week
 - Studio time
 
