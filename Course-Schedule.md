@@ -66,6 +66,12 @@ For next week:
 - The [[Sound Project]] is assigned, [[Sound Rough Prototype]] due next week
 - Studio time
 
+For next week:
+- Complete the [[Sound Rough Prototype]]
+- Submit information on the [[Sound Rough Prototype]] page
+- Contribute your references to the [[Sound References]] page
+- Be ready to help lead and shape the discussion according to your references
+
 ---
 
 # Week 06 - 12 February 2018 - [[Sound]] II
