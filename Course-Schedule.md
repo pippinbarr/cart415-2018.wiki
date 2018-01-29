@@ -31,7 +31,7 @@ For next week:
 
 ---
 
-# Week 03 - 22 January 2018 - [[Lights, Camera]] II
+# ~~Week 03 - 22 January 2018 - [[Lights, Camera]] II~~
 
 - Student-led discussion of lighting and cameras via [[Lights, Camera References]] as well as reference to the Tanks! base project and their own experimentation
 - Demonstration of Pippin's approach to building on top of the tutorial project with new prefabs and script subclassing
@@ -48,12 +48,13 @@ For next week:
 
 # Week 04 - 29 January 2018 - [[Lights, Camera]] III
 
-- Playtesting and class discussion of any new prototypes or progress people have to show
+- Playtesting and discussion of any new prototypes or progress people have to show
 - [[Lights, Camera Project]] continues, [[Lights, Camera Full Prototype]] is due next week
 - Studio time
 
 For next week:
 - Complete the [[Lights, Camera Project]] Full Prototype
+- Post your prototype build and information on the [[Lights, Camera Full Prototype]] page
 - Think about sound (see [[Sound References]] for some ideas)
 
 ---
