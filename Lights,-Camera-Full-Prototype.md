@@ -1,4 +1,4 @@
-Submit your game on this page using the following template:
+Submit your game on this page using the following template (copy the version on the edit page to maintain formatting):
 
 # Example Game Name
 
