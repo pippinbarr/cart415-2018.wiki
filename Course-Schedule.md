@@ -61,7 +61,7 @@ For next week:
 
 # Week 05 - 5 February 2018 - [[Sound]] I
 
-- Playtesting and class discussion of completed [[Lights, Camera Project Full Prototype]]
+- Playtesting and class discussion of completed [[Lights, Camera Full Prototype]]
 - Pippin leads discussion of sound (see [[Sound References]])
 - The [[Sound Project]] is assigned, [[Sound Rough Prototype]] due next week
 - Studio time
