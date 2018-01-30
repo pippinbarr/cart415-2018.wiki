@@ -27,6 +27,6 @@ __Team__: Alexander Kozina
 ## Description of game
 In _War Projections_, players battle one another in an arena cloaked in darkness. Their only means of being able to see the environment around them are their missiles, which instantiate special screens that project the world in front of them as if it were completely lit. In addition to helping players decipher their environment, shooting at your own screen makes missiles fire out of it in the direction it is facing, meaning that they provide both a visual and tactical advantage, like a lethal periscope. But watch out - your screens will explode if shot at by another player, so be careful you don't find yourself boxed in by your own projections.
 
-## Build(s)
+## Builds
 - Mac build: https://drive.google.com/open?id=18XEYOikbx1XqToVLBGop5Z4740rclQWM
-- Windows build: https://drive.google.com/open?id=1SeN3SYDDDsA7FlDxHa5iLLs7wvSi8VvP
+- Windows build: https://drive.google.com/open?id=1Y-4rGLexulhtkOsfbvUD2Sfoe2ymMp3N
