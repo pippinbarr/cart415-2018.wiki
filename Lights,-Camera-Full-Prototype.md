@@ -36,9 +36,9 @@ In _War Projections_, players battle one another in an arena cloaked in darkness
 __Author__: Steven Sych
 
 ## Screenshot of game
-![](https://drive.google.com/open?id=1YxHfUTrFmrkxoc_6jswBFuziMKKso5m2)
-![](https://drive.google.com/open?id=1znveJLis8dWJH2u1JUbgyd8OH9WQVFDc)
-![](https://drive.google.com/open?id=1y7FBE9zRt4iPAYRs8HvuwfHUw9d2KXCe)
+![Screenshot 1](https://drive.google.com/open?id=1YxHfUTrFmrkxoc_6jswBFuziMKKso5m2)
+![Screenshot 2](https://drive.google.com/open?id=1znveJLis8dWJH2u1JUbgyd8OH9WQVFDc)
+![Screenshot 3](https://drive.google.com/open?id=1y7FBE9zRt4iPAYRs8HvuwfHUw9d2KXCe)
 
 ## Description of game
 From what perspective do we gaze on the world? That of a child? (Or are we a dog?) From the god-sight of television, of the drone? From the poet? From our own home, out of our own windows? From underneath our table? From the poser of hypothetical questions?
