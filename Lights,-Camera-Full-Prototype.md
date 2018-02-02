@@ -30,3 +30,20 @@ In _War Projections_, players battle one another in an arena cloaked in darkness
 ## Builds
 - Mac build: https://drive.google.com/open?id=1v0Wo9NugLml4Ob2jistsaPOLVNwwAbsT
 - Windows build: https://drive.google.com/open?id=1Y-4rGLexulhtkOsfbvUD2Sfoe2ymMp3N
+
+# Hypothetical Hole
+
+__Author__: Steven Sych
+
+## Screenshot of game
+![](https://drive.google.com/open?id=1YxHfUTrFmrkxoc_6jswBFuziMKKso5m2)
+![](https://drive.google.com/open?id=1znveJLis8dWJH2u1JUbgyd8OH9WQVFDc)
+![](https://drive.google.com/open?id=1y7FBE9zRt4iPAYRs8HvuwfHUw9d2KXCe)
+
+## Description of game
+From what perspective do we gaze on the world? That of a child? (Or are we a dog?) From the god-sight of television, of the drone? From the poet? From our own home, out of our own windows? From underneath our table? From the poser of hypothetical questions?
+
+*Assets used: most house objects aside from plants, cupboards, and table; Tiger tank model; air raid sound; [a poem by Ben Lerner](https://www.poetryfoundation.org/poems/51767/the-birds-eye-view). All other modeling, scripting, animating is mine or from TANKS! original.*
+
+## Build(s)
+- Mac build (mandatory): https://drive.google.com/open?id=1d8w2e6BXbgDlN3q6teRPgr3Nv0jJKf3P
