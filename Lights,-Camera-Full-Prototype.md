@@ -41,7 +41,7 @@ __Author__: Steven Sych
 [Screenshot 3](https://drive.google.com/open?id=1y7FBE9zRt4iPAYRs8HvuwfHUw9d2KXCe)
 
 ## Description of game
-From what perspective do we gaze on the world? That of a child? (Or are we a dog?) From the god-sight of television, of the drone? From the poet? From our own home, out of our own windows? From underneath our table? From the poser of hypothetical questions?
+From what perspective do we gaze on the world? That of a child? (Or are we a dog?) From the god-sight of television, of the drone? From the poet? From our own home, out of our own windows? From underneath our table?
 
 *Assets used: furniture aside from plants, cupboards, and table, Tiger tank model, particle effects and air raid sound are free from asset store; [a poem by Ben Lerner has been borrowed](https://www.poetryfoundation.org/poems/51767/the-birds-eye-view). All other modeling (table/chairs/house/drapes/pots/moon), scripting, animating (table) is mine or from TANKS! original.*
 
