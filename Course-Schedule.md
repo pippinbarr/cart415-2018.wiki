@@ -46,7 +46,7 @@ For next week:
 
 ---
 
-# Week 04 - 29 January 2018 - [[Lights, Camera]] III
+# ~~Week 04 - 29 January 2018 - [[Lights, Camera]] III~~
 
 - Reminder that the [[Process Journal]] requires six entries for each project
 - Playtesting any new prototypes people want to show, project-related discussion and questions
@@ -63,8 +63,7 @@ For next week:
 
 # Week 05 - 5 February 2018 - [[Sound]] I
 
-- Playtesting and class discussion of completed [[Lights, Camera Full Prototype]]
-- Pippin leads discussion of sound (see [[Sound References]])
+- [[Week 05 Schedule]]
 - The [[Sound Project]] is assigned, [[Sound Rough Prototype]] due next week
 - Studio time
 
@@ -76,6 +75,7 @@ For next week:
 - Submit information on the [[Sound Rough Prototype]] page
 - Contribute your references to the [[Sound References]] page
 - Be ready to help lead and shape the discussion according to your references
+
 
 ---
 
