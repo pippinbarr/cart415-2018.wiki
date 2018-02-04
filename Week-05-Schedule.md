@@ -1,19 +1,21 @@
 # Lights, Camera Prototype Group-Based Playtesting and Discussion
 
+## Playtesting instructions
+
 - Form groups of 3 according to the desks you are sitting at so you can each play each others' prototypes (if we end up with one group of 2 or 4 that's fine)
 - For each game
   - Play it as a group (the developer can demo the game or the other group members can play it)
   - Discuss the game according to the approach outlined below
   - By the end you should be confident that any member of the group can speak intelligently about the prototype, its intent, and what it tells us about lights and camera in games (and beyond)
 
-## Prototype discussion steps
+### Prototype discussion steps
 
 1. The _artist/developer_ describes their goals with the work, including how it may have changed over the process. Aim to be _clear_ about what the prototype is intended to convey.
 2. The _others_ offer positive feedback about their experience/understanding of the prototype. Aim to be specific in your discussion here, avoid generalities.
 3. The _artist/developer_ asks the others questions about their experience/perception. The more specific the questions the better.
 4. The _others_ ask the artist/developer questions about the work. Aim for neutrality here, but this is a good place to push developer to think more deeply about their work's potential.
 
-# Lights, Camera Prototype Class Discussion
+## Lights, Camera Prototype Class Discussion
 
 - We will discuss the prototypes as a class by volunteering our thoughts about specific work that impressed us or made us think differently about the subject matter
 - Every student should be ready to speak about both their own prototype in reflection on the discussion and about their group-mates' prototypes
@@ -71,7 +73,7 @@
 
 # Sound in Unity
 
-- You can download the Sound Package of examples of some of the idea below from the [Releases Page](https://github.com/pippinbarr/cart415-2018/releases).
+- You can download the Sound Package of examples of some of the idea below from the [Sound Release Page](https://github.com/pippinbarr/cart415-2018/releases/tag/sound).
 
 ## The new AI Package
 
