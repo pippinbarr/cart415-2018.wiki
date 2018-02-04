@@ -3,7 +3,7 @@
 ## Playtesting instructions
 
 - Form groups of 3 according to the desks you are sitting at so you can each play each others' prototypes (if we end up with one group of 2 or 4 that's fine)
-- For each game
+- For each game spend __10 minutes__ playing and discussing
   - Play it as a group (the developer can demo the game or the other group members can play it)
   - Discuss the game according to the approach outlined below
   - By the end you should be confident that any member of the group can speak intelligently about the prototype, its intent, and what it tells us about lights and camera in games (and beyond)
