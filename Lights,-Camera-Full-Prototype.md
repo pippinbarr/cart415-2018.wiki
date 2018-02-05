@@ -89,7 +89,7 @@ __Team__: Anthony Dupont
 Tanks: Darkness Falls, the ultimate goal of trying to distract the other player with darkness and textured lighting. Prior to this final prototype, Stealth Battle struggled with incorporating these light triggers in the actual gameplay and lacked a reason to want to turn off all the lights. This final prototype ties this 'night mode' in with the gameplay that offers the players a possible second objective.To activate, players must drive through the hovering stars throughout the map.
 
 ## Build(s)
-Coming Soon
+- Mac build (mandatory): [Here](https://github.com/antho247/CART_415/blob/master/Tanks-DarknessFalls.zip)
 
 # Careful of the shadows!
 
