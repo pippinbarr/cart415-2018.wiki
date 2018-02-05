@@ -177,7 +177,7 @@ __Team__: Mélina Lopez-Racine
 ## Screenshot of game
 ![](https://i.imgur.com/IsYda0s.png)
 
-![](https://imgur.com/IsYda0s)
+![](https://i.imgur.com/gnZnJA9.png)
 
 ## Description of game
 Survive together.
