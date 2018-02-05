@@ -68,10 +68,10 @@ A small experience where the player controls this little tank on his journey int
 __Author__: Simon-Albert Boudreault
 
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/camtransluscent2.png)
 
 ## Description of game
-Lorem ipsum.
+Where is Red Tank? Why isn't it coming to play? The more you search, the more you know. But the world is vast, so maybe your search is useless. Still, you should keep going on, just to make sure, for even tanks get lonely.
 
 ## Build(s)
 - [Mac build](https://github.com/saboudreault/CART415/releases)
