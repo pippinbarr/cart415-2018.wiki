@@ -144,4 +144,4 @@ __Team__: Roberto Gutierrez
 The soldier is lost in the negative space world! The only way to get back home is through the power of the strange ally from the Beyond. But their influence is weak, and all they can do is control the discarded tanks around the area. Their spotlights aren't strong enough but on the other hand the bullets the tanks shoot are pretty bright! Navigate through the floating land as the soldier while a friend controls the turret like tanks to light your way. Try not to fall off the area or there may be no way back home!
 
 ## Build(s)
-- Mac build (mandatory): https://drive.google.com/file/d/1yw_f30wjUx13z0Z1bQ0RieoC851bSOvy/view?usp=sharing
+- [Mac build](https://drive.google.com/file/d/1yw_f30wjUx13z0Z1bQ0RieoC851bSOvy/view?usp=sharing)
