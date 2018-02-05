@@ -90,7 +90,7 @@
 - Sound can only be heard if there is an __AudioListener__. It's usually attached to the camera by default. (This means that in the case of first-person or other moving cameras the sound can be spatial.)
 - Actual sounds are represented by an __AudioClip__ which is literally a sound file in `mp3`, `wav`, etc. formats
 - Sound is _played_ by an __AudioSource__ attached to a game object. An audio source has an assigned __AudioClip__ that it can play. We can add _filters_ to a source, change its _spatial_ parameters, and channel it to a specific _mixer_. (__examples in Sounds Package__)
-- There is a thing called a __Reverb Zone__ in the editor which can denote specific areas of reverberation (potentially helpful to denote different materials)
+- There is a thing called a __Reverb Zone__ in the editor which can denote specific areas of reverberation (generally to denote different spaces like the difference behaviour of sound between outdoors and a cathedral)
 
 ## Sound and Scripting
 
