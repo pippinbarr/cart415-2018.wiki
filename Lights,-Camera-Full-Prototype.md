@@ -71,7 +71,7 @@ __Author__: Simon-Albert Boudreault
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/intro1.png)
 
 ## Description of game
-Where is Red Tank? Why isn't it coming to play? The more you search, the more you know. But the world is vast, so maybe your search is useless. Still, you should keep going on, just to make sure, for even tanks get lonely.
+Where is Red Tank? Why isn't it coming to play? The more you search, the more you know. But the world is vast, so maybe your search is vain. Still, you should keep going on, just to make sure, for even tanks get lonely.
 
 ## Builds
 - [Mac build](https://github.com/saboudreault/CART415/releases/tag/LightsCameraPlaytest)
