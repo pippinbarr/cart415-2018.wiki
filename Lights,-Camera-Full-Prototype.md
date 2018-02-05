@@ -102,7 +102,7 @@ __By__ Edwin Lucu
 Challenging game where it's all up to you! Use UP/DOWN/LEFT/RIGHT to move and W/A/S/D to move the camera but be careful, A/D moves the sun and if the sun cast too big of a shadow on either side enemy tanks will zerg rush your battlefield! Prepare for battle, and don't forget SPACE is to shoot!
 
 ## Build(s)
-- Mac build (mandatory): Soon
+- Mac build (mandatory): [Here](https://github.com/caffeinatedstudent/CART415/blob/Lighs%2CCamera-Full-Prototype/build.zip)
 
 # Watch out! 
 
