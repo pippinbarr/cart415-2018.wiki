@@ -56,7 +56,7 @@ __Author__: Charles Doucet
 ![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/fullProtype_projection.png)
 
 ## Description of game
-A small experience where the player controls this little tank on his journey into an unknown environment. The game uses different camera angles to help the player finds his path (with static cameras). I tried to keep the meshes as simple as possible, often using the embedded 3D objects in Unity. My goal was to create an ambiance with only using the cameras and the lighting, creating shadows and a mysterious environment. 
+A small experience where the player controls this little tank on his journey into an unknown environment. The game uses different camera angles to help the player finds his path (with static cameras). I tried to keep the meshes as simple as possible, often using the embedded 3D objects in Unity. My goal was to create an ambiance with only using the cameras and the lights, creating shadows and a mysterious environment. 
 
 ## Build(s)
 - [Mac build](https://github.com/charlesDouc/CART-415/tree/master/Builds/Projection/MAC) (mandatory)
