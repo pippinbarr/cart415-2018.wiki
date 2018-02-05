@@ -243,6 +243,8 @@ __Team__: Patrick Vasile
 ## Description of game
 Alone. Alone in this place. Where am I? Theres seems to be no way to escape. Am I stuck in this place? Haunted. Haunted by this...this tank. But what does it mean? Is this limbo? Am I being punished? Must escape. Must Hide. Mustn't be caught, mustn't be killed. 
 
+WASD are your controls. There is no way to defend yourself. Goodluck.
+
 Inspired by Blair Witch, Outlast and Amnesia:The Dark Descent. Enjoy
 
 ## Build(s)
