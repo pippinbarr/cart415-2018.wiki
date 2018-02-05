@@ -61,3 +61,17 @@ A small experience where the player controls this little tank on his journey int
 ## Build(s)
 - [Mac build](https://github.com/charlesDouc/CART-415/tree/master/Builds/Projection/MAC) (mandatory)
 - [Windows build](https://github.com/charlesDouc/CART-415/tree/master/Builds/Projection/Windows) (optional)
+
+
+# Searching for Red Tank
+
+__Author__: Simon-Albert Boudreault
+
+## Screenshot of game
+![](https://answers.unity.com/storage/temp/67522-1.png)
+
+## Description of game
+Lorem ipsum.
+
+## Build(s)
+- [Mac build](https://github.com/saboudreault/CART415/releases)
