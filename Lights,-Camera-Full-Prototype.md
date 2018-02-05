@@ -175,7 +175,7 @@ A game where you play as a tiny, lonely tank navigating a gloomy, expressionisti
 __Team__: Mélina Lopez-Racine
 
 ## Screenshot of game
-![](https://imgur.com/gnZnJA9)
+![](https://i.imgur.com/IsYda0s.png)
 
 ![](https://imgur.com/IsYda0s)
 
