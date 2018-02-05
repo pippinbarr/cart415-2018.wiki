@@ -22,7 +22,7 @@
 - GitHub: https://github.com/mlopezracine
 
 ## Pandora Alcorn
-- Process Journal: https://github.com/pandoraalcorn/cart415/blob/master/processJournal.md
+- Process Journal: https://docs.google.com/document/d/1gVVvaFfSXUxmaIackA75QLImHCq_EpgvVnCIgVbQrOo/edit?usp=sharing
 - Web: http://euphonia-exe.tumblr.com
 - Instagram: http://www.instagram.com/euphonia.exe
 - GitHub: https://github.com/pandoraalcorn
