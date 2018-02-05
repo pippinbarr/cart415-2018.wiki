@@ -47,3 +47,17 @@ From what perspective do we gaze on the world? That of a child? (Or are we a dog
 
 ## Build(s)
 - Mac build (mandatory): https://drive.google.com/open?id=1nZntJkqot5iM3gcZ_e3e4iMj-zSUZgQ-
+
+# Projection
+
+__Author__: Charles Doucet
+
+## Screenshot of game
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/fullProtype_projection.png)
+
+## Description of game
+A small experience where the player controls this little tank on his journey into an unknown environment. The game uses different camera angles to help the player finds his path (with static cameras). I tried to keep the meshes as simple as possible, often using the embedded 3D objects in Unity. My goal was to create an ambiance with only using the cameras and the lighting, creating shadows and a mysterious environment. 
+
+## Build(s)
+- [Mac build](https://github.com/charlesDouc/CART-415/tree/master/Builds/Projection/MAC) (mandatory)
+- [Windows build](https://github.com/charlesDouc/CART-415/tree/master/Builds/Projection/Windows) (optional)
