@@ -238,13 +238,13 @@ In a white-washed landscape, shadows continue past wars for reasons long forgott
 __Team__: Patrick Vasile
 
 ## Screenshot of game
-![](Coming soon)
+![](https://raw.githubusercontent.com/pvasile/CART415/master/Alone%20The%20Game%20by%20Patrick%20Vasile.png)
 
 ## Description of game
 Alone. Alone in this place. Where am I? Theres seems to be no way to escape. Am I stuck in this place? Haunted. Haunted by this...this tank. But what does it mean? Is this limbo? Am I being punished? Must escape. Must Hide. Mustn't be caught, mustn't be killed. 
 
 Inspired by Blair Witch, Outlast and Amnesia:The Dark Descent. Enjoy
 
-## Build(s) [Minimum ONE of these formats that works!]
+## Build(s)
 - Mac build: https://drive.google.com/file/d/1xIIKCcU7jcolKBADV9xumk0fabvv3Lj6/view?usp=sharing
 - Windows build: coming soon
