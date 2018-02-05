@@ -68,13 +68,14 @@ A small experience where the player controls this little tank on his journey int
 __Author__: Simon-Albert Boudreault
 
 ## Screenshot of game
-![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/camtransluscent2.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/intro1.png)
 
 ## Description of game
 Where is Red Tank? Why isn't it coming to play? The more you search, the more you know. But the world is vast, so maybe your search is useless. Still, you should keep going on, just to make sure, for even tanks get lonely.
 
-## Build(s)
-- [Mac build](https://github.com/saboudreault/CART415/releases)
+## Builds
+- [Mac build](https://github.com/saboudreault/CART415/releases/tag/LightsCameraPlaytest)
+- [Windows build](https://github.com/saboudreault/CART415/releases/tag/LightsCameraPlaytestWindows)
 
 
 # Tanks: Darkness Falls
