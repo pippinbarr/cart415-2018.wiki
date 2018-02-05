@@ -48,21 +48,25 @@ _I don't generally watch anime, but I still love Evangelion (1994). The show is 
 ## Words
 - The Amygdala and Fear Conditioning: Has the Nut Been Cracked? - Stephen Maren, Michael S Fanselow
 http://www.cell.com/neuron/abstract/S0896-6273(00)80041-0 
-_In this article, the authors come back to the little Albert experiment that has been held by Watson and Rayner in 1920. This study was based on the Pavlovian fear conditioning. The experimenters would conditioned the so-called little Albert to fear rats and other small animals, who felt at first only curiosity towards these creatures. They would blow a loud noise every time little Albert would come in contact with an animal, overtime the child would develop fear. The authors of this paper states that the amygdala in our brain is playing in important part in fear conditioning. This aspect of psychoacoustics could be an interesting thing to explore in the context of machine learning (versus human learning)._
+
+In this article, the authors come back to the little Albert experiment that has been held by Watson and Rayner in 1920. This study was based on the Pavlovian fear conditioning. The experimenters would conditioned the so-called little Albert to fear rats and other small animals, who felt at first only curiosity towards these creatures. They would blow a loud noise every time little Albert would come in contact with an animal, overtime the child would develop fear. The authors of this paper states that the amygdala in our brain is playing in important part in fear conditioning. This aspect of psychoacoustics could be an interesting thing to explore in the context of machine learning (versus human learning).
 
 ## Sound/Music
 - I am sitting in a room - Alvin Lucier
 https://www.youtube.com/watch?v=fAxHlLK3Oyk
-_In this piece, Alvin Lucier is alternatively recording and playing back to the recorder his own speech in a room. As the piece goes on, the quality of the sound deteriorates due to the increase of noise with each new recording until it is impossible to hear distinguishable words. It then becomes an ambient sound. Here, the repetition of the same sound is used to exhibit the resonance quality of the room in which Lucier is sitting at the moment of the recording._
 
--It’s gonna rain - Steve Reich
+In this piece, Alvin Lucier is alternatively recording and playing back to the recorder his own speech in a room. As the piece goes on, the quality of the sound deteriorates due to the increase of noise with each new recording until it is impossible to hear distinguishable words. It then becomes an ambient sound. Here, the repetition of the same sound is used to exhibit the resonance quality of the room in which Lucier is sitting at the moment of the recording.
+
+- It’s gonna rain - Steve Reich
 https://www.youtube.com/watch?v=vugqRAX7xQE
-_Repetition is also used in this piece by Steve Reich, but it rather explores the synchronicity and asynchronicity of the phrase “It’s gonna rain” in a stereo source. It brings to light the new harmonies created by the left and right sources when being unphased._
+
+Repetition is also used in this piece by Steve Reich, but it rather explores the synchronicity and asynchronicity of the phrase “It’s gonna rain” in a stereo source. It brings to light the new harmonies created by the left and right sources when being unphased.
 
 
--The Wilhelm scream
+- The Wilhelm scream
 https://www.youtube.com/results?search_query=wilhelm+scream
-_The Wilhelm scream is a famous sound of a human scream that as been used abusively in movies. It is interesting how some sounds have made history and can be found everywhere without being noticed._
+
+The Wilhelm scream is a famous sound of a human scream that as been used abusively in movies. It is interesting how some sounds have made history and can be found everywhere without being noticed.
 
 
 
