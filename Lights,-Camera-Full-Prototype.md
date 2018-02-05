@@ -10,9 +10,9 @@ __Team__: Jane Doe, John Doe, Jennifer Doe
 ## Description of game
 Lorem ipsum.
 
-## Build(s)
-- Mac build (mandatory): http://provide.a/link/to/your/mac/build
-- Windows build (optional): http://provide.a/link/to/your/windows/build
+## Build(s) [Minimum ONE of these formats that works!]
+- Mac build: http://provide.a/link/to/your/mac/build
+- Windows build: http://provide.a/link/to/your/windows/build
 - WebGL build (optional): http://provide.a/link/to/your/webgl/build
 
 
