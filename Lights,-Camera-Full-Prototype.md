@@ -269,7 +269,9 @@ __Team__: Joshua Murphy
 ![](https://i.imgur.com/jWtRw5Q.png)
 
 ## Description of game
-In a dark and antiseptic maze, the tanks take turns alternating between hunting and hiding.  
+Darkness favors the prey!
+
+Trapped in an antiseptic maze, two tanks alternate between hunting and hiding every few seconds. The tank may only shoot as the predator, but it is easily visible. As the prey it cannot shoot, but it disappears into the darkness. The predator's shots light up the map, leaving less space for the prey to hide. However, predators may regret all that illumination when their next turn as prey comes about. 
 
 ## Build(s) [Minimum ONE of these formats that works!]
 - Mac build: https://github.com/jcfmurphy/415-Builds/releases/download/FullLights/Full.Prototype.-.Out.of.the.Darkness.Mac.zip
