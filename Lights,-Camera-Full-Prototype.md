@@ -250,3 +250,14 @@ Inspired by Blair Witch, Outlast and Amnesia:The Dark Descent. Enjoy
 ## Build(s)
 - Mac build: https://drive.google.com/file/d/1xIIKCcU7jcolKBADV9xumk0fabvv3Lj6/view?usp=sharing
 - Windows build: coming soon
+
+# An Eye For An Eye
+ 
+![](https://i.imgur.com/ad4WbJE.png)
+__By__: Rebecca Goodine
+ 
+## Description
+[Link](https://drive.google.com/open?id=15svd3sh7Z1UyCTbrXRhLhWkCdJKwUzhx)
+
+Building on the theme of “an eye for an eye” and associated blindness, with my final prototype I placed an emphasis on camera and jump cut as a means to generate uncomfortable and competing perspectives through this modified TANKS! gameplay. By also showing a series of “unique” thoughts in these cuts, I tried to capture what some of the rationale TANKS!’s tanks might experience while having to navigate a world that is combative by design.
+
