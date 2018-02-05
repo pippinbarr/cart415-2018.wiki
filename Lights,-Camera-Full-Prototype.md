@@ -186,3 +186,44 @@ Shoot the shadow hands to kill them, shoot your teammates to save/ to heal them.
 
 ## Build
 - [Windows build](https://drive.google.com/open?id=1GRUImoiGjg9FnuxpKD3L7CLXz8WzQ63R)
+
+
+# Interior / Exterior
+
+__By__: Pandora Alcorn
+
+## Screenshot of game
+![](https://lh3.googleusercontent.com/5HCLVQVpqEPGIi2arujs7dsLD2Syk7z4ehR7cVIRTQnCPt_aH9CWFsJH-sFXvi7gSmOX7LyuB2z0XO6gOdH_=w1920-h939-rw)
+
+## Description of game
+A game where you play as a tiny, lonely tank navigating a gloomy, expressionistic black and white landscape. You can move around with WASD, and peek into two of the buildings by going around to the front of them and pressing the space bar. Watch other tanks and see how they live! Once you're doing that, click the box in the top left to start the dialogue, and click elsewhere to continue. You can press space to stop viewing at any time.
+
+## Build
+- Windows build (https://drive.google.com/file/d/1MX-HKoW6Uwvcw3kElg_XVPDpci89SIR2/view?usp=sharing)
+
+
+# TANKS! of the Slippery Hills
+
+__Team__: Vincent Gagnon
+## Screenshot of game
+![](https://answers.unity.com/storage/temp/67522-1.png)
+
+## Description of game
+Lorem ipsum.
+
+## Build(s)
+- Mac build (mandatory): http://provide.a/link/to/your/mac/build
+
+
+# Mis-en-scène
+
+![](https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/Wiki/Mis-en-scene.png)
+__By__: Dougy Hérard
+
+(Image pending)
+[Link (To come)](/)
+ 
+In a white-washed landscape, shadows continue past wars for reasons long forgotten. Unable to kill each other but still stuck in their ways, the ghosts are condemned to fight each other in a never ending waltz, their movements now only affecting the spotlights on the spectacle of their pointless argument.
+
+## Build
+- [Mac build (To come)]()
