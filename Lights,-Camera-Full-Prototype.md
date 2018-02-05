@@ -169,3 +169,20 @@ A game where you play as a tiny, lonely tank navigating a gloomy, expressionisti
 
 ## Build(s)
 - Windows build: https://drive.google.com/file/d/1MX-HKoW6Uwvcw3kElg_XVPDpci89SIR2/view?usp=sharing
+
+# Tanks vs Shadow Hands
+
+__Team__: Mélina Lopez-Racine
+
+## Screenshot of game
+![](https://imgur.com/gnZnJA9)
+
+![](https://imgur.com/IsYda0s)
+
+## Description of game
+Survive together.
+Your light is your life, and evil shadow hands want to steal it. 
+Shoot the shadow hands to kill them, shoot your teammates to save/ to heal them.
+
+## Build
+- [Windows build](https://drive.google.com/open?id=1GRUImoiGjg9FnuxpKD3L7CLXz8WzQ63R)
