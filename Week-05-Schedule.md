@@ -32,21 +32,22 @@
   - Why do we need extra-diegetic SFX? Do we?
 - Diegetic and extra-diegetic __music__
   - The music in Tanks! is presumably extra-diegetic? What would it mean if it were not? How could you indicate this through design?
-- Diegetic __ambient sound__
-  - [v r 1](https://www.pippinbarr.com/2016/05/19/v-r-1/) as an example of incredible simple ambient sound
+- __Ambient sound__
+  - [v r 1](https://www.pippinbarr.com/2016/05/19/v-r-1/) as an example of incredible simple ambient sound (is it diegetic or extra-diegetic?)
 
 ## Speech
 
-- Many games have dialog as audio (What are the risks/rewards of this? What does dialog imply/achieve?)
-- [Bioshock](https://www.youtube.com/watch?v=sF0O-aXbae8) and others as an example of dialog audio as narrative context
-- [The Witness](https://www.youtube.com/watch?v=aOPRkpElDpo) as an example of dialog audio for philosophical context 
+- Many games have character dialog as audio (What are the risks/rewards of this?)
+- [Bioshock](https://www.youtube.com/watch?v=sF0O-aXbae8) and others as an example of speech as narrative context
+- [The Witness](https://www.youtube.com/watch?v=aOPRkpElDpo) as an example of speech for philosophical context 
 - [The Stanley Parable](https://youtu.be/i8FzMI2KSTQ?t=175) as an example of _interactive narration_ as opposed to dialog (see also: [Bastion](https://www.youtube.com/watch?v=YnuLZavAW1g))
-- [Path Out](http://path-out.net/)
+- [Path Out](http://path-out.net/) as an example of the developer stepping into the frame with audio (and video)
 
 ## Perception
 
-- Hearing is a skill and can be turned into a gameplay mechanic
+- Hearing can be skilful and therefore part of the dynamics of a game
 - [Blind Drive](https://youtu.be/Fa1XetWE79Q?t=34) is an example of using spatialised sound as a skill-based challenge
+- [The Witness](https://youtu.be/mGNp4O-wKNo?t=76) includes a set of sound-based puzzles that require intense listening to the environment
 - Because it's ephemeral, sound also has interplay with the idea of _memory_
 - How else can we make sound perception _challenging_?
 
@@ -63,7 +64,7 @@
 - [Guitar Hero](https://youtu.be/-29xyf8Av7o?t=38) and [Rock Band](https://youtu.be/BK_YkUV0tIw?t=502) are quintessential examples
 - [Epic Sax Game](https://www.pippinbarr.com/2012/03/27/epic-sax-game/) is my own attempt at this
 - How do we _evaluate_ sound performance? (Rhythm is a great fit with computation, frequency analysis is possible but difficult, ...)
-- Performance is usually strictly musical, what about sound effects and dialog? (Become a Great Foley Artist in Just 60 Seconds?)
+- Performance is usually strictly musical, what about sound effects and dialog?
 - [Dark Room Sex Game](https://www.youtube.com/watch?v=zFd5DFxKfG8) is an indirect performance of sound that points to the _intimacy_ it can create (particularly in the absence of a screen)
 
 ## Generative/Procedural
