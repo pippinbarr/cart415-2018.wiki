@@ -116,3 +116,19 @@ In _Watch Out!_, the player battles a tall ominous opponent with a menacing huma
 
 ## Builds
 - Current Mac build: https://drive.google.com/file/d/1lsP4BjPavQvs9w0WGCisnZX316obX7c_/view?usp=sharing
+
+# Battle In The Red Light Dark
+
+__Author__: Fadel Ragheb
+
+## Screenshot of the game
+
+![](https://i.imgur.com/bDKjKKS.png)
+![](https://i.imgur.com/7NojBl7.png)
+
+## Description of game
+In this creepy version of the tanks game, you and another player are fighting not only each other, but creepy enemy AI Tanks that are glowing blood red. It's pitch black and the only way to know where you are is to use the arrow from your tank shooter or to get close to the enemy glowing tanks. The game feels more creepy and weird also with a bit more of a top down perspective. It adds a layer of strategy, constant fear & focus when the player is moving trying to figure out where they are. If you get hit, you start to see your health, giving you little help by basically being able to know where you are, but still not able to know what direction you're moving unless you go to the glowing evil tanks or using your missile arrow.
+
+
+## Build(s)
+- [Mac build](https://drive.google.com/open?id=1eDffht0H64ad0tXsTrKphrlMxZZe209e)
