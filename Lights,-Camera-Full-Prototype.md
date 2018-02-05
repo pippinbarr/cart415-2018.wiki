@@ -103,3 +103,16 @@ Challenging game where it's all up to you! Use UP/DOWN/LEFT/RIGHT to move and W/
 
 ## Build(s)
 - Mac build (mandatory): Soon
+
+# Watch out! 
+
+__Team__: Laura Hirsh
+
+## Screenshot of game
+![](http://i65.tinypic.com/5n4op3.png)
+
+## Description of game
+In _Watch Out!_, the player battles a tall ominous opponent with a menacing human-like silhouette of a shadow. Once the player grows near to this mysterious opponent there is a sense of supernatural or menacing intervention based on the behaviours of the camera and lighting. Despite the rather malignant appearance, the current large shadow tank possesses no ability to shoot, but can take damage and affect the nearby player's visibility and camera orientation.
+
+## Builds
+- Current Mac build: https://drive.google.com/file/d/1lsP4BjPavQvs9w0WGCisnZX316obX7c_/view?usp=sharing
