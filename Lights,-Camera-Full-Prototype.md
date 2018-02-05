@@ -261,3 +261,16 @@ __By__: Rebecca Goodine
 
 Building on the theme of “an eye for an eye” and associated blindness, with my final prototype I placed an emphasis on camera and jump cut as a means to generate uncomfortable and competing perspectives through this modified TANKS! gameplay. By also showing a series of “unique” thoughts in these cuts, I tried to capture what some of the rationale TANKS!’s tanks might experience while having to navigate a world that is combative by design.
 
+
+# Out of the Darkness
+__Team__: Joshua Murphy
+
+## Screenshot of game
+![](https://i.imgur.com/jWtRw5Q.png)
+
+## Description of game
+In a dark and antiseptic maze, the tanks take turns alternating between hunting and hiding.  
+
+## Build(s) [Minimum ONE of these formats that works!]
+- Mac build: https://github.com/jcfmurphy/415-Builds/releases/download/FullLights/Full.Prototype.-.Out.of.the.Darkness.Mac.zip
+- Windows build: https://github.com/jcfmurphy/415-Builds/releases/download/FullLights/Full.Prototype.-.Out.of.the.Darkness.Windows.zip
