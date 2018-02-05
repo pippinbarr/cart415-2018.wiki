@@ -149,7 +149,7 @@ The soldier is lost in the negative space world! The only way to get back home i
 # Day N Nite
 __Team__: Janos Bocsi
 ## Screenshot of game
-![](https://imgur.com/WVcQU5F)
+![](https://imgur.com/WVcQU5F.png)
 
 ## Description of game
 During the day the scene is peaceful but at night robots come out in order to kill you. Can you survive till morning? 
