@@ -2,6 +2,7 @@
 
 ## Playtesting instructions
 
+- Set up in the room to prioritise having three people at each set of desks
 - Form groups of 3 according to the desks you are sitting at so you can each play each others' prototypes (if we end up with one group of 2 or 4 that's fine)
 - We have 30 minutes for playtesting and group-discussion so:
   - For each game spend __10 minutes__ playing and discussing (adjust this to fit 30 minutes total based on group size)
