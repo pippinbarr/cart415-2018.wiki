@@ -167,6 +167,5 @@ __By__: Pandora Alcorn
 ## Description of game
 A game where you play as a tiny, lonely tank navigating a gloomy, expressionistic black and white landscape. You can move around with WASD, and peek into two of the buildings by going around to the front of them and pressing the space bar. Watch other tanks and see how they live! Once you're doing that, click the box in the top left to start the dialogue, and click elsewhere to continue. You can press space to stop viewing at any time.
 
-## Build(s) [Minimum ONE of these formats that works!]
-- Mac build: https://drive.google.com/file/d/1CITj3fze8ypnTaWxG2zmPVYoGi4ane-o/view?usp=sharing
+## Build(s)
 - Windows build: https://drive.google.com/file/d/1MX-HKoW6Uwvcw3kElg_XVPDpci89SIR2/view?usp=sharing
