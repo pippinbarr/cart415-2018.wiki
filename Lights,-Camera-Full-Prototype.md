@@ -90,3 +90,16 @@ Tanks: Darkness Falls, the ultimate goal of trying to distract the other player 
 
 ## Build(s)
 Coming Soon
+
+# Careful of the shadows!
+
+__By__ Edwin Lucu
+
+## Screenshot of game
+![](https://i.imgur.com/0FUNWrw.png)
+
+## Description of game
+Challenging game where it's all up to you! Use UP/DOWN/LEFT/RIGHT to move and W/A/S/D to move the camera but be careful, A/D moves the sun and if the sun cast too big of a shadow on either side enemy tanks will zerg rush your battlefield!
+
+## Build(s)
+- Mac build (mandatory): Soon
