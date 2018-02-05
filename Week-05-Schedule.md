@@ -31,45 +31,46 @@
 - Diegetic and extra-diegetic __music__
   - The music in Tanks! is presumably extra-diegetic? What would it mean if it were not? How could you indicate this through design?
 - Diegetic __ambient sound__
-  - [v r 1]() as an example of incredible simple ambient sound
+  - [v r 1](https://www.pippinbarr.com/2016/05/19/v-r-1/) as an example of incredible simple ambient sound
 
-## Dialog
+## Speech
 
 - Many games have dialog as audio (What are the risks/rewards of this? What does dialog imply/achieve?)
-- [Bioshock]() and others as an example of dialog audio as narrative context
-- [The Witness]() as an example of dialog audio for philosophical context 
-- [The Stanley Parable]() as an example of _interactive narration_ as opposed to dialog (see also: _Bastion_)
+- [Bioshock](https://www.youtube.com/watch?v=sF0O-aXbae8) and others as an example of dialog audio as narrative context
+- [The Witness](https://www.youtube.com/watch?v=aOPRkpElDpo) as an example of dialog audio for philosophical context 
+- [The Stanley Parable](https://youtu.be/i8FzMI2KSTQ?t=175) as an example of _interactive narration_ as opposed to dialog (see also: [Bastion](https://www.youtube.com/watch?v=YnuLZavAW1g))
+- [Path Out](http://path-out.net/)
 
 ## Perception
 
 - Hearing is a skill and can be turned into a gameplay mechanic
-- [Blind Drive]() is an example of using spatialised sound as a skill-based challenge
-- Because it's ephemeral, sound has interplay with the idea of _memory_
-- How can we make sound _challenging_?
+- [Blind Drive](https://youtu.be/Fa1XetWE79Q?t=34) is an example of using spatialised sound as a skill-based challenge
+- Because it's ephemeral, sound also has interplay with the idea of _memory_
+- How else can we make sound perception _challenging_?
 
 ## Input
 
 - With a microphone we can use sound as a form of input
 - Various karaoke-oriented games like [Singstar]()
-- [GNILLEY]() is a direct and simple example of this
-- [Sound Self]() as an example of abstract emotional sound production and visualisation
+- [GNILLEY](https://www.youtube.com/watch?v=QYPwYfbi8jA) is a direct and simple example of this
+- [Sound Self](https://youtu.be/ZTHumiwkVmI?t=89) as an example of abstract emotional sound production and visualisation
 
 ## Performance
 
 - Performing music is an entire genre of games
-- [Guitar Hero]() and [Rock Band]() are quintessential examples
-- [Epic Sax Game]() is my own attempt at this
+- [Guitar Hero](https://youtu.be/-29xyf8Av7o?t=38) and [Rock Band](https://youtu.be/BK_YkUV0tIw?t=502) are quintessential examples
+- [Epic Sax Game](https://www.pippinbarr.com/2012/03/27/epic-sax-game/) is my own attempt at this
 - How do we _evaluate_ sound performance? (Rhythm is a great fit with computation, frequency analysis is possible but difficult, ...)
 - Performance is usually strictly musical, what about sound effects and dialog? (Become a Great Foley Artist in Just 60 Seconds?)
-- [Dark Room Sex Game]() is an indirect performance of sound that points to the _intimacy_ it can create (particularly in the absence of a screen)
+- [Dark Room Sex Game](https://www.youtube.com/watch?v=zFd5DFxKfG8) is an indirect performance of sound that points to the _intimacy_ it can create (particularly in the absence of a screen)
 
 ## Generative/Procedural
 
 - Computation can produce music (most obviously through oscillator manipulation and sequencing sound samples)
-- John Cage was preoccupied with the idea of a music of _chance operations_ in his compositions for the [Prepared Piano]() and the famous [4'33"](), he even used things like the [I Ching](https://en.wikipedia.org/wiki/Music_of_Changes)
-- [Sound System I]() was my attempt to create 'natural' music in this way via a videogame physics engine
-- [Sound System II]() was a continuation of this idea
-- [Proteus]() remains a beautiful example of procedural landscape music
+- John Cage was preoccupied with the idea of a music of _chance operations_ in his compositions for the [Prepared Piano](https://www.youtube.com/watch?v=_c39Ji4bD2I) and the famous [4'33"](https://www.youtube.com/watch?v=JTEFKFiXSx4) ([Death Metal Cover](https://www.youtube.com/watch?v=kGEG4JiOqew&feature=youtu.be&t=50)), he even used things like the [I Ching](https://en.wikipedia.org/wiki/Music_of_Changes)
+- [Sound System I](https://www.pippinbarr.com/2015/01/08/sound-system-i/) was my attempt to create 'natural' music in this way via a videogame physics engine
+- [Sound System II](https://www.pippinbarr.com/2015/03/13/sound-system-ii/) was a continuation of this idea
+- [Proteus](https://youtu.be/BMQfCMIk4F0?t=26) remains a beautiful example of procedural landscape music
 
 # Sound in Unity
 
