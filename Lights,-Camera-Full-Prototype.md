@@ -10,9 +10,9 @@ __Team__: Jane Doe, John Doe, Jennifer Doe
 ## Description of game
 Lorem ipsum.
 
-## Build(s) [Minimum ONE of these formats that works!]
-- Mac build: http://provide.a/link/to/your/mac/build
-- Windows build: http://provide.a/link/to/your/windows/build
+## Build(s)
+- Mac build (mandatory): http://provide.a/link/to/your/mac/build
+- Windows build (optional): http://provide.a/link/to/your/windows/build
 - WebGL build (optional): http://provide.a/link/to/your/webgl/build
 
 
@@ -68,121 +68,24 @@ A small experience where the player controls this little tank on his journey int
 __Author__: Simon-Albert Boudreault
 
 ## Screenshot of game
-![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/camtransluscent2.png)
+![](https://answers.unity.com/storage/temp/67522-1.png)
 
 ## Description of game
-Where is Red Tank? Why isn't it coming to play? The more you search, the more you know. But the world is vast, so maybe your search is useless. Still, you should keep going on, just to make sure, for even tanks get lonely.
+Lorem ipsum.
 
 ## Build(s)
 - [Mac build](https://github.com/saboudreault/CART415/releases)
 
+ # Mis-en-scène
 
-# Tanks: Darkness Falls
+![](https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/Wiki/Mis-en-scene.png)
+__By__: Dougy Hérard
 
-__Team__: Anthony Dupont
-
-## Screenshot of game
-![Screenshot 1](https://github.com/antho247/CART_415/blob/master/Final_Proto.png)
-![Screenshot 2](https://github.com/antho247/CART_415/blob/master/Final_Proto_2.png)
-
-## Description of game
-Tanks: Darkness Falls, the ultimate goal of trying to distract the other player with darkness and textured lighting. Prior to this final prototype, Stealth Battle struggled with incorporating these light triggers in the actual gameplay and lacked a reason to want to turn off all the lights. This final prototype ties this 'night mode' in with the gameplay that offers the players a possible second objective.To activate, players must drive through the hovering stars throughout the map.
-
-## Build(s)
-- Mac build (mandatory): [Here](https://github.com/antho247/CART_415/blob/master/Tanks-DarknessFalls.zip)
-
-# Careful of the shadows!
-
-__By__ Edwin Lucu
-
-## Screenshot of game
-![](https://i.imgur.com/0FUNWrw.png)
-
-## Description of game
-Challenging game where it's all up to you! Use UP/DOWN/LEFT/RIGHT to move and W/A/S/D to move the camera but be careful, A/D moves the sun and if the sun cast too big of a shadow on either side enemy tanks will zerg rush your battlefield! Prepare for battle, and don't forget SPACE is to shoot!
-
-## Build(s)
-- Mac build (mandatory): [Here](https://github.com/caffeinatedstudent/CART415/blob/Lighs%2CCamera-Full-Prototype/build.zip)
-
-# Watch out! 
-
-__Team__: Laura Hirsh
-
-## Screenshot of game
-![](http://i65.tinypic.com/5n4op3.png)
-
-## Description of game
-In _Watch Out!_, the player battles a tall ominous opponent with a menacing human-like silhouette of a shadow. Once the player grows near to this mysterious opponent there is a sense of supernatural or menacing intervention based on the behaviours of the camera and lighting. Despite the rather malignant appearance, the current large shadow tank possesses no ability to shoot, but can take damage and affect the nearby player's visibility and camera orientation.
-
-## Builds
-- Current Mac build: https://drive.google.com/file/d/1lsP4BjPavQvs9w0WGCisnZX316obX7c_/view?usp=sharing
-
-# Battle In The Red Light Dark
-
-__Author__: Fadel Ragheb
-
-## Screenshot of the game
-
-![](https://i.imgur.com/bDKjKKS.png)
-![](https://i.imgur.com/7NojBl7.png)
-
-## Description of game
-In this creepy version of the tanks game, you and another player are fighting not only each other, but creepy enemy AI Tanks that are glowing blood red. It's pitch black and the only way to know where you are is to use the arrow from your tank shooter or to get close to the enemy glowing tanks. The game feels more creepy and weird also with a bit more of a top down perspective. It adds a layer of strategy, constant fear & focus when the player is moving trying to figure out where they are. If you get hit, you start to see your health, giving you little help by basically being able to know where you are, but still not able to know what direction you're moving unless you go to the glowing evil tanks or using your missile arrow.
-
-
-## Build(s)
-- [Mac build](https://drive.google.com/open?id=1eDffht0H64ad0tXsTrKphrlMxZZe209e)
-
-# Space Distortion Soldier
-
-__Team__: Roberto Gutierrez
-
-## Screenshot of game
-![](https://i.imgur.com/uEAO5HZ.jpg)
-
-## Description of game
-The soldier is lost in the negative space world! The only way to get back home is through the power of the strange ally from the Beyond. But their influence is weak, and all they can do is control the discarded tanks around the area. Their spotlights aren't strong enough but on the other hand the bullets the tanks shoot are pretty bright! Navigate through the floating land as the soldier while a friend controls the turret like tanks to light your way. Try not to fall off the area or there may be no way back home!
-
-## Build(s)
-- Mac build (mandatory): https://drive.google.com/file/d/1yw_f30wjUx13z0Z1bQ0RieoC851bSOvy/view?usp=sharing
-
-# Day N Nite
-__Team__: Janos Bocsi
-## Screenshot of game
-![](https://imgur.com/WVcQU5F)
-
-## Description of game
-During the day the scene is peaceful but at night robots come out in order to kill you. Can you survive till morning? 
-
-## Builds
-Windows: https://drive.google.com/open?id=1bBAic9i-G5XJ9Bg8YCGTclBPlz1e1nYY
-
-# Interior / Exterior
-
-__By__: Pandora Alcorn
-
-## Screenshot of game
-![](https://lh3.googleusercontent.com/5HCLVQVpqEPGIi2arujs7dsLD2Syk7z4ehR7cVIRTQnCPt_aH9CWFsJH-sFXvi7gSmOX7LyuB2z0XO6gOdH_=w1920-h939-rw)
-
-## Description of game
-A game where you play as a tiny, lonely tank navigating a gloomy, expressionistic black and white landscape. You can move around with WASD, and peek into two of the buildings by going around to the front of them and pressing the space bar. Watch other tanks and see how they live! Once you're doing that, click the box in the top left to start the dialogue, and click elsewhere to continue. You can press space to stop viewing at any time.
-
-## Build(s)
-- Windows build: https://drive.google.com/file/d/1MX-HKoW6Uwvcw3kElg_XVPDpci89SIR2/view?usp=sharing
-
-# Tanks vs Shadow Hands
-
-__Team__: Mélina Lopez-Racine
-
-## Screenshot of game
-![](https://i.imgur.com/IsYda0s.png)
-
-![](https://i.imgur.com/gnZnJA9.png)
-
-## Description of game
-Survive together.
-Your light is your life, and evil shadow hands want to steal it. 
-Shoot the shadow hands to kill them, shoot your teammates to save/ to heal them.
+(Image pending)
+[Link (To come)](/)
+ 
+In a white-washed landscape, shadows continue past wars for reasons long forgotten. Unable to kill each other but still stuck in their ways, the ghosts are condemned to fight each other in a never ending waltz, their movements now only affecting the spotlights on the spectacle of their pointless argument.
 
 ## Build
-- [Windows build](https://drive.google.com/open?id=1GRUImoiGjg9FnuxpKD3L7CLXz8WzQ63R)
+- [Mac build (To come)]()
+
