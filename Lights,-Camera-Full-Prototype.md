@@ -339,7 +339,7 @@ __Author__: Sam Bourgault
 ![](https://github.com/sambourgault/cart415/blob/master/tanks_cam.png)
 
 ## Description of game
-"Tanks! still" is a series of games that lets the player discover the spiritual life of the tanks, begining with the inside and zooming infinitely through a tank's turret. The player then steps into the tanks everyday life, where exists only sex and loneliness. In a play of perspective, the middle chapter reveals the origin of every tanks, its m... Following, another glimpse at the inner world of tanks, this time, stuck in traffic. The series ends with the player being both, the camera and God. The player is now God, therefore (s)he can stop playing whenever (s)he want. 
+"Tanks! still" is a series of games that lets the player discover the spiritual life of the tanks, begining with the inside and zooming infinitely through a tank's turret. The player then steps into the tanks everyday life, where exists only sex and loneliness. In a play of perspective, the middle chapter reveals the origin of every tank, its m... Following, another glimpse at the inner world of tanks, this time, stuck in traffic. The series ends with the player being both, the camera and God. The player is now God, therefore (s)he can stop playing whenever (s)he want. 
 
 ## Build
 - Mac build: https://drive.google.com/drive/folders/1y9aBxyQzMumJD-rJjxj6prV3CXtffRtw?usp=sharing
