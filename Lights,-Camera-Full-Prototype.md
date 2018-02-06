@@ -231,8 +231,8 @@ In a white-washed landscape, shadows continue past wars for reasons long forgott
 
 ## Build
 - [Windows Build](https://github.com/dougher/cart415/blob/Light/Tanks!/Build.zip)
-(Had to put in a zip, otherwise .git would freeze forever)
-
+Had to put in a zip, otherwise .git would freeze forever.
+The build version is missing the shadows of the military elements... its best experienced in the editor.
 
 # Alone
 
