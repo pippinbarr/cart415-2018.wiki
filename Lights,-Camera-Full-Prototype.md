@@ -190,7 +190,7 @@ Your light is your life, and evil shadow hands want to steal it.
 Shoot the shadow hands to kill them, shoot your teammates to save/ to heal them.
 
 ## Build
-- [Windows build](https://drive.google.com/open?id=1GRUImoiGjg9FnuxpKD3L7CLXz8WzQ63R)
+- [Windows build](https://drive.google.com/open?id=1kuUa0Wk0Jv5AjXjyPuyg3PvyTGrLq5Qw)
 
 
 # Interior / Exterior
