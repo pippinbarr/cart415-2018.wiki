@@ -289,3 +289,13 @@ Navigate your way through the dark maze using only your faulty headlights. The o
 
 ## Build(s)
 - [Mac build](http://vit.ooo/415/mazeclan/mazeclan.zip)
+
+# Tanks of the Afternoon
+__By__: Teagan Alfonso-Francis
+
+![](https://i.imgur.com/UH4B1OM.png)`
+
+Continuing from the first prototype, Tanks of the Afternoon adopts the characteristics of an old black and white film.  The camera moves around the scene in a steady slow pan, allowing for a cinematic view of the game area, as if it were a scene in a movie.  At the same time, there is no playable character in the game, adding to the sense of voyeurism and observational quality of the game.  The user us more of an observer rather than a player.  Throughout the gameplay the shadows slowly grow shorter and longer, rooting the game in a dawn-dusk time frame, and although one tank will eventually kill the other, no tanks will respawn, leaving the “winning” tank to forever wander around alone.
+
+## Build: 
+-https://drive.google.com/drive/folders/1xKjLW8s8Qq72RWhsZ1x4cUihFY-czFcA?usp=sharing
