@@ -167,7 +167,7 @@ Windows: https://drive.google.com/open?id=1bBAic9i-G5XJ9Bg8YCGTclBPlz1e1nYY
 __By__: Pandora Alcorn
 
 ## Screenshot of game
-![](https://lh3.googleusercontent.com/5HCLVQVpqEPGIi2arujs7dsLD2Syk7z4ehR7cVIRTQnCPt_aH9CWFsJH-sFXvi7gSmOX7LyuB2z0XO6gOdH_=w1920-h939-rw)
+![](https://i.imgur.com/CapNG56.png)
 
 ## Description of game
 A game where you play as a tiny, lonely tank navigating a gloomy, expressionistic black and white landscape. You can move around with WASD, and peek into two of the buildings by going around to the front of them and pressing the space bar. Watch other tanks and see how they live! Once you're doing that, click the box in the top left to start the dialogue, and click elsewhere to continue. You can press space to stop viewing at any time.
