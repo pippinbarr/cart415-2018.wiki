@@ -276,3 +276,16 @@ Trapped in an antiseptic maze, two tanks alternate between hunting and hiding ev
 ## Build(s) [Minimum ONE of these formats that works!]
 - Mac build: https://github.com/jcfmurphy/415-Builds/releases/download/FullLights/Full.Prototype.-.Out.of.the.Darkness.Mac.zip
 - Windows build: https://github.com/jcfmurphy/415-Builds/releases/download/FullLights/Full.Prototype.-.Out.of.the.Darkness.Windows.zip
+
+# Maze Clan
+
+__Author__: Vito Lapolla
+
+## Screenshot of game
+![](http://vit.ooo/415/mazeclan/screenshot.png)
+
+## Description of game
+Navigate your way through the dark maze using only your faulty headlights. The objective is to find the gang on the opposite side of the maze and destroy the leader before staring a new round. Shoot them at your own risk. You don’t bother them they won’t bother you.
+
+## Build(s)
+- [Mac build](http://vit.ooo/415/mazeclan/mazeclan.zip)
