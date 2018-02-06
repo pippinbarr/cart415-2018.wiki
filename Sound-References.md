@@ -96,17 +96,11 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 # Dougy's Sound References
 
 ## Keywords
-- sound in relation to space and time, 
+- sound through space and time, 
 
 ## Videos
 - Norman McLaren. _[Dots](https://www.youtube.com/watch?v=E3-vsKwQ0Cg)_
 - Norman McLaren. _[Synchromy](https://www.youtube.com/watch?v=UmSzc8mBJCM)_
-- David Kanaga. _[Music & Games as Shifting Possibility Spaces](http://wombflashforest.blogspot.ca/2013/11/music-games-as-shifting-possibility.html)_
-- David Kanaga. _[Elements of Music as Elements of Games](http://wombflashforest.blogspot.ca/2011/06/elements-of-music-as-elements-of-games.html)_
 
-(Under construction)
-- Tero Parviainen. _[How Generative Music Works: A Perspective](https://teropa.info/loop/#/title)_ (Interactive)
-
-## Videos
-- Dots _[Classic Video Game Sounds Explained by Experts](https://www.youtube.com/watch?v=jlLPbLdHAJ0)_
-- WIRED. _[Modern Video Game Sounds Explained by Experts](https://www.youtube.com/watch?v=jlLPbLdHAJ0)_
+## Games
+- _[Luigi's Mansion](https://youtu.be/OdiwgOrevFA?t=255)_
