@@ -121,5 +121,5 @@
 
 ## Vincent Gagnon
 - [GitHub](https://github.com/skeezy)
-- [Web](https://skeezy.carbonmade.com/)
+- [Web](https://vincentgagnon.format.com/)
 - [Process Journal](https://github.com/Skeezy/tanksProtos/wiki/Process-Journal)
