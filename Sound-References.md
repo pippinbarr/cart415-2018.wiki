@@ -96,7 +96,7 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 # Dougy's Sound References
 
 ## Keywords
-- sound through space and time, 
+- sound in time and space, sound and shapes, 3D soundscape.
 
 ## Videos
 - Norman McLaren. _[Dots](https://www.youtube.com/watch?v=E3-vsKwQ0Cg)_
