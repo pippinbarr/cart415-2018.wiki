@@ -104,3 +104,19 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 
 ## Games
 - _[Luigi's Mansion](https://youtu.be/OdiwgOrevFA?t=255)_
+
+# Roberto's Sound References
+
+## Keywords
+- Listen, Target, Warning
+
+## Words
+- Platinum Games, NieR:Automata Blog
+
+## Videos
+
+
+## Games
+- The Last of Us
+- NieR:Automata
+- Rythm Heaven
