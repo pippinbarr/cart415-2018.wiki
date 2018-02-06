@@ -120,3 +120,4 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 - The Last of Us
 - NieR:Automata
 - Rythm Heaven
+- Shadow of the Colossus
