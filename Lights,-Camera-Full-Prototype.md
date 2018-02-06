@@ -334,3 +334,18 @@ Tank Cinema brings the user into a surrealistic, isolated desert landscape durin
 **CONTROLS -- Return/Enter key to start. Keys 1-9 to change camera.
 - Windows build: https://drive.google.com/file/d/1gkN8zV3Qn0urnuizGXa82UoBg0Ox4xq_/view?usp=sharing
 
+# TANKS! again
+
+__Author__: Sam Bourgault
+
+## Screenshot of game
+
+![](https://github.com/sambourgault/cart415/blob/master/tanks_cam.png)
+
+## Description of game
+"Tanks! again" is a series of games that lets the player discover the spiritual life of a tank, starting off with its inner side and zooming infinitely in its turret. Then the player steps into the tanks everyday life, where exists only sex and loneliness. In a play of perspective, the middle chapter reveals the origin of every tanks, its m... Following, another glimpse at the inner world of tanks, this time, stuck in traffic. And finally the series ends with the player being both, the camera and God. The player is now God, therefore (s)he can stop playing whenever (s)he want.
+
+The game uses WASD.
+
+## Build
+- Mac Build: 
