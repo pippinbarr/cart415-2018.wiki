@@ -323,8 +323,8 @@ Sneak Attank is a two-player game that aims to give the game environment some im
 __Author__: Timothy Thomasson
 
 ## Screenshot of game
-![]https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/TankCinemaOne.JPG
-![]https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/TankCinemaTwo.JPG
+![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/TankCinemaOne.JPG)
+![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/TankCinemaTwo.JPG)
 
 Tank Cinema brings the user into a surrealistic, isolated desert landscape during a sandstorm. In the distance, an audience of tanks gathers to watch films. The user becomes an observer -- choosing only the cameras position as it cinematically moves between established shots. The light of the screen illuminates the surroundings with the colours from the film. The flickering beam of projection light illuminates sand particles in the wind. The user is given no power, except that of an observer -- only being able to view the tanks watching other tanks blow up tanks. With this, the project may create a commentary about the content of media we consume (films,tv,games) and the autonomy of machinery. 
 
