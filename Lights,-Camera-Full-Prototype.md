@@ -299,3 +299,17 @@ Continuing from the first prototype, Tanks of the Afternoon adopts the character
 
 ## Build: 
 -https://drive.google.com/drive/folders/1xKjLW8s8Qq72RWhsZ1x4cUihFY-czFcA?usp=sharing
+
+
+# Sneak Attank
+
+__Team__: Kyle Gapulan
+
+## Screenshot of game
+![](https://github.com/kgapula/cart415/blob/lights-assignment-prototype/lights-assignment-proto/tankses-experiments-light/Assets/Documentation/lights_screenshot.PNG)
+
+Sneak Attank is a two-player game that aims to give the game environment some importance by making shadows the main safe space in the scene, while everywhere else will cause the tank health to drain. Players must use shadows and structures to their advantage.
+
+
+## Builds
+- Mac build: https://github.com/kgapula/cart415/releases/tag/LightsFullPrototype
