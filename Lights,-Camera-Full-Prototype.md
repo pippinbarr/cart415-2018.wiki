@@ -222,19 +222,16 @@ If needed, change camera point of view with “O” for orthographic view and �
 ## Build(s)
 - Mac build (mandatory): https://github.com/Skeezy/tanksProtos/blob/master/SlipperyHills.zip
 
-
 # Mis-en-scène
 
-![](https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/Wiki/Mis-en-scene.png)
+![](https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/Wiki/Mis-en-scene-v2.png)
 __By__: Dougy Hérard
 
-(Image pending)
-[Link (To come)](/)
- 
-In a white-washed landscape, shadows continue past wars for reasons long forgotten. Unable to kill each other but still stuck in their ways, the ghosts are condemned to fight each other in a never ending waltz, their movements now only affecting the spotlights on the spectacle of their pointless argument.
+In a white-washed landscape, shadows continue past wars for reasons long forgotten. Unable to kill each other, the ghosts are condemned to fight each other in a never ending waltz, their movements now only affecting the spotlights on the spectacle of their argument.
 
 ## Build
-- [Mac build (To come)]()
+- [Windows Build](https://github.com/dougher/cart415/blob/Light/Tanks!/Build.zip)
+(Had to put in a zip, otherwise .git would freeze forever)
 
 # Alone
 
@@ -334,18 +331,3 @@ Tank Cinema brings the user into a surrealistic, isolated desert landscape durin
 **CONTROLS -- Return/Enter key to start. Keys 1-9 to change camera.
 - Windows build: https://drive.google.com/file/d/1gkN8zV3Qn0urnuizGXa82UoBg0Ox4xq_/view?usp=sharing
 
-# TANKS! again
-
-__Author__: Sam Bourgault
-
-## Screenshot of game
-
-![](https://github.com/sambourgault/cart415/blob/master/tanks_cam.png)
-
-## Description of game
-"Tanks! again" is a series of games that lets the player discover the spiritual life of a tank, starting off with its inner side and zooming infinitely in its turret. Then the player steps into the tanks everyday life, where exists only sex and loneliness. In a play of perspective, the middle chapter reveals the origin of every tanks, its m... Following, another glimpse at the inner world of tanks, this time, stuck in traffic. And finally the series ends with the player being both, the camera and God. The player is now God, therefore (s)he can stop playing whenever (s)he want.
-
-The game uses WASD.
-
-## Build
-- Mac Build: 
