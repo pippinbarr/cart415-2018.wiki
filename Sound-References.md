@@ -93,3 +93,20 @@ Rayman games always have something related to music at some point. Having instru
 I'm always having fun redoing *Portal* because I know never alone in my journey. Indeed, the player personifies a test subject in an abandoned lab now run by a supercomputer named GLaDOS. While the player does his best to pass all test rooms (and have a piece of cake), he always has to listen to GLaDOS, who is often teasing on his bad performance or promising on telling the truth. Without forgetting to remember you how humans are way less intelligent than her. After the ending of the game, the [credit](https://www.youtube.com/watch?v=Y6ljFaKRTrI) rolls with a fantastic music in the background, having GLaDOS signing the entire song on how it is difficult to be the head of the lab.  
 
 
+# Dougy's Sound References
+
+## Keywords
+- sound in relation to space and time, 
+
+## Videos
+- Norman McLaren. _[Dots](https://www.youtube.com/watch?v=E3-vsKwQ0Cg)_
+- Norman McLaren. _[Synchromy](https://www.youtube.com/watch?v=UmSzc8mBJCM)_
+- David Kanaga. _[Music & Games as Shifting Possibility Spaces](http://wombflashforest.blogspot.ca/2013/11/music-games-as-shifting-possibility.html)_
+- David Kanaga. _[Elements of Music as Elements of Games](http://wombflashforest.blogspot.ca/2011/06/elements-of-music-as-elements-of-games.html)_
+
+(Under construction)
+- Tero Parviainen. _[How Generative Music Works: A Perspective](https://teropa.info/loop/#/title)_ (Interactive)
+
+## Videos
+- Dots _[Classic Video Game Sounds Explained by Experts](https://www.youtube.com/watch?v=jlLPbLdHAJ0)_
+- WIRED. _[Modern Video Game Sounds Explained by Experts](https://www.youtube.com/watch?v=jlLPbLdHAJ0)_
