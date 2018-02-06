@@ -224,7 +224,7 @@ TANKS! meet King of the Hills, a classic game mode from Halo series where you go
 
 
 ## Build(s)
-- Mac build (mandatory): https://github.com/Skeezy/tanksProtos/blob/master/build.zip
+- Mac build (mandatory): https://github.com/Skeezy/tanksProtos/blob/master/SlipperyHills.zip
 
 
 # Mis-en-scène
