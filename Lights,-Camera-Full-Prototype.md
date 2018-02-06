@@ -211,7 +211,9 @@ A game where you play as a tiny, lonely tank navigating a gloomy, expressionisti
 
 __Team__: Vincent Gagnon
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://github.com/Skeezy/tanksProtos/blob/master/screenshot1.png)
+![](https://github.com/Skeezy/tanksProtos/blob/master/Screenshot2.png)
+![](https://github.com/Skeezy/tanksProtos/blob/master/screenshot3.png)
 
 ## Description of game
 Lorem ipsum.
