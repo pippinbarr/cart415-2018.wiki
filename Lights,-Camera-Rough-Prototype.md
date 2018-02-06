@@ -218,7 +218,7 @@ Where is Red Tank? Why isn't it coming to play? You've been searching all day. T
 
  # Mis-en-scène
 
-![](https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/Wiki/Mis-en-scene.png)
+![](https://raw.githubusercontent.com/dougher/cart415/Light/Tanks!/Wiki/Mis-en-scene.png)
 __By__: Dougy Hérard
 
 [Link](https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/)
