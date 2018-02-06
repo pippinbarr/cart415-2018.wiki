@@ -87,7 +87,7 @@
 
 ## Dougy Hérard
 - [GitHub (415 repo)](https://github.com/dougher/cart415)
-- [Process Journal](https://github.com/dougher/cart415/blob/Light/Tanks!/Tanks!/Wiki/Process%20Journal)
+- [Process Journal](https://github.com/dougher/cart415/blob/Light/Tanks!/Wiki/Process%20Journal.docx)
 - [Somewhat abandoned video portfolio](http://dougher.wixsite.com/portfolio)
 
 ## Patrick Vasile
