@@ -216,13 +216,9 @@ __Team__: Vincent Gagnon
 ![](https://github.com/Skeezy/tanksProtos/blob/master/screenshot3.png)
 
 ## Description of game
-TANKS! meet King of the Hills, a classic game mode from Halo series where you got to control a particular zone (hill) until it switches to another zone, anywhere in the map. In this case the hills showing as a bright light in the fog with a green ring on the ground that also emits a greenish lighting. The overall lighting has been adjusted to be darker to replicate a night but also to put emphasis on the very bright zones as they are the main objectives. A foggy camera effect has been added so that parts of the maps are harder to see and again makes the Hills more readable in the map. The camera rig now includes the active Hill as part of the equation, it will help the players understand where the next Hill is located. Now, the ground is ice coloured because of the slippery physics element applied to the tanks mobility. The rest of the desert aesthetics is the same, as I felt it would look interesting and fun to see palm trees in a icy environment.
+In a deep night fog, 2 tanks try to reach bright zones known as Hills, that regenerates your health over time. After a few seconds of being activated, the zone will relocate itself to another location within the map. Beware of the slippery physics on ice, it might be more difficult to reach your objective than you think. Also, if you try to shoot someone you might have a surprise. 
 
-	When a player is within the Hill, he will gain health, the longer he stays within the bounds of Hill, the more health he will gain. For this reason that the starting health for both players as been lowered to 30HP. However, even if this mini-game/ mod was meant to be a competitive game mode, it slowly began to become an ironic competitive game because of the fact that whenever a player shoots, it kills him-self. It is now a patience competitive game with objectives that regenerates health to the players. I believe the game is more interesting as a pacifist game instead of a violent/competitive.
-
-	If one the player finds himself lost within the map, you can press “O” key to have a clearer overview of the map. At the same time, the aesthetics elements will become less readable and less “pretty”, it is the cost of trying to find himself in the map. Fog does not appear in orthographic point of view.To comeback on the normal perspective point of view, press “P”.
-
-
+If needed, change camera point of view with “O” for orthographic view and “P” to comeback on perspective camera view.
 ## Build(s)
 - Mac build (mandatory): https://github.com/Skeezy/tanksProtos/blob/master/SlipperyHills.zip
 
