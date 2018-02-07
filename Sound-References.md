@@ -122,6 +122,7 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 - Rythm Heaven
 - Shadow of the Colossus
 - Crypt of the Necrodancer
+- The Legend of Zelda: Ocarina of Time
 
 
 # Joshua's Sound References
