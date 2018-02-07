@@ -136,5 +136,9 @@ All of the sound in Flower is designed to set the emotional tone of each level. 
 
 - Colgrave, Felix. _[Double King](https://www.youtube.com/watch?v=w_MSFkZHNi4)_
 
-The abrupt shifts between cartoony sound effects, character themes, and religious-sounding music accent the absurdity of this psychedelic fever dream.
+The abrupt shifts between cartoony sound effects, character themes, and faux devotion music accent the absurdity of this psychedelic fever dream. The use of sound is reminiscent of Terry Gilliam's animated shorts in the many works of Monty Python.
+
+- Anger, Kenneth. _[Scorpio Rising](https://www.youtube.com/watch?v=OOWqF55jUaI)_
+
+At a time when Hollywood was coopting biker culture to valorize the misunderstood rebel, Anger looks past the facade to reveal overlooked complexities. This groundbreaking experimental short film juxtaposes 50's pop music with documentary-like footage that blends biker gangs, nazism, religion, homosexuality, and fetishism. 
 
