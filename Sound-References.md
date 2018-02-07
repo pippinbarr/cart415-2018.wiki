@@ -111,18 +111,37 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 - Listen, Target, Warning, Sound Cues
 
 ## Words
-- Platinum Games, NieR:Automata Blog
+- Platinum Games, _[NieR:Automata Blog: Sound Design](https://www.platinumgames.com/official-blog/article/9720)_ and _[NieR:Automata Blog: Hacking Music](https://www.platinumgames.com/official-blog/article/9581)_
+Really cool blog posts that focus on different aspects of game design in the making of NieR:Automata. These two focus on sound and music. One on the overall Sound design techniques and implementations, while the other focuses on how they went about implementing the transitions between the hacking music and regular music.
+
+- GDC Vault, Ubisoft _[Real Time Sound Propagation in Video Games](http://www.gdcvault.com/play/1015492/Real-time-Sound-Propagation-in)_
+An interesting presentation on how Ubisoft goes about implementing real time sound to increase immersion in their games.
+
+- College Film and Media Studies: A Reference Guide, _[Film Sound and Music](https://collegefilmandmediastudies.com/film-sound-and-music/)_
+Good resource guide on some ways sound and music are used in film.
+
+- _[The Psychology of Sound in Video Games](http://www.amplifon.ie/resources/playing-with-your-mind/)_ 
+A short study of some of the techniques games use when implementing sound and music, to differing effects.
 
 ## Videos
 
 
 ## Games
-- The Last of Us
-- NieR:Automata
-- Rythm Heaven
+- _[The Last of Us](https://www.youtube.com/watch?v=-hqYCczGt7k)_ Naughty Dog.
+The last of Us uses sound fairly conventionally for the most part, to set tone and events. But there is another way in which it uses sound which is really interesting. And that's in relation to stealth. Sound in games has always been used as an indicator for enemies to find the player to a degree. But the way Last of Us uses it, most particularly in the David boss fight, is to indicate not only when the enemy notices the player, but ways the player can notice the enemy. This is done through the sound the broken glass makes when stepped on.
+
+- _[NieR:Automata](https://www.youtube.com/watch?v=mWeOs7wpu70)_ Platinum Games.
+NieR:Automata uses music to indicate different game play modes/styles.But particularly it is also interesting how the compositions are used in battles, or boss fights to compliment the feel and choreograph the battle. In particular the fight against Beauvoir/Simone early on serves as the introduction to the hacking system and the music transition as well as heavy choreographing with the song.
+
+- _[Rhythm Heaven](https://www.youtube.com/watch?v=rKvgZI1CJq0)_ Nintendo.
+Rhythm Heaven is a series of games that uses, as it may be seen in the title, rhythm and music cues as a large game play component. The visuals are usually fun and enjoyable and after teaching multiple rhythm games there's usually a remix that implements all the previously shown games to test the player's reaction times and learning.
+
 - Shadow of the Colossus
-- Crypt of the Necrodancer
-- The Legend of Zelda: Ocarina of Time
+- _[Crypt of the Necrodancer](https://www.youtube.com/watch?v=Rs4Sc6-PjQI)_ Brace Yourself Games.
+Crypt of the Necrodancer is an interesting Rogue like that implements rhythm game elements into it's game play for combos as well as interesting combos of diegetic and non-diegetic sound, such as when the shop keepers join the soundtrack in song or other means.
+
+- _[The Legend of Zelda: Twilight Princess](https://www.youtube.com/watch?v=NeCye_Xp4UE)_ Nintendo.
+Twilight Princess uses sound in a particular sequence as a call back to a past implementation in Ocarina of time. This being by using the music as a guide around a certain area, in this case t find an enemy, while in OoT to exit a forest maze.
 
 
 # Joshua's Sound References
