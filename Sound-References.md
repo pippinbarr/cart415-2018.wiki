@@ -148,6 +148,12 @@ Game designers talk about the effect of sound in classic games.
 
 ## Website
 
-_[The Most Memorable Video Game Sound Bites of All Time](https://www.ranker.com/list/video-game-sound-effects/ranker-games)_
+Ranker.com _[The Most Memorable Video Game Sound Bites of All Time](https://www.ranker.com/list/video-game-sound-effects/ranker-games)_
 
 A list (with samples) of iconic video game sounds.
+
+## Film
+
+Collins, Karen. _[Beep: A Documentary History of Game Sound](http://www.imdb.com/title/tt5371622/?ref_=nv_sr_1)_
+
+I haven't watched this, yet, but it seems interesting and relevant.
