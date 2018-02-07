@@ -142,3 +142,6 @@ The abrupt shifts between cartoony sound effects, character themes, and faux dev
 
 At a time when Hollywood was coopting biker culture to valorize the misunderstood rebel, Anger looks past the facade to reveal overlooked complexities. This groundbreaking experimental short film juxtaposes 50's pop music with documentary-like footage that blends biker gangs, nazism, religion, homosexuality, and fetishism. 
 
+- Wired. _[The Psychology Behind Video Game Sounds (1972 - 1998)](https://www.wired.com/video/the-psychology-behind-video-game-sounds-1972-1998/)_
+
+Game designers talk about the effect of sound in classic games.
