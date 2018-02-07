@@ -128,13 +128,13 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 
 ## Games
 
-- Thatgamecompany. _Flower_
+- Thatgamecompany. _[Flower](https://www.youtube.com/watch?v=ubmUJcwor3k)_
 
 All of the sound in Flower is designed to set the emotional tone of each level. The music adjusts subtly to match player actions. Sound effects such as rain and wind fit into the musical composition. The tones released by the flowers allow the player to add to the soundscape. The result is an unorthodox drama that exists without the characters and relationships that are typically necessary.
 
 ## Video
 
-- Colgrave, Felix. *[Double King](https://www.youtube.com/watch?v=w_MSFkZHNi4)*
+- Colgrave, Felix. _[Double King](https://www.youtube.com/watch?v=w_MSFkZHNi4)_
 
 The abrupt shifts between cartoony sound effects, character themes, and religious-sounding music accent the absurdity of this psychedelic fever dream.
 
