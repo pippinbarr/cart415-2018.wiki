@@ -187,7 +187,7 @@ In Donkey Kong Jungle Beat, released in 2005 for the Gamecube, the player contro
 
 ## Film
 
-- Christopher Nolan. _[Inception (2010)](YouTube Link)_
+- Christopher Nolan. _[Inception (2010)](https://www.youtube.com/watch?v=UVkQ0C4qDvM)_
 
 Inception features a sample from the Edith Piaf song "Non, Je Ne Regrette Rien" when characters about to be kicked into another reality/level of dreaming. However, the song was in fact also as the DNA of the entire soundtrack - apparently, ever single piece of music used in inception are subdivisions and multiplications of the tempo of the Edith Piaf track. This is interesting on multiple levels: on one hand, its a genuinely cool technical achievement, but on the other, it also raises questions as to the diegesis of the film's soundtrack. Because the original track of "Non, Je Ne Regrette Rien" is diegetic, are all of its derivatives as well? Does Leonardo DiCaprio hear the thundering rendition of the song when it start playing in the film's climax?
 
