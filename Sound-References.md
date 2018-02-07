@@ -130,7 +130,11 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 
 - Thatgamecompany. _[Flower](https://www.youtube.com/watch?v=ubmUJcwor3k)_
 
-All of the sound in Flower is designed to set the emotional tone of each level. The music adjusts subtly to match player actions. Sound effects such as rain and wind fit into the musical composition. The tones released by the flowers allow the player to add to the soundscape. The result is an unorthodox drama that exists without the characters and relationships that are typically necessary.
+All of the sound in _Flower_ is designed to set the emotional tone of each level. The music adjusts subtly to match player actions. Sound effects such as rain and wind fit into the musical composition. The tones released by the flowers allow the player to add to the soundscape. The result is an unorthodox drama that exists without the characters and relationships that are typically necessary.
+
+- Blizzard. _[Starcraft](https://www.youtube.com/watch?v=g1TIckYZLKM&list=PLBABAEC8ACBADDEB5)_
+
+Each _Starcraft_ unit had several short voice clips with sound effects. These clips gave the player feedback, but they also efficiently imbued each unit with a tremendous amount of distinct character. 
 
 ## Video
 
