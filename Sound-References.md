@@ -161,3 +161,36 @@ A list (with samples) of iconic video game sounds.
 Collins, Karen. _[Beep: A Documentary History of Game Sound](http://www.imdb.com/title/tt5371622/?ref_=nv_sr_1)_
 
 I haven't watched this, yet, but it seems interesting and relevant.
+
+
+# Alexander Kozina's Sound References
+
+## Words
+
+- Kirk Hamilton. _[Why Video Games with Silent Heroes had the Best Soundtracks](https://kotaku.com/5821655/why-video-games-with-silent-heroes-had-the-best-soundtracks)_
+
+This is an excellent article that delves into the relationship between voice acting and soundtracks in video games, explaining how the presence of one influences how the other is registered by the player. I think this to be a useful resource to look into for anyone looking to do a project involving voice acting, that wants some perspective on what this means for the non-voice acting auditory components of their game.
+
+- Jody Macgregor. _[Seeing with your ears - the audio of Alien: Isolation](http://www.pcgamer.com/the-audio-of-alien-isolation/)_
+
+I was thinking of putting one of the Alien films or games in the references below, but decided that this article sufficed instead. It goes into great detail how 2013's Alien: Isolation uses its music to complement its atmosphere, and communicate to the player the Alien's presence, and exact location.
+
+## Games
+
+- Number None/Jonathan Blow. _[Braid (World 4)](https://www.youtube.com/watch?v=QMiLCbGl8ng)_
+
+In Braid's fourth world, every step forward that the player makes advances both time and the game's soundtrack, and every step back peddles time and the game's the game's soundtrack. While ultimately, the soundtrack effect ends up being largely aesthetic, its a cool effect, and I could imagine a game in which the player needs to hit the exact, right moment of the soundtrack in order to advance forward.
+
+- Nintendo EAD Tokyo. _[Donkey Kong Jungle Beat](https://youtu.be/qz3hH0zimJQ?t=13s)_
+
+In Donkey Kong Jungle Beat, released in 2005 for the Gamecube, the player controls Donkey Kong's actions by pounding on a pair of bongos and clapping. While there have been many games that have made use of musical instrument-shaped peripherals to function (such as Guitar Hero, of course) this one uses the instruments for actions that are not directly analogous to what the player is doing in real life, yet perfectly match the frenetic atmosphere with which they are played. 
+
+## Film
+
+- Christopher Nolan. _[Inception (2010)](YouTube Link)_
+
+Inception features a sample from the Edith Piaf song "Non, Je Ne Regrette Rien" when characters about to be kicked into another reality/level of dreaming. However, the song was in fact also as the DNA of the entire soundtrack - apparently, ever single piece of music used in inception are subdivisions and multiplications of the tempo of the Edith Piaf track. This is interesting on multiple levels: on one hand, its a genuinely cool technical achievement, but on the other, it also raises questions as to the diegesis of the film's soundtrack. Because the original track of "Non, Je Ne Regrette Rien" is diegetic, are all of its derivatives as well? Does Leonardo DiCaprio hear the thundering rendition of the song when it start playing in the film's climax?
+
+- Jacques Tourneur. _[Cat People (1942)](https://www.youtube.com/watch?v=zoXo8eeEdo0)_
+
+Cat People is a psychological horror film from 1942. In it, the movie's protagonist, Irena, lives in fear of odd, cat-like beings (that may or may not be a figment of her imagination), and the movie's sound design plays off of this. A great example of this occurs in the scene included in the YouTube link: Irena walks down a street by herself, with only her heels puncturing the silence. We're constantly anticipating some sort of sinister presence to make itself known - and then all of a sudden, we hear the hissing of a massive cat! Well, not quite - its actually just a bus, recorded in such a way that it would play off of our rapt imaginations and sound like a giant, hissing cat.
