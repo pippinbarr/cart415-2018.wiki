@@ -145,3 +145,9 @@ At a time when Hollywood was coopting biker culture to valorize the misunderstoo
 - Wired. _[The Psychology Behind Video Game Sounds (1972 - 1998)](https://www.wired.com/video/the-psychology-behind-video-game-sounds-1972-1998/)_
 
 Game designers talk about the effect of sound in classic games.
+
+## Website
+
+_[The Most Memorable Video Game Sound Bites of All Time](https://www.ranker.com/list/video-game-sound-effects/ranker-games)_
+
+A list (with samples) of iconic video game sounds.
