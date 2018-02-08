@@ -225,3 +225,23 @@ Inception features a sample from the Edith Piaf song "Non, Je Ne Regrette Rien" 
 - Jacques Tourneur. _[Cat People (1942)](https://www.youtube.com/watch?v=zoXo8eeEdo0)_
 
 Cat People is a psychological horror film from 1942. In it, the movie's protagonist, Irena, lives in fear of odd, cat-like beings (that may or may not be a figment of her imagination), and the movie's sound design plays off of this. A great example of this occurs in the scene included in the YouTube link: Irena walks down a street by herself, with only her heels puncturing the silence. We're constantly anticipating some sort of sinister presence to make itself known - and then all of a sudden, we hear the hissing of a massive cat! Well, not quite - its actually just a bus, recorded in such a way that it would play off of our rapt imaginations and sound like a giant, hissing cat.
+
+# Mélina's Sound References
+
+## Video
+- Akash Thakkar. _[The Sound of Hyper Light Drifter](https://www.youtube.com/watch?v=K_haRMbKZ1M)_ _(video @11:25 to 12:57)_.
+
+The whole video is extremely instructive as how to include sound designer early in the game design process. Also, Akash Thakkar is such a passionate sound designer, it is interesting to learn about his workflow and how he obtained his sound effects. Yet, I want to point out this particular section of the video which is about how the sound designer used less conventional tool (modified stethoscope) in order to create an eerie sound. As a person who is not familiar with sound design, I didn’t realize the possibilities of field recordings, and how one can obtain unique effect.
+
+## Game
+- Patapon. _[This video](https://www.youtube.com/watch?v=1TyocFJTF9g)_. + _[The Complete Story Behind Rhythm-Action Classic Patapon, as Told by the Game’s Creators](https://blog.eu.playstation.com/2017/08/01/the-complete-story-behind-rhythm-action-classic-patapon-as-told-by-the-games-creators/)_
+
+_Basic Commands_ : Pata-Pata-Pata-Pon = March of Mobility _(video @ 7 :34)_ / Pon-Pon-Pata-Pon = Aria of Attack _(video @ 11:55)_ / Chaka-Chaka-Pata-Pon = Lament of Defense _(video @ 44:09)_ / Pon-Pata-Pon-Pata = Requiem of Retreat
+
+The core game mechanics are based on the player's ability to command the Patapons by "playing" songs. Each button is linked to a sound, each command (song) is a sequence of sound, and the player must maintain the rhythm to accumulate the combos. You kind of have to sing the songs to maintain the rhythm, which is part of the fun of the game to be honest, especially since the Patapons will sing back to you. The game designer has associated the sound of the instruments with those of the controls, even giving their name due to the way we pronounce them out loud.
+
+_"For example, a guitar line by The Ventures would sound like “tickatickatickaticka” when expressed vocally. Vocal percussion also turns sound into words, right? Using that method, I would turn the instrumental sounds into these words and have them sung in a child’s voice. Every piece was made in this way."_
+
+## To be continued
+
+
