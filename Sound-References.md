@@ -124,23 +124,34 @@ Good resource guide on some ways sound and music are used in film.
 A short study of some of the techniques games use when implementing sound and music, to differing effects.
 
 ## Videos
+- _[Game Score Fanfare](https://www.youtube.com/channel/UC8P_raHQ4EoWTSH2GMESMQA)_
+A Youtube channel that explores the implementation of music in games and how it is used effectively in different ways and why. Topics vary from how music is used to enhance a sequence like in _[Ori and the Blind Forest](https://www.youtube.com/watch?v=bTT3piMjqmM&t=307s)_ to the implementation of recurring musical themes for emotional effect in JRPGs like _[Bravely Default](https://www.youtube.com/watch?v=COgzJey4EAc)_ and indie rpgs like _[Undertale](https://www.youtube.com/watch?v=9xR-xOkKP44)_ to how working closely with a music team from early in development rather than just at the end as many devs do can help games like they do for Supergiant Games's projects like _[Bastion, Transistor](https://www.youtube.com/watch?v=gr03nRLbWos)_ and _[Pyre](https://www.youtube.com/watch?v=dYkWpMzKhHM)_.
+- _[8-bit Music Theory](https://www.youtube.com/channel/UCeZLO2VgbZHeDcongKzzfOw/videos)_
+8-bit Music Theory is an interesting Youtube channel that explores the musical theory of game compositions, the composer's ideologies and occasionally the ways in which a game particularly uses it. One of these videos being the study of the Harmonic relations in music composed for Hyper Light Drifter by _[Disasterpeace](https://www.youtube.com/watch?v=JkAl3It8sEQ)_.
 
+- GDCVault, _[The Sound and Music of Hyper Light Drifter](https://www.gdcvault.com/play/1024135/The-Sound-and-Music-of)_
+GDC Vault resource of a presentation held by the composer of the music for Hyper Light Drifter discussing how it came about and its implementation.
+
+- GDC, _[Overwatch, The Elusive Goal: Play by Sound](https://www.youtube.com/watch?v=zF_jcrTCMsA)_
+A GDC talk discussing Blizzard's attempts at achieving Overwatch's "dynamic audio landscape" and the technicalities about it, a well as their choices in relation to aesthetic.
 
 ## Games
-- _[The Last of Us](https://www.youtube.com/watch?v=-hqYCczGt7k)_ Naughty Dog.
+- _[The Last of Us](https://www.youtube.com/watch?v=-hqYCczGt7k)_, Naughty Dog.
 The last of Us uses sound fairly conventionally for the most part, to set tone and events. But there is another way in which it uses sound which is really interesting. And that's in relation to stealth. Sound in games has always been used as an indicator for enemies to find the player to a degree. But the way Last of Us uses it, most particularly in the David boss fight, is to indicate not only when the enemy notices the player, but ways the player can notice the enemy. This is done through the sound the broken glass makes when stepped on.
 
-- _[NieR:Automata](https://www.youtube.com/watch?v=mWeOs7wpu70)_ Platinum Games.
+- _[NieR:Automata](https://www.youtube.com/watch?v=mWeOs7wpu70)_, Platinum Games.
 NieR:Automata uses music to indicate different game play modes/styles.But particularly it is also interesting how the compositions are used in battles, or boss fights to compliment the feel and choreograph the battle. In particular the fight against Beauvoir/Simone early on serves as the introduction to the hacking system and the music transition as well as heavy choreographing with the song.
 
-- _[Rhythm Heaven](https://www.youtube.com/watch?v=rKvgZI1CJq0)_ Nintendo.
+- _[Rhythm Heaven](https://www.youtube.com/watch?v=rKvgZI1CJq0)_, Nintendo.
 Rhythm Heaven is a series of games that uses, as it may be seen in the title, rhythm and music cues as a large game play component. The visuals are usually fun and enjoyable and after teaching multiple rhythm games there's usually a remix that implements all the previously shown games to test the player's reaction times and learning.
 
-- Shadow of the Colossus
-- _[Crypt of the Necrodancer](https://www.youtube.com/watch?v=Rs4Sc6-PjQI)_ Brace Yourself Games.
+- _[Shadow of the Colossus](https://www.youtube.com/watch?v=KFPNEWjCp70)_, Team Ico.
+Shadow of the Colossus uses music to build up emotion and a sense of triumph in the player as they battle each colossus. However what interests me is a bit cheating as it is the guiding light mechanic, in which the sword is held up and a beam of light directs the player to the next colossus. The part relating to sound is that as the player turns the light towards the colossus the tone changes slightly to indicate that it is the right direction. The cues are both auditory and visual.
+
+- _[Crypt of the Necrodancer](https://www.youtube.com/watch?v=Rs4Sc6-PjQI)_, Brace Yourself Games.
 Crypt of the Necrodancer is an interesting Rogue like that implements rhythm game elements into it's game play for combos as well as interesting combos of diegetic and non-diegetic sound, such as when the shop keepers join the soundtrack in song or other means.
 
-- _[The Legend of Zelda: Twilight Princess](https://www.youtube.com/watch?v=NeCye_Xp4UE)_ Nintendo.
+- _[The Legend of Zelda: Twilight Princess](https://www.youtube.com/watch?v=NeCye_Xp4UE)_, Nintendo.
 Twilight Princess uses sound in a particular sequence as a call back to a past implementation in Ocarina of time. This being by using the music as a guide around a certain area, in this case t find an enemy, while in OoT to exit a forest maze.
 
 
