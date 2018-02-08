@@ -67,7 +67,7 @@ Rough prototypes will be graded:
 
 ## Full prototype
 
-__Due__: _Playable for class_ on 5 February 2018
+__Due__: _Playable for class_ on 26 February 2018
 
 __Brief__: Work with __one__ of your rough prototypes to polish it enough to better convey the ideas about sound you're thinking about. This may mean improving the gameplay, adding interface elements, adding relevant art direction, etc. Naturally you may also want to start with a new prototype entirely, but be aware of time. 
 
