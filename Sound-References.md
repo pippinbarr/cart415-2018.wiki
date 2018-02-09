@@ -258,4 +258,8 @@ This article talks about the way we can essentially sync up our motor functions 
 This video focuses on what exactly makes music sound scary and tries to demonstrate that with even nothing showing on screen it can have at least an unsettling effect occur in the viewer. He also contrasts this by showing some jumpscares but with the audio removed to illustrate how not scary they are without the music.
 - SideWays How to Control Someone's Mind with Music https://www.youtube.com/watch?annotation_id=annotation_1922818939&feature=iv&src_vid=S-u9YDDrTFo&v=cQFZlVa46yU 
 This video talks about some of the science behind music and sound and how it functions in the human body.
-
+- SideWays How to Control Someone's Mind with Music https://www.youtube.com/watch?annotation_id=annotation_1922818939&feature=iv&src_vid=S-u9YDDrTFo&v=cQFZlVa46yU 
+This video talks about some of the science behind music and sound and how it functions in the human body.
+- Joonas Turner(Known For sound design on Nuclear Throne, and Badland) GDC 2015 https://www.youtube.com/watch?v=1Z5WqC97uZQ
+A talk on how to enhance game feel with sound 
+- Sound Social Experiment https://www.youtube.com/watch?v=MEhSk71gUCQ this shows Pavlov's theory of operant conditioning at work on humans where at 1st people in the room where paid actors hired to stand when they hear a noise, then the actors leave and the "subjects" continue this pattern.
