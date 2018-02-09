@@ -261,3 +261,26 @@ This video talks about some of the science behind music and sound and how it fun
 - Joonas Turner(Known For sound design on Nuclear Throne, and Badland) GDC 2015 https://www.youtube.com/watch?v=1Z5WqC97uZQ
 A talk on how to enhance game feel with sound 
 - Sound Social Experiment https://www.youtube.com/watch?v=MEhSk71gUCQ this shows Pavlov's theory of operant conditioning at work on humans where at 1st people in the room where paid actors hired to stand when they hear a noise, then the actors leave and the "subjects" continue this pattern.
+
+# Rebecca’s Sound References
+
+## Keywords
+technique, mood, interviews
+
+## Words
+* [Game Audio Podcast](http://www.gameaudiopodcast.com/) : It seems to be discontinued, but contains great archives like [this one](http://www.gameaudiopodcast.com/podcast/incoming/GAP_EPS55.mp3) about the sound design of Metamorphabet. 
+* [Karen Collins](https://uwaterloo.ca/english/people-profiles/karen-collins) has quite a bit of academic writing about game audio, including [Game Sound: An Introduction to the History, Theory, and Practice of Video Game Music and Sound Design](https://mitpress.mit.edu/books/game-sound).
+
+## Games
+* [Dark Echo](https://www.youtube.com/watch?v=tuOC8oTrFbM): 2D top down game that visualizes sound waves and makes them deadly.
+* [Papa Sangre 2](https://www.youtube.com/watch?v=zsb-WQiPick): An audio only game with some really interesting narrative approaches for addressing tutorial design when there are no visuals to be referenced. Plus, Sean Bean! If you like this one, also try "The Nightjar."
+
+## Videos (about games)
+* [Permanence vs. impermanence in games music with Rich Vreeland](https://www.youtube.com/watch?v=kk7NO983jAs)
+
+* [Layering (Hyper Light Drifter)](https://www.youtube.com/watch?v=0biAgn2ct0A
+): Examples of how to make unique mood setting sounds through layering
+
+* [Hyperrealism in the sounds of Uncharted 4](https://www.youtube.com/watch?v=iyqv7giul2s): Why exaggeration in sound design can be a good thing
+
+* [How to Design Character Voices for Games (Overwatch, GTA 4, & Stardew Valley)](https://www.youtube.com/watch?v=ekfsPO9FUgU): How "voice" can exist on a spectrum between tone and words
