@@ -244,4 +244,18 @@ _"For example, a guitar line by The Ventures would sound like “tickatickaticka
 
 ## To be continued
 
+# Janos's Sound References
+
+## Keywords
+- entrainment, anticipation, mood,
+
+## Words
+- BrainWorks http://www.brainworksneurotherapy.com/what-brainwave-entrainment 
+This article talks about the way we can essentially sync up our motor functions with other people around us. This concept although not directly related to sound is something I want to try and use in my sound project.
+
+## Videos
+- SideWays How to Make Music Sound Scary https://www.youtube.com/watch?v=S-u9YDDrTFo 
+This video focuses on what exactly makes music sound scary and tries to demonstrate that with even nothing showing on screen it can have at least an unsettling effect occur in the viewer. He also contrasts this by showing some jumpscares but with the audio removed to illustrate how not scary they are without the music.
+- SideWays How to Control Someone's Mind with Music https://www.youtube.com/watch?annotation_id=annotation_1922818939&feature=iv&src_vid=S-u9YDDrTFo&v=cQFZlVa46yU 
+This video talks about some of the science behind music and sound and how it functions in the human body.
 
