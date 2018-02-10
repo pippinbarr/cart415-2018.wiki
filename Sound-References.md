@@ -284,3 +284,28 @@ technique, mood, interviews
 * [Hyperrealism in the sounds of Uncharted 4](https://www.youtube.com/watch?v=iyqv7giul2s): Why exaggeration in sound design can be a good thing
 
 * [How to Design Character Voices for Games (Overwatch, GTA 4, & Stardew Valley)](https://www.youtube.com/watch?v=ekfsPO9FUgU): How "voice" can exist on a spectrum between tone and words
+
+# Anthony Dupont's Sound References
+
+## Keywords
+- Space, Tricks, Setting the mood, Experience
+
+## Words
+- Amplifon. _[The psychology of sound in video games](http://www.amplifon.ie/resources/playing-with-your-mind/)_
+- Turtle Beach Blog: _[The Evolution of Sound Design In Horror Games.](https://www.turtlebeach.com/blog/the-evolution-of-sound-design-in-horror-games/)_
+- Gamasutra. _[Weapon Sound Design For Sci-Fi Shooters](https://www.gamasutra.com/blogs/MichaelBross/20140613/219231/Weapon_Sound_Design_for_SciFi_Shooters.php)_
+- David Kanaga. _[Elements of Music as Elements of Games](http://wombflashforest.blogspot.ca/2011/06/elements-of-music-as-elements-of-games.html)_
+- Tero Parviainen. _[How Generative Music Works: A Perspective](https://teropa.info/loop/#/title)_ (Interactive)
+
+## Videos
+- Rev3Games. _[Creating Bone Chilling Video Game Monster Sounds](https://www.youtube.com/watch?v=udQOi5cgIqo)_
+- The Great Big Story. _[The Magic of Making Sound | That's Amazing](https://www.youtube.com/watch?v=UO3N_PRIgX0)_
+- TEDx Talks. _[The Beautiful Lies of Sound Design](https://www.youtube.com/watch?v=jDy5j0c6TrU)_
+
+## Games
+- _Half-Life_
+- _Mass Effect 3_
+- _Mirrors Edge_
+
+## Tutorials, documentation
+- Akash Thakkar. _[Video Game Sound Design Tutorial - Making Horror Ambiences](https://www.youtube.com/watch?v=k-KG_xHxZYs)_
