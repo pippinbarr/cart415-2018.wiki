@@ -292,6 +292,8 @@ technique, mood, interviews
 
 ## Words
 - Amplifon. _[The psychology of sound in video games](http://www.amplifon.ie/resources/playing-with-your-mind/)_
+_A great article that provides different types of sound seen throughout different games. More so, it gives examples of some games using some of the methods explained and what kind of effect it has on the players experience._
+
 - Turtle Beach Blog: _[The Evolution of Sound Design In Horror Games.](https://www.turtlebeach.com/blog/the-evolution-of-sound-design-in-horror-games/)_
 - Gamasutra. _[Weapon Sound Design For Sci-Fi Shooters](https://www.gamasutra.com/blogs/MichaelBross/20140613/219231/Weapon_Sound_Design_for_SciFi_Shooters.php)_
 
