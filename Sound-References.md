@@ -294,8 +294,6 @@ technique, mood, interviews
 - Amplifon. _[The psychology of sound in video games](http://www.amplifon.ie/resources/playing-with-your-mind/)_
 - Turtle Beach Blog: _[The Evolution of Sound Design In Horror Games.](https://www.turtlebeach.com/blog/the-evolution-of-sound-design-in-horror-games/)_
 - Gamasutra. _[Weapon Sound Design For Sci-Fi Shooters](https://www.gamasutra.com/blogs/MichaelBross/20140613/219231/Weapon_Sound_Design_for_SciFi_Shooters.php)_
-- David Kanaga. _[Elements of Music as Elements of Games](http://wombflashforest.blogspot.ca/2011/06/elements-of-music-as-elements-of-games.html)_
-- Tero Parviainen. _[How Generative Music Works: A Perspective](https://teropa.info/loop/#/title)_ (Interactive)
 
 ## Videos
 - Rev3Games. _[Creating Bone Chilling Video Game Monster Sounds](https://www.youtube.com/watch?v=udQOi5cgIqo)_
