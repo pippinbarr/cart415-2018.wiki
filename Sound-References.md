@@ -332,3 +332,26 @@ This behind the scenes video of a Jaguar ad displays a unique way of visualizing
 ## Games
 - The Best Video Game Music of [2017](https://kotaku.com/the-best-video-game-music-of-2017-1821534087), [2016](https://kotaku.com/the-best-video-game-music-of-2016-1790344390), [2015](https://kotaku.com/the-best-video-game-music-of-2015-1748771330#_ga=1.6221043.1374784816.1416946327), [2014](https://kotaku.com/the-best-video-game-music-of-2014-1671861983), [2013](https://kotaku.com/the-best-video-game-music-of-2013-1486057334), [2012](https://kotaku.com/5968289/the-best-video-game-music-of-2012) - 
 The blog Kotaku has been putting out a list of the best video game soundtracks every year since 2012.
+
+
+# Timothy's Sound references
+
+## Music
+-[Irréversible (soundtrack)](https://www.youtube.com/watch?v=9lMArVYkqZ8&t=101s) (Gaspar Noe / Thomas Bangalter)
+
+_This music is played during very very disturbing and disorienting scenes.  “The first 30 minutes of the film has a background noise with a frequency of 28 Hz (low frequency, almost inaudible), similar to the noise produced by an earthquake. In humans, it causes nausea, sickness and vertigo. It was a cause of people walking out of the theaters during the first part of the film.” (IMDB trivia page) It is interesting to think of the intentional uncomfortability we can evoke with the use of sound and how sound affects us all physiologically. 
+
+-[Steve Reich - Clapping Music.](https://www.youtube.com/watch?v=lzkOFJMI5i8)
+A piece composed of a very simple rhythm. Gets shifted one beat and track seemingly shifts from very simple beat to complex syncopated composition. Makes me think of how different audio sources can work together in Unity--combining into one soundscape. Maybe one is shifted higher in pitch,speed, ? etc. esp. using the 3D sound settings in Unity. 
+
+
+## Video
+-[Shepard Tone](https://www.youtube.com/watch?v=LVWTQcZbLgY)
+
+_Talking about a sound effect called a “Shepard Tone” found in the film ‘Dunkirk’ where your brain is tricked into hearing a constantly ascending scale -- which creates a strange tense feeling. This effect is done in Super Mario 64 in the endless stairs: (https://www.youtube.com/watch?v=B-udfiFZcko)
+
+
+-[Listening to Blade Runner](https://www.youtube.com/watch?v=4T_sSSka9pA)
+_A video discussing the importance of the music in the film Blade Runner.. And seems to blend dietetic and non dietetic sounds so their source is unknown. Particularly the video discusses the effects of reverb on the film score. 
+
+
