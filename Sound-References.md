@@ -309,3 +309,26 @@ _A great article that provides different types of sound seen throughout differen
 
 ## Tutorials, documentation
 - Akash Thakkar. _[Video Game Sound Design Tutorial - Making Horror Ambiences](https://www.youtube.com/watch?v=k-KG_xHxZYs)_
+
+
+# Vito's Sound References
+
+## Words
+- [Our 9 Sound Design Tips to Improve your Game’s Audio](https://gameanalytics.com/blog/9-sound-design-tips-to-improve-your-games-audio.html) - 
+This article lists a few ways on improving the audio for your game by pointing you in then right direction to get started and what to look for and a short interview with a senior sound designer at the end.
+
+- [Creating an Interactive Audio Environment](https://www.gamasutra.com/view/feature/131646/creating_an_interactive_audio_.php) - 
+This 20 year old article discusses some of the techniques used to achieve an interactive audio experience in your game. Most of the points standstill hold true two decades later.
+
+## Videos
+- [The Power of Video Game Music](https://www.youtube.com/watch?v=f6ju5UGN9XM) - 
+This video explains and gives examples of different video game music in a fun way breaking it up into four categories: World Building, Shit’s Happenin’, Player Association and Surprise Motherfucker.
+- [“Sound changes everything” by Bekol – A clickbait campaign](https://campaignsoftheworld.com/digital/sound-changes-everything-by-bekol/) - 
+This 3 video ad campaign shows us the importance of sound in a scene and how the soundtrack can skew your perception of the visual you see.
+- [Jaguar F-TYPE SVR | The Art of Sound Behind the Scenes](https://www.youtube.com/watch?v=L6sRAasNJF8) - 
+This behind the scenes video of a Jaguar ad displays a unique way of visualizing the sound being emitted by the car. The patterns created by the sound
+
+
+## Games
+- The Best Video Game Music of [2017](https://kotaku.com/the-best-video-game-music-of-2017-1821534087), [2016](https://kotaku.com/the-best-video-game-music-of-2016-1790344390), [2015](https://kotaku.com/the-best-video-game-music-of-2015-1748771330#_ga=1.6221043.1374784816.1416946327), [2014](https://kotaku.com/the-best-video-game-music-of-2014-1671861983), [2013](https://kotaku.com/the-best-video-game-music-of-2013-1486057334), [2012](https://kotaku.com/5968289/the-best-video-game-music-of-2012) - 
+The blog Kotaku has been putting out a list of the best video game soundtracks every year since 2012.
