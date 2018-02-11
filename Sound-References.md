@@ -342,7 +342,7 @@ The blog Kotaku has been putting out a list of the best video game soundtracks e
 ## Music
 - [Irréversible (soundtrack)](https://www.youtube.com/watch?v=9lMArVYkqZ8&t=101s) (Gaspar Noe / Thomas Bangalter)
 
-This music is played during very very disturbing and disorienting scenes.  “The first 30 minutes of the film has a background noise with a frequency of 28 Hz (low frequency, almost inaudible), similar to the noise produced by an earthquake. In humans, it causes nausea, sickness and vertigo. It was a cause of people walking out of the theaters during the first part of the film.” (IMDB trivia page) It is interesting to think of the intentional uncomfortability we can evoke with the use of sound and how sound affects us all physiologically. 
+This music is played during very very disturbing and disorienting scenes.  “The first 30 minutes of the film has a background noise with a frequency of 28 Hz (low frequency, almost inaudible), similar to the noise produced by an earthquake. In humans, it causes nausea, sickness and vertigo. It was a cause of people walking out of the theaters during the first part of the film.” (IMDB trivia page) It is interesting to think of the intentional uncomfortably we can evoke with the use of sound and how sound affects us all physiologically. There was even a Neurological study done to determine how this scene induces stress and affects memory (http://www.jneurosci.org/content/29/32/10111).
 
 - [Steve Reich - Clapping Music.](https://www.youtube.com/watch?v=lzkOFJMI5i8)
 
