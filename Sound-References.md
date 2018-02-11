@@ -242,7 +242,10 @@ The core game mechanics are based on the player's ability to command the Patapon
 
 _"For example, a guitar line by The Ventures would sound like “tickatickatickaticka” when expressed vocally. Vocal percussion also turns sound into words, right? Using that method, I would turn the instrumental sounds into these words and have them sung in a child’s voice. Every piece was made in this way."_
 
-## To be continued
+## Words
+- Elizabeth Stinson, Wired. [The Surprising Repercussions of Making AI Assistants Sound Human](https://www.wired.com/2017/05/surprising-repercussions-making-ai-assistants-sound-human/)
+
+_TL;DR: To gain your trust, robot will imitate human voice. However it could backfired if it's too close to our speech._
 
 # Janos's Sound References
 
