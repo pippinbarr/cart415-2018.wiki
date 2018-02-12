@@ -432,3 +432,37 @@ _An unconventional sci-fi film released in 2013. Sound plays an important role i
 ## Games
 
 - [Cuphead](https://youtu.be/tUzZQYpiI_U)
+
+# Laura's Sound References
+
+## Keywords
+- soundscape, scare, correlation, eerie
+
+## Words
+- Kayla Herrera. _[Why Sound Design In Horror Gaming Matters](https://www.cinemablend.com/games/Why-Sound-Design-Horror-Gaming-Matters-129577.html)_
+Kayla discusses the importance of sound queues, atmospheric soundscapes and noise within the realms of game design. Kayla believes considerations of sound design will become increasingly crucial with the use of VR and the potential to better panning effects for a more immersive environment. 
+
+- Karen Collins. _[Playing with Sound: A Theory of Interacting with Sound and Music in Video Games] (http://0-web.b.ebscohost.com.mercury.concordia.ca/ehost/pdfviewer/pdfviewer?vid=5&sid=2eb46d3d-b082-4992-9055-5c9a0953e1c5%40pdc-v-sessmgr01)_
+Collins interest lies in “the ways in which meaning is found, embodied, created, evoked, hacked, remixed, negotiated, and renegotiated in the space of interactive sound in games.” 
+Collins coins Michel Chion’s concept of synchresis, which is used to describe the merge of sound and image in film. Collins later uses the term kinesonic synchresis to outline the correlation between player instantiated actions and correlating sounds, which offer the player agency in sound­ making.
+
+- Paul Skalski and Robert Whitbred. _[Image versus Sound: A Comparison of Formal Feature Effects on Presence and Video Game Enjoyment](http://0-web.b.ebscohost.com.mercury.concordia.ca/ehost/pdfviewer/pdfviewer?vid=20&sid=31f0c3e4-1695-4e5e-88f9-5ef12b15ca87%40sessionmgr120)_
+This study concludes that a successful game is better acheived through effective use of sound and graphics. It is understood that sound leads to a better recognized presence and enhances the memorability of visual effects and graphics of a game, thus leading a more immersive experience.
+
+## Narratives
+
+- Horang. _[Bongcheon-Dong Ghost] (http://www.webtoons.com/en/thriller/chiller/bongcheon-dong-ghost-horang/viewer?title_no=536&episode_no=22)_
+A Korean web comic that makes use of unexpected sound and animation queues to scare the reader.  
+
+## Films
+- David Lynch. _[Eraserhead](1977)_
+Eraserhead's sound design has been recognized as one of its defining elements. The film’s visuals are matched by their accompanying sounds and the constant droning soundscape is paired with these respectively. The film features several constant industrial sounds, providing low-level background noise in every scene which fosters a threatening and unnerving atmosphere.
+
+- Ethan and Joel Coen. _[Barton Fink](1991)_
+This film makes use of constant ambient sounds as well as sound effect queues that harbor meaning and significance to the plot. For example, the mishmash of unidentifiable noises and sustained sounds being an indication of Barton's confused mental state. In another example the high pitch of the mosquito's hum is echoed in the high strings used for the film's score.
+
+## Games
+- Gattai Games. _[Stifled](https://www.youtube.com/watch?v=d48Ygw_n0pE)_
+A game that picks up and transmits the sounds you make into its environment, just as if you were actually there. Heavy breathing can trigger monsters and yell or screaming reveals your hiding place to enemies.
+- Konami, Team Silent. _[Silent Hill](https://www.youtube.com/watch?v=c5XhJQRRAfU)_
+Makes use of percussive atonality as player enters new scenes within the game. Sounds are introduced in a layered fashion. For example this alley scene - later in the scene, we begin to hear eerie sustained organ chords, providing some sense of tonality; however, the chords never resolve. Other sounds are also introduced, in a layered fashion.
