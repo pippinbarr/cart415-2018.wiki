@@ -377,3 +377,18 @@ A brief showcase of sounds harmonizing with each other regardless of what music 
 - [The Influence of Background Music of Video Games on Immersion
 ](https://www.omicsonline.org/open-access/the-influence-of-background-music-of-video-games-on-immersion-2161-0487-1000191.pdf)- 
 A journal exploring "immersion" in video games and how sound, more importantly background music, helps to achieve that. One aspect of the article I found interesting, among others, was how they mentioned that upbeat music has an effect on how quickly people make decisions.
+
+
+## Fadel's Sound References 
+
+## Movie
+
+- [Baby Driver - Intro Scene] (https://www.youtube.com/watch?v=rYv2a_VF328)
+
+Baby Driver is a movie all about matching visuals & audio together, The movie embodies the music playing with visual keys such as a moment where the song has a clarinet solo as the character sees a graffiti of that instrument on the wall, or words from the songs that appear like "Yeah" or "Save the Soul" will be drawn on walls as the character walks across the streets. It's a unique blend that really enhances the experience and makes the user want to actually focus and notice the little details happening across the screen
+
+## Video Game
+
+- [Crypt of the Necrodancer] (https://www.youtube.com/watch?v=u_avgU1u6yM)
+
+This is an indie game in which the player is moving & attacking in dungeons based on the rhythm of the music. the player cannot move or attack unless they match there moves to the rhythm. This creates a unique game which is impossible to play without the music, and makes you feel like you're learning the soundtrack that the developers had to craft & design around the games levels and many dungeon floors.
