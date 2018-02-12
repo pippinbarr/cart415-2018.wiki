@@ -486,3 +486,26 @@ Video showcasing the demo real of Andrew Shcherbak and his thoughts on sound des
 Advance Wars: Days of Ruin (Advance Wars: Dark Conflict in Europe) is the fourth and latest game in the Advance Wars Series of games. It involves a new list of COs, Forces and many changed Units. It has a much darker tone and feel than the previous games, as well as having a storyline that is independent from the other games.
 
 This game is what the game with be based off of in terms of design and gameplay. I'm attracted to the grittiness in the game and how it display warfare in a 2D landscape. Of course, it would be in 3D in my case.
+
+# Vincent’s Sound References
+
+## Keywords
+- Tone, Onomatopoeia, Hors-Champ, Anticipation
+
+## Words
+- Marvel. _Spider-man & Hulk_.
+_[https://i.pinimg.com/736x/d1/70/94/d17094af5d43858877b3dd8fb1dcccf5--marvel-dc-marvel-comics.jpg )_ In this comic page example, you can see the visual representation of sounds to make the comic strip more real in the reader’s head. Even if it’s not a real sound that the books emit, the reader can imagine the sound by ready it in the special font. The imagined sound is important to immerse the reader into the action.
+Why video game sound is so powerfully bonding by Polygon. _[https://www.polygon.com/2014/9/8/6121809/why-video-game-sound-is-so-powerfully-bonding)_ This article explains and gives lot of example on the power of sound effects and music in games. Music can set a tone and give emotions to the players. Music is very powerful because of how you can control the player’s mind and thoughts, this will deeply affect the player’s experience. 
+
+## Videos
+Lost (Series) The Monster. _[https://www.youtube.com/watch?v=J6oIGF9QL08)_ The sound that the Monster makes in the sequence is quite intriguing. As a spectator, you really wonder what type of creature could possibly make that sound. The very interesting fact is that you dont visually see the monster on screen, it is only herd. At some point, characters will see the Monster but you only see their reaction, the monster is still off screen making the very strange noises. With this technique, the strange sound will appeal to the public's imagination to make sense of those sounds. Each spectator will create their own monster in their mind, and it will be better than anything that the producers will show on screen. Imagination is powerful when combined with sound effects and music.
+- Dots by Norman McLaren. _[https://www.youtube.com/watch?v=E3-vsKwQ0Cg)_ Dots is one of the first animation, it's particularity is that each sound is visually represented on screen. The animation without sound would have a very different experience, it's the combination of the sound with the dots that created an interesting composition. When McLaren did the sound for this animation, he decided to scratch the sound tape which gave this very different effect for the years 1940.
+
+## Games
+-Call of Duty Zombies by Treyarch _[https://youtu.be/9n32v3HpP7c?t=14s)_
+The Zombies game mode from Call of Duty: World at War is a very good example when setting the tone with various sound and musical elements. Right from the start of the match, you have multiple sound effects like a crazy laugh, some low bass and also some zombies screams in the background. Another interesting effect is that the zombies make noises in a radius, which makes the experience more terifying for the players because you feel like always surrounded and thus never safe. On a gameplay side of things, having the zombies sounds in the direction of where they positioned, helps the players.
+-Call of Duty Zombies (KABOOM) by Treyarch _[https://www.youtube.com/watch?v=J6oIGF9QL08)_
+This iconic sound from the Call of Duty zombies series is in fact a very interesting sound because of how it is used. Kaboom is an onomatopoeia for the explosion sound, it is the way people see, hears and depict the sound of a big explosion. The Voice acting in the example, is very nicely done because you can see (in your head) both the word and the action.
+-Left 4 Dead by Valve_[https://www.youtube.com/watch?v=s5u1ns5iim8)_
+Even if you can’t see her, you can hear the witch crying for far away. The normal player’s reaction when you know what the witch does if you approach her, will be to avoid her. Whenever you hear the cry, you and your teammates need to check where you are going to not come to close and startle her, unless you are ready for a fierce battle.
+-Sunset Overdrive by Insomniac Games _[https://youtu.be/S_fcsWnbmGE?t=4m6s)_ & _[https://youtu.be/S_fcsWnbmGE?t=4m44s)_ In both video examples, you can see that the sound is visually represented by the actions but also with the onomatopoeia “POP” and “BOOM” which gives an interesting effect. Sunset Overdrive is a game that likes to break the 4th wall and by using that combination of effects, visual and sound, it creates a nice composition that is unrealistic. To visually see the sound is something that goes along their lines of continuously breaking the 4th wall.
