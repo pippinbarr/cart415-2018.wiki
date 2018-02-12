@@ -407,3 +407,19 @@ _A 3D platformer released in 1998 for the N64. The game itself is fun in a nosta
 - [Upstream Color](https://www.youtube.com/watch?v=SilYsr_3vrA) 
 
 _An unconventional sci-fi film released in 2013. Sound plays an important role in conveying emotion and connection between people/beings, and most information is shown through imagery and music or crisp, accompanying sounds, rather than through speech. The director also said that he had hoped “people would watch this film repeatedly, as they might listen to a favourite album”._
+
+# Patrick Vasile Sound References
+
+## Words
+- [Sound in Video Games and Film] (http://filmsound.org/game-audio/film_game_paralles.htm)
+- [Tenabra] (https://www.rockpapershotgun.com/2016/12/01/tenebra-free-horror-game/)
+
+## Videos
+
+- [Charlie Chaplin](https://youtu.be/mpjEyBKSfJQ)
+- [Buster Keaton](https://youtu.be/4ooa95KQb8M)
+- [Mickey Mouse] (https://youtu.be/kCZPzHg0h80)
+
+## Games
+
+- [Cuphead](https://youtu.be/tUzZQYpiI_U)
