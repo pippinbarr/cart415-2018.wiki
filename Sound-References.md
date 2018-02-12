@@ -466,3 +466,24 @@ This film makes use of constant ambient sounds as well as sound effect queues th
 A game that picks up and transmits the sounds you make into its environment, just as if you were actually there. Heavy breathing can trigger monsters and yell or screaming reveals your hiding place to enemies.
 - Konami, Team Silent. _[Silent Hill](https://www.youtube.com/watch?v=c5XhJQRRAfU)_
 Makes use of percussive atonality as player enters new scenes within the game. Sounds are introduced in a layered fashion. For example this alley scene - later in the scene, we begin to hear eerie sustained organ chords, providing some sense of tonality; however, the chords never resolve. Other sounds are also introduced, in a layered fashion.
+
+# Edwin's Sound References
+
+## Words
+- [The Top 10 Screams In Video Games] (http://www.gameinformer.com/b/features/archive/2017/08/12/the-top-10-screams-in-video-games.aspx)_
+A list of some of the most recognizing screams in video games, as the author puts it, "screaming is one of the most passionate forms of expression. Screams can convey joy, terror, rage – they're a versatile communicative tool, pertinent to the human condition (or the condition of any conscious being for that matter). " I'm trying to figure out the best way to showcase the horrors of war in the war game I am prototyping, I feel this will aid me in my endeavor.
+
+- [Unity Audio Effects Tutorial] (https://unity3d.com/learn/tutorials/s/audio)_
+Information and tutorials on Game Audio and Sound design in Unity.
+
+## Videos
+- By Andrew Shcherbak _[Sound design in games reel using Unity and Fabric](https://www.youtube.com/watch?v=H_pXX34LjkE)_
+
+Video showcasing the demo real of Andrew Shcherbak and his thoughts on sound design in games.
+
+
+## Games
+- _[Advance Wars: Days of Ruin](http://advancewars.wikia.com/wiki/Advance_Wars:_Days_of_Ruin)_
+Advance Wars: Days of Ruin (Advance Wars: Dark Conflict in Europe) is the fourth and latest game in the Advance Wars Series of games. It involves a new list of COs, Forces and many changed Units. It has a much darker tone and feel than the previous games, as well as having a storyline that is independent from the other games.
+
+This game is what the game with be based off of in terms of design and gameplay. I'm attracted to the grittiness in the game and how it display warfare in a 2D landscape. Of course, it would be in 3D in my case.
