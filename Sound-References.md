@@ -191,6 +191,10 @@ A list (with samples) of iconic video game sounds.
 
 ## Film
 
+Sharits, Paul. _[T,O,U,C,H,I,N,G](https://www.youtube.com/watch?v=wzRAB2MjSNA)_
+
+This is just a short clip of the 12-minute film. The repetitions of the word "destroy" go on so long that they meld together and the viewer can hear new words created from their phonemes. Combined with the quickly-changing colors (and some disturbing images in the full film), the film feels like a violent assault on the senses.
+
 Collins, Karen. _[Beep: A Documentary History of Game Sound](http://www.imdb.com/title/tt5371622/?ref_=nv_sr_1)_
 
 I haven't watched this, yet, but it seems interesting and relevant.
