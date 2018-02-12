@@ -45,3 +45,20 @@ __Author__: Charles Doucet
 For this project, I wanted to implement an entity that the player can interact with. The conversation between the tank and this new character will be possible through sounds and tones. The player will be discovering a large environment to always come closer to the unknown entity, who seems to flee when the player is getting too close. Maybe after some time communicating with the massive vehicle, something interesting will happen. 
 
 I know that on my screenshot, things appear happening in a dark area. However this is perhaps not the way I want to go. I actually think I can do something compelling in a day light environment. To be continued. 
+
+
+#  TankBoops & TankC's
+ 
+## Screenshot of games
+
+![](https://i.imgur.com/qMgDpnO.png)
+![](https://i.imgur.com/JLHAve0.png)
+
+By: Rebecca Goodine
+ 
+## Description of games
+
+[TankBoops](https://drive.google.com/open?id=1T-kdpyNMSaX4yQsZGEfsvQqNNTNk8RHa) was my first little attempt at turning the destruction of <i>Tanks!</i>'s shooting into something constructive. In this version, I'd imagined eventually doing a kind of matchmaking game where tanks would toot sounds of various pitches and the gameplay would come in trying to connect harmonious sounding tanks together. 
+
+[TankC's](https://drive.google.com/open?id=1ubJdTP_SB0_AFGMeAQ1wrAYF9JJHgloX) was a more technical exercise where I made a (mostly) functioning set of piano keys that are "pressed" by using the original game's shooting buttons of return and enter. Here, I'd envisioned having three tanks hitting a C major chord, and I want to continue playing with the potential of tanks to make music together.
+
