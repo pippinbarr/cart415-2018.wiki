@@ -478,7 +478,6 @@ Information and tutorials on Game Audio and Sound design in Unity.
 
 ## Videos
 - By Andrew Shcherbak _[Sound design in games reel using Unity and Fabric](https://www.youtube.com/watch?v=H_pXX34LjkE)_
-
 Video showcasing the demo real of Andrew Shcherbak and his thoughts on sound design in games.
 
 
