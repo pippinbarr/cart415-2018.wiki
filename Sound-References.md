@@ -392,3 +392,18 @@ Baby Driver is a movie all about matching visuals & audio together, The movie em
 - [Crypt of the Necrodancer] (https://www.youtube.com/watch?v=u_avgU1u6yM)
 
 This is an indie game in which the player is moving & attacking in dungeons based on the rhythm of the music. the player cannot move or attack unless they match there moves to the rhythm. This creates a unique game which is impossible to play without the music, and makes you feel like you're learning the soundtrack that the developers had to craft & design around the games levels and many dungeon floors.
+
+
+# Pandora's Sound References
+
+- [The Cocteau Twins](https://www.youtube.com/watch?v=HVhb6eMoQig) 
+
+_ A dream pop/shoegaze band from the 80's & 90's. The use of guitar with heavy effects and reverb as well as the ethereal layering of vocals give them quite a unique sound. The manner in which the vocalist sings is also interesting and very particular, as she sometimes sings in English, syllabic made up languages, or a combination of the two. It brings forth the question as to how important the lyrics really are, if the same feelings can come across regardless. _
+
+- [Banjo-Kazooie](https://youtu.be/J9feE6EqY8g?t=3h34m3s) 
+
+_ A 3D platformer released in 1998 for the N64. The game itself is fun in a nostalgic 90's kind of way, but I personally think the soundtrack is one of the best/most interesting things about it. Besides just being well composed and fun overall, the use of midi channeling was really innovative at the time and is still a pretty unique technique not often used. Each instrument in a composition is implemented as its own unique track, and can be seamlessly faded in and out from one another, allowing the same piece of music to have various moods and tones which will change depending on the location of the player. _
+
+-[Upstream Color](https://www.youtube.com/watch?v=SilYsr_3vrA) 
+
+_ A rather unconventional sci-fi film released in 2013. Sound plays an important role in conveying emotion and connection between people/beings, and most information is shown through imagery and music or crisp, accompanying sounds, rather than through speech. The director also said that he had hoped “people would watch this film repeatedly, as they might listen to a favourite album”. _
