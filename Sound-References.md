@@ -439,6 +439,7 @@ _An unconventional sci-fi film released in 2013. Sound plays an important role i
 ## Games
 
 - [Cuphead](https://youtu.be/tUzZQYpiI_U)
+- [Tenabra](https://www.youtube.com/watch?v=UMOBe3ySZ_4&t=380s)
 
 # Laura's Sound References
 
