@@ -61,7 +61,7 @@ For next week:
 
 ---
 
-# Week 05 - 5 February 2018 - [[Sound]] I
+# ~~Week 05 - 5 February 2018 - [[Sound]] I~~
 
 - [[Week 05 Schedule]]
 - The [[Sound Project]] is assigned, [[Sound Rough Prototype]] due next week
@@ -81,10 +81,16 @@ For next week:
 
 # Week 06 - 12 February 2018 - [[Sound]] II
 
-- Playtesting and class discussion of rough [[Sound Project]] prototypes
-- Students lead discussion of sound (see [[Sound References]])
-- The [[Sound Project]] continues, completed prototype due in two weeks
+- Students lead discussion of [[Sound References]]
+- Individual presentation of [[Sound Project]] prototypes to Pippin in studio
 - Studio time
+
+For tonight:
+- Make sure you put your rough prototype on the [[Sound Rough Prototype]] page
+
+For next week:
+- Work on the [[Sound Full Prototype]], it's due in two weeks
+
 
 ---
 
