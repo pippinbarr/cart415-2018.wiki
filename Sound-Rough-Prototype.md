@@ -35,3 +35,13 @@ Tank Tape: Inspired by Steve Reich and Brian Eno pieces experimenting with synch
 
 Daisy: This prototype appears as an audio guide to explore the world of Tanks!. Each element from the game is replaced by a white prism and when the tank (in a FPS format) collide with the object, Daisy, the audio guide, gives the player a description of the object.
 
+# Dialogue
+
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/dialogue.png)
+__Author__: Charles Doucet
+ 
+## Description of game
+
+For this project, I wanted to implement an entity that the player can interact with. The conversation between the tank and this new character will be possible through sounds and tones. The player will be discovering a large environment to always come closer to the unknown entity, who seems to flee when the player is getting too close. Maybe after some time communicating with the massive vehicle, something interesting will happen. 
+
+I know that on my screenshot, things appear happening in a dark area. However this is perhaps not the way I want to go. I actually think I can do something compelling in a day light environment. To be continued. 
