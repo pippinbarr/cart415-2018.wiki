@@ -412,13 +412,23 @@ _An unconventional sci-fi film released in 2013. Sound plays an important role i
 
 ## Words
 - [Sound in Video Games and Film] (http://filmsound.org/game-audio/film_game_paralles.htm)
+
+- Article that discusses the actuality of silent films and classic video games. Mentioning how silent films, were not truly silent, but that in that time of recording such movies. There was no device capable to record audio and synchronize the sound to film. Just as early video games, the sounds and music were triggered by code within the machine itself. They weren't actually within the game itself.
+
 - [Tenabra] (https://www.rockpapershotgun.com/2016/12/01/tenebra-free-horror-game/)
+
+- Horror game inspired by silent films
 
 ## Videos
 
 - [Charlie Chaplin](https://youtu.be/mpjEyBKSfJQ)
 - [Buster Keaton](https://youtu.be/4ooa95KQb8M)
-- [Mickey Mouse] (https://youtu.be/kCZPzHg0h80)
+
+- Charlie Chaplin and Buster Keaton were of the great minds that went into making silent films. Known for their roles for silent films. Chaplin and Keaton both used acting and movement as a form of dialogue, rather than using voice to get a cross the story.
+
+- [Mickey Mouse](https://youtu.be/kCZPzHg0h80) 
+
+- Some of Walt Disneys earliest works consisted of Steamboat Willie and Plane Crazy Mickey. Continuing with that theme of silence, dialogue was performed with action, and overly exaggerated movements. 
 
 ## Games
 
