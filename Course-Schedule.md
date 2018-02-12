@@ -81,6 +81,7 @@ For next week:
 
 # Week 06 - 12 February 2018 - [[Sound]] II
 
+- Kathy!
 - Students lead discussion of [[Sound References]]
 - Individual presentation of [[Sound Project]] prototypes to Pippin in studio
 - Studio time
