@@ -355,4 +355,19 @@ Talking about a sound effect called a “Shepard Tone” found in the film ‘Du
 
 A video discussing the importance of the music in the film Blade Runner.. And seems to blend dietetic and non dietetic sounds so their source is unknown. Particularly the video discusses the effects of reverb on the film score. 
 
+# Kyle's Sound References
 
+## Videos
+- [The Sound Gauge in The Legend of Zelda: Breath of the Wild](https://youtu.be/IweIZOQ7W9U?t=7m21s) - 
+An interesting UI element (in purple) that shows the player how much sound Link is making. This is important in this game because this allows them to sneak up on animals and enemies more easily. It also forces the player to be more aware of what gear they currently have equipped when they likely would not be, as weapons and clothes affect the noise meter as Link is walking.
+
+- [Rhythm Heaven Fever](https://www.youtube.com/watch?v=058_4MiEXcc) - 
+Rhythm Heaven Fever: a collection of rhythm based games with quirky visuals and contexts. The game also has moments where they hide visual feedback, which concentrate on the player's ability to follow a rhythm. This is important because if one were to focus on the visuals while they are visible, they would have a harder time to press the button with the correct timing than they would while simply following the rhythm. The player cannot depend on the visuals in order to do well.
+
+- [Sound Effect Harmonization in Super Mario Odyssey](https://www.youtube.com/watch?v=U5-YDxH6It8)
+A brief showcase of sounds harmonizing with each other regardless of what music is being played in-game. 
+
+## Words
+- [The Influence of Background Music of Video Games on Immersion
+](https://www.omicsonline.org/open-access/the-influence-of-background-music-of-video-games-on-immersion-2161-0487-1000191.pdf)- 
+A journal exploring "immersion" in video games and how sound, more importantly background music, helps to achieve that. One aspect of the article I found interesting, among others, was how they mentioned that upbeat music has an effect on how quickly people make decisions.
