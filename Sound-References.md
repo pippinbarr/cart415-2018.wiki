@@ -92,7 +92,6 @@ Rayman games always have something related to music at some point. Having instru
 
 I'm always having fun redoing *Portal* because I know never alone in my journey. Indeed, the player personifies a test subject in an abandoned lab now run by a supercomputer named GLaDOS. While the player does his best to pass all test rooms (and have a piece of cake), he always has to listen to GLaDOS, who is often teasing on his bad performance or promising on telling the truth. Without forgetting to remember you how humans are way less intelligent than her. After the ending of the game, the [credit](https://www.youtube.com/watch?v=Y6ljFaKRTrI) rolls with a fantastic music in the background, having GLaDOS signing the entire song on how it is difficult to be the head of the lab.  
 
-
 # Dougy's Sound References
 
 ## Keywords
@@ -102,8 +101,15 @@ I'm always having fun redoing *Portal* because I know never alone in my journey.
 - Norman McLaren. _[Dots](https://www.youtube.com/watch?v=E3-vsKwQ0Cg)_
 - Norman McLaren. _[Synchromy](https://www.youtube.com/watch?v=UmSzc8mBJCM)_
 
+The two above videos where found during the light prototyping and already I felt strongly attracted to the relationship between sound and visual that happens often in McLaren's work and which is fully explored here. They complement and oppose each other in their exploration of sound-related shapes or shaped sounds; or simply the idea of equating a particular sound to some visual cues representing them. Those videos feel to me like a studio in the semiotics of audition, as McLaren creates a correlation between what we hear and how it is portrayed in the screen that become its own language easily understandable: at one point, it feels as if one could hear the exact sound simply from looking at the shape. The videos differ in that _Dots_ is more "chaotic" : although it has clear patterns, the shapes are still less linear, which is expressed in the sound being less "electronic" than its counterpart. _Synchromy_, on the other hand, has very "automatic" sound - very similar to old phones - and follows very systematic visual pattern.
 ## Games
 - _[Luigi's Mansion](https://youtu.be/OdiwgOrevFA?t=255)_
+
+Though its focus isn't on the sound, _Luigi's Mansion_ is on my list thanks to its very idiosyncratic sound and music. What attracts me to the video above is how the sound is used to create the personality of Dr. E. Gadd: his talking sounds are hilarious and the music is catchy, and the mix of the two made for a very entralling experienced when I first experienced it in Video game history.
+
+- _[Theatrhythm Final Fantasy](https://www.youtube.com/watch?v=veabPgxwryQ)_
+
+This game is far from the best rhythmical games out there and it might have been made as a desperate attempt at cashing in on a fad but I enjoyed the fact that Square Enix did something different with their universe. Even if the execution is different than what I have in mind for the sound prototype, my idea and this game have in common that they take a fight-oriented game and change the focus to rhythm and musicality.
 
 # Roberto's Sound References
 
