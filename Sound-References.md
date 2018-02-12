@@ -470,10 +470,10 @@ Makes use of percussive atonality as player enters new scenes within the game. S
 # Edwin's Sound References
 
 ## Words
-- _[The Top 10 Screams In Video Games] (http://www.gameinformer.com/b/features/archive/2017/08/12/the-top-10-screams-in-video-games.aspx)
+_[The Top 10 Screams In Video Games] (http://www.gameinformer.com/b/features/archive/2017/08/12/the-top-10-screams-in-video-games.aspx)_
 A list of some of the most recognizing screams in video games, as the author puts it, "screaming is one of the most passionate forms of expression. Screams can convey joy, terror, rage – they're a versatile communicative tool, pertinent to the human condition (or the condition of any conscious being for that matter). " I'm trying to figure out the best way to showcase the horrors of war in the war game I am prototyping, I feel this will aid me in my endeavor.
 
-- _[Unity Audio Effects Tutorial] (https://unity3d.com/learn/tutorials/s/audio)
+_[Unity Audio Effects Tutorial] (https://unity3d.com/learn/tutorials/s/audio)_
 Information and tutorials on Game Audio and Sound design in Unity.
 
 ## Videos
