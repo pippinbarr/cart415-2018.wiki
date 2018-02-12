@@ -510,3 +510,9 @@ This iconic sound from the Call of Duty zombies series is in fact a very interes
 - Left 4 Dead by Valve_[https://www.youtube.com/watch?v=s5u1ns5iim8)_
 Even if you can’t see her, you can hear the witch crying for far away. The normal player’s reaction when you know what the witch does if you approach her, will be to avoid her. Whenever you hear the cry, you and your teammates need to check where you are going to not come to close and startle her, unless you are ready for a fierce battle.
 - [Sunset Overdrive](https://youtu.be/S_fcsWnbmGE?t=4m6s)_ by Insomniac Games  & _[https://youtu.be/S_fcsWnbmGE?t=4m44s)_ In both video examples, you can see that the sound is visually represented by the actions but also with the onomatopoeia “POP” and “BOOM” which gives an interesting effect. Sunset Overdrive is a game that likes to break the 4th wall and by using that combination of effects, visual and sound, it creates a nice composition that is unrealistic. To visually see the sound is something that goes along their lines of continuously breaking the 4th wall.
+
+# Corinne’s Sound References
+
+## Games
+- Kingdom Hearts Battle Music Playlist
+https://www.youtube.com/playlist?list=PL3A480B4B724B77CB
