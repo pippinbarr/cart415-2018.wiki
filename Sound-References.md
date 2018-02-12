@@ -267,6 +267,8 @@ This video talks about some of the science behind music and sound and how it fun
 A talk on how to enhance game feel with sound 
 - Sound Social Experiment https://www.youtube.com/watch?v=MEhSk71gUCQ this shows Pavlov's theory of operant conditioning at work on humans where at 1st people in the room where paid actors hired to stand when they hear a noise, then the actors leave and the "subjects" continue this pattern.
 
+## Games
+- Zelda Ocarina of Time https://www.youtube.com/watch?v=IhHMW_atNG4 in 2015 (the actual game starts at 13:40) at games done quick one player got through the young link stages while blind folded because the sound texture in this game is so good that you can tell what type of surface you are own without any visual communication.
 # Rebecca’s Sound References
 
 ## Keywords
