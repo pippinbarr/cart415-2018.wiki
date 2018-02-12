@@ -295,17 +295,24 @@ technique, mood, interviews
 ## Keywords
 - Space, Tricks, Setting the mood, Experience
 
-## Words
 - Amplifon. _[The psychology of sound in video games](http://www.amplifon.ie/resources/playing-with-your-mind/)_
 _A great article that provides different types of sound seen throughout different games. More so, it gives examples of some games using some of the methods explained and what kind of effect it has on the players experience._
 
 - Turtle Beach Blog: _[The Evolution of Sound Design In Horror Games.](https://www.turtlebeach.com/blog/the-evolution-of-sound-design-in-horror-games/)_
+_Another article that is geared around scary and suspenseful sounds in videogames. The article highlights specific games that have best best known for its scary or suspensful aspect. These are great examples of games that use sound very successfully to add mood to their game._
+
 - Gamasutra. _[Weapon Sound Design For Sci-Fi Shooters](https://www.gamasutra.com/blogs/MichaelBross/20140613/219231/Weapon_Sound_Design_for_SciFi_Shooters.php)_
+_This article surrounds the technical aspects behind sound design in 'shooter' videogames. Divides the article in sections categorized as "Pre-Production" and "Production" as a small walkthrough for game developers to keep in mind._
 
 ## Videos
 - Rev3Games. _[Creating Bone Chilling Video Game Monster Sounds](https://www.youtube.com/watch?v=udQOi5cgIqo)_
+_In the studio type video that shows sound recording and what you can do with your sounds._
+
 - The Great Big Story. _[The Magic of Making Sound | That's Amazing](https://www.youtube.com/watch?v=UO3N_PRIgX0)_
+
 - TEDx Talks. _[The Beautiful Lies of Sound Design](https://www.youtube.com/watch?v=jDy5j0c6TrU)_
+_An effective video that explains the theory behind sounds in games or movies; how effective they can be, how they change the way the player or viewer experiences it._
+
 
 ## Games
 - _Half-Life_
