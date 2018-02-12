@@ -98,6 +98,7 @@ For next week:
 
 - [[Sound Project]] continues, completed prototype is due next week
 - Share prototype progress with class via email for playtesting and discussion as desired
+- Pippin will hold office hours if there's a registered interested
 
 ---
 
