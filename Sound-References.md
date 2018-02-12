@@ -247,7 +247,7 @@ _"For example, a guitar line by The Ventures would sound like “tickatickaticka
 ## Words
 - Elizabeth Stinson, Wired. [The Surprising Repercussions of Making AI Assistants Sound Human](https://www.wired.com/2017/05/surprising-repercussions-making-ai-assistants-sound-human/)
 
-_TL;DR: To gain your trust, robot will imitate human voice. However it could backfired if it's too close to our speech._
+To gain your trust, robot will imitate human voice. We, the users, feel more connected to objects (in this case, Alexa) who can nuance their tones accordingly to the context of the conversation. It feels more personnal, similar to a real conversation.However it could backfired if it's too close to our speech. In this case, Amazon implented "speechcons" to give even more personnality to Alexa, and users might want to use them as well to talk back to the machine. It might lead to other issues, as Alexa might have more difficulty to recognize what we are saying (tradeoff usability with personality).
 
 # Janos's Sound References
 
