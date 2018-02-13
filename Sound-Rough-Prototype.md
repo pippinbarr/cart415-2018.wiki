@@ -120,3 +120,14 @@ __Team__: Vincent Gagnon
 ## Description of game
 
 This rough prototype has 2 ideas that are different and might go well together, I will need to see how it feels and maybe make a choice. The first idea is heavily affected by the main song that is in the background. As the song is changing tones, structures and rhythm, the camera effect will alter giving a more appropriate visual effect to the player as feedback. The camera effects will help understand the tone and match better the sound component. The second idea is exploring the onomatopoeia, how a sound a is seen and can be read. This could have a bit of a comedic effect on the gameplay experience and could be well integrated with the use of particle effects. My goal, as for now, is to create a linear narrative experience with 1 or both those visual/sound components.
+
+# Tanks Miserables
+ 
+## Screenshot of game
+
+![](https://i.imgur.com/34NOPlV.png)
+__Team__: Joshua Murphy
+ 
+## Description of game
+
+You control the king tank fighting against the revolt of the commoner tanks. You have might on your side, as you can shoot or drive into the much smaller commoner tanks to destroy them. However, the commoner tanks are rallying support with the "Song of the People" (from Les Miserables). One commoner alone cannot damage you, but together the strength of their song can overpower you. Destroy them quickly to make sure that the volume of their song does not reach critical levels and bring about your downfall. 
