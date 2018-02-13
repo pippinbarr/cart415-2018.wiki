@@ -96,24 +96,16 @@ __Team__: Kyle Gapulan
 This prototype is a game where music will play and pause randomly, which will turn special tiles on and off, as well as their visibility. This prototype aims to give “background music” more of an important role since the player will need to be paying attention to it over the course of gameplay. The objective is to get from point A (the spawn) to point B (the goal) in the shortest amount of time.
 
 
-# Rough Prototype 1: Screaming Tanks
+# Rough Prototype 1: Screaming Tanks & Rough Prototype 2: Nuclear Tank
  
-## Screenshot of game
+## Screenshot of games
 
 ![](https://i.imgur.com/Y209lB1.png)
-__Team__: Mélina Lopez-Racine
- 
-## Description of game
-
-Really simple execution; There is a bunch of floating tanks, the player may (or may not?) clic on them. However, if the player decide to clic them, the tanks will scream and fall down. This is my own response to the prototype 2: Nuclear Tank (see below). I wanted to start the scene, and to have very little sound. The player need to be the one who interact with the scene to obtain a reaction (sound).
-
-# Rough Prototype 2: Nuclear Tank
- 
-## Screenshot of game
-
 ![](https://i.imgur.com/UM9fBcS.png)
 __Team__: Mélina Lopez-Racine
  
-## Description of game
+## Description of games
 
-The player may explore the environment and listen diverse soundfields. If the player decide to press the *spacebar* the tank will release a bomb, thus destroying everything. With this prototype, I wanted to explore the tension of suddenly removing all sounds (maybe even, lament the disappearance of sounds).
+**Rough Prototype 1: Screaming Tanks**. Really simple execution; There is a bunch of floating tanks, the player may (or may not?) clic on them. However, if the player decide to clic them, the tanks will scream and fall down. This is my own response to the prototype 2: Nuclear Tank (see below). I wanted to start the scene, and to have very little sound. The player need to be the one who interact with the scene to obtain a reaction (sound).
+
+**Rough Prototype 2: Nuclear Tank**. The player may explore the environment and listen diverse soundfields. If the player decide to press the *spacebar* the tank will release a bomb, thus destroying everything. With this prototype, I wanted to explore the tension of suddenly removing all sounds (maybe even, lament the disappearance of sounds).
