@@ -174,3 +174,14 @@ __Team__: Roberto Gutierrez
 
 Highly inspired by the boss fight against David in The Last of Us, this simple prototype presents the player in a scenario in which they must avoid being caught by the sentry tanks (for now). The player must escape the area without being caught/run over. If the tank spots you it will chase until you can lose it, and if you happen to make noise by stepping on an obstacle the tank's keen hearing may catch it and decide to go over and check whats going on. Try not to be there when that happens! But make sure to realize that the tanks also make noise, so try to keep track of them with it. 
 
+
+
+# Tank Concert
+
+## Screenshot Of Game 
+
+[Tank Concert Screenshot] (https://i.imgur.com/R7oAYD4.png)
+
+## Description Of Game
+
+The idea behind "Tank Concert" is instead of shooting each other, the tanks are starting a concert for an audience, and in order to play instruments, the player will  be moving around a sort of "stage" area that I will create in, in which they can move on piano keys, guitar strings, drums & hopefully more. This creates sort of a hilarious & potentially creative outlet for friends to feel like they're making there own music, especially if they were to master it in some odd fashion. With some "audience" tanks, correct audio queues and atmosphere, it could really change up the original game thanks to the aspect of sound as the gameplay hook
