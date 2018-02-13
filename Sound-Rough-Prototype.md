@@ -196,3 +196,15 @@ __Team__: Vito Lapolla
 ## Description of game
 
 Follow the path while making music as you move along going though tunnels and shooting tanks in a musical sequence. At the crossroad choose one of three paths to go down and start a new musical sequence to add on to your previous ones. The options of paths would be infinite allowing the user to add as many layers as they want creating their own soundscape based on the the paths they choose to go down.
+
+
+# The Thousand Part Motet
+ 
+## Screenshot of game
+
+![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Sound.JPG)
+__Team__: Timothy Thomasson
+ 
+## Description of game
+
+Inspired by Janet Cardiff's 'The Forty Part Motet' my prototype aims to examine the sonic spatial capabilities of Unity. I transferred the Audio Listener to the shell of the Tank, so the only way to hear music from the speakers is to shoot. Moving forward I am thinking of ways to allow users to make composition by possibly decreasing the speed of the shells and ,having different harmonies at each speaker. 
