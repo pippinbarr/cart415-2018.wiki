@@ -530,3 +530,15 @@ Even if you can’t see her, you can hear the witch crying for far away. The nor
 **Orson Welles' 1938 radio broadcast of War of the Worlds** (https://www.youtube.com/watch?v=Jk0yD3Gsh8A)
 
 I'm interested in this radio broadcast both in it's technique and the public reaction it provoked.  The play was written specifically for radio broadcast, the narration, dialog and sound effects are all produced specifically for radio, employing techniques like, fake news bulletins, interviews, and alien noises to create a compelling and realistic play.  Another interesting aspect of this broadcast is the mass panic and hysteria brought about during and after the initial broadcast.  Many people were convinced the world was actually under attack from aliens from Mars.  This is interesting to think about in relation to propaganda and radio as a tool of violence.  This also brings to mind the Rwandan genocides that were partially instigated through public radio broadcasts in 1994, or the radio system in Jonestown where there were constant broadcasts of propaganda throughout the settlement to instigate fear and obedience amongst members.  While radio is considered a dying medium, it's interesting to think about the kind of information we hear now, how and where we hear it, and having to navigate seas of noise and information.
+
+# Simon-Albert's Sound References
+
+## Videogames
+- _[Bastion's narrator](https://www.youtube.com/watch?v=1AuPF7BXLAk)_ One of Bastion's main feature was about having a narrator at the forefront of the soundtrack. The narrator would describe what the player would be doing, as if he was telling a story around a firecamp. Having this concept applied to a tank game could yield some interesting results, like making the players more self-conscious of their actions in a typically banal game.
+
+- _[Half-Life 2 remixed](https://www.youtube.com/watch?v=jwxN8sCIOOE)_ I've always loved this goofy video, where a guy replaced all of the game's sounds with his voice. It radically changes the mood of the game, removes all the drama and replaces it with hilarity. In the case of the TANKS! game, maybe I should do the opposite: add more dramatic, or intense, of harsh sounds to create this dissonance between the sounds and the visuals
+
+## Performances
+- _[K-pop LED performance](https://www.youtube.com/watch?v=XHbquTlz584)_ Mapping movements of something to something else was one of my first inspiration. In this videos, the guitar's sounds and decibel level are displayed on the building.
+
+- _[LED mapping](https://www.youtube.com/watch?v=wZCviv52dCA)_ Like the video above, using lights to react to sounds, and visually representing what's happening sonically.
