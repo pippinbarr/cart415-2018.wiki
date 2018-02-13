@@ -62,3 +62,13 @@ By: Rebecca Goodine
 
 [TankC's](https://drive.google.com/open?id=1ubJdTP_SB0_AFGMeAQ1wrAYF9JJHgloX) was a more technical exercise where I made a (mostly) functioning set of piano keys that are "pressed" by using the original game's shooting buttons of return and enter. Here, I'd envisioned having three tanks hitting a C major chord, and I want to continue playing with the potential of tanks to make music together.
 
+#  Pulse
+ 
+## Screenshot of games
+![](http://www.solidbackgrounds.com/images/2560x1440/2560x1440-black-solid-color-background.jpg)
+
+By: Janos Bocsi
+ 
+## Description of games
+
+The Screen is black like my soul JK (I'm really not). In my game I am trying to create a sense of discomfort only through sound that is why I decided to make the actual game screen completely black. As you navigate closer to the AI the sound (in this case a heartbeat) begins to become much louder and faster
