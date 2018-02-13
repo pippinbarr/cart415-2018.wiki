@@ -162,3 +162,14 @@ __Team__: Steven Sych
 
 A procedural dance generator. I'm going to take stock 'videogamey' animations (think: strafing, shooting, rolling, etc.) and chain them together in a different context/procedurally to see what sort of meanings result. Animations will trigger on the beat (a technical hassle but potentially interesting), and I'm taking the TANKS! song and morphing it into ...something else.
 
+# Sound Escape
+ 
+## Screenshot of game
+
+![](https://answers.unity.com/storage/temp/67522-1.png)
+__Team__: Roberto Gutierrez
+ 
+## Description of game
+
+Highly inspired by the boss fight against David in The Last of Us, this simple prototype presents the player in a scenario in which they must avoid being caught by the sentry tanks (for now). The player must escape the area without being caught/run over. If the tank spots you it will chase until you can lose it, and if you happen to make noise by stepping on an obstacle the tank's keen hearing may catch it and decide to go over and check whats going on. Try not to be there when that happens! But make sure to realize that the tanks also make noise, so try to keep track of them with it. 
+
