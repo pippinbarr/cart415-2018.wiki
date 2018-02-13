@@ -150,3 +150,15 @@ __By__: Teagan
 My initial inspiration for this game is radio, communication and the transference of information, using radio towers and the AI tanks as broadcasters.  So far I'm working on creating a chaotic and busy soundscape using clips from War of the Worlds.  
 
 (Gameplay soundscape so far: https://www.dropbox.com/s/xd4372tdtwri1m2/GameSoundscapeRough.wav?dl=0)
+
+# Panzertanztheater
+ 
+## Screenshot of game
+
+[Tank Dancer Screenshot](https://drive.google.com/open?id=1L_HEfDeuG4h43CmIltk02boulUaw5UPn)
+__Team__: Steven Sych
+ 
+## Description of game
+
+A procedural dance generator. I'm going to take stock 'videogamey' animations (think: strafing, shooting, rolling, etc.) and chain them together in a different context/procedurally to see what sort of meanings result. Animations will trigger on the beat (a technical hassle but potentially interesting), and I'm taking the TANKS! song and morphing it into ...something else.
+
