@@ -114,7 +114,8 @@ __Team__: Mélina Lopez-Racine
  
 ## Screenshot of game
 
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://github.com/antho247/CART_415/blob/master/ScreenShot_Vincent.png)
+![](https://github.com/antho247/CART_415/blob/master/ScreenShot_Vincent_2.png)
 __Team__: Vincent Gagnon
  
 ## Description of game
