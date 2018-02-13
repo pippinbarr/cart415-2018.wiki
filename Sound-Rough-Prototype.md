@@ -83,3 +83,14 @@ __Team__: Anthony Dupont
 ## Description of game
 
 Tanks: Flatliner is geared towards the idea of suspense and pressure. Being the only Tank in the environment, the idea is that players should feel a sense of loneliness and insecurity. To do so, heartbeats, heart monitors, heavy breathing, etc will all impact how the player interacts with the game, giving a sense of limited time to live. Further into the project, I will try connect the tanks health with time, becoming a game about staying alive.
+
+# Tanks - Sound Intervention
+ 
+## Screenshot of game
+
+![](https://github.com/kgapula/cart415/blob/sound-assignment/sound-assignment/SoundTesting/Assets/Documentation/screencapture_RoughPrototype.PNG)
+__Team__: Kyle Gapulan
+ 
+## Description of game
+
+This prototype is a game where music will play and pause randomly, which will turn special tiles on and off, as well as their visibility. This prototype aims to give “background music” more of an important role since the player will need to be paying attention to it over the course of gameplay. The objective is to get from point A (the spawn) to point B (the goal) in the shortest amount of time.
