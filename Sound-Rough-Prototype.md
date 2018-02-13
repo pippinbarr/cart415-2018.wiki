@@ -215,4 +215,4 @@ Inspired by Janet Cardiff's 'The Forty Part Motet' my prototype aims to examine 
 __By__: Dougy Hérard
  
 ## Description of game
-This prototype is an exploration with interactive sounds. Finding the main music a bit redundant, and wanting to keep my exploration of mixing the current theme with interactivity in games, I have taken the most interesting bits from the main music, cut them to a few seconds and scattered them in different objects. Now, the players have to actively interact with the random colourful shapes to generate music, changing the focus of the game.
+This prototype is an exploration with interactive sounds. Wanting to keep my exploration of mixing the current theme with the concept of game interactivity, I have taken the most interesting bits from the main music, cut them to a few seconds and scattered them in different objects. Now, the players have to actively interact with the random colourful shapes to generate music, changing the focus of the game to a tank-shaped music generator.
