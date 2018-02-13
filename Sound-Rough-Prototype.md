@@ -166,7 +166,8 @@ A procedural dance generator. I'm going to take stock 'videogamey' animations (t
  
 ## Screenshot of game
 
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](coming soon)
+![](coming soon)
 __Team__: Roberto Gutierrez
  
 ## Description of game
