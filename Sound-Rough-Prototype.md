@@ -143,3 +143,10 @@ __By__: Edwin
 ## Description of game
 
 A turn based war game where you take control of one of two opposing forces, trying to capture the city and bases of your opponent. However each city acts as its own neutral force, giving the player the dilemma to force the city to be yours for extra revenue to summon more tanks from your bases. Can you handle their screams?
+
+# Sound prototype
+__By__: Teagan
+![](https://i.imgur.com/5rlcMIk.png)
+My initial inspiration for this game is radio, communication and the transference of information, using radio towers and the AI tanks as broadcasters.  So far I'm working on creating a chaotic and busy soundscape using clips from War of the Worlds.  
+
+(Gameplay soundscape so far: https://www.dropbox.com/s/xd4372tdtwri1m2/GameSoundscapeRough.wav?dl=0)
