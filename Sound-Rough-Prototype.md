@@ -131,3 +131,14 @@ __Team__: Joshua Murphy
 ## Description of game
 
 You control the king tank fighting against the revolt of the commoner tanks. You have might on your side, as you can shoot or drive into the much smaller commoner tanks to destroy them. However, the commoner tanks are rallying support with their song ("Do You Hear the People Sing?" from Les Miserables). One commoner alone is powerless, but together their volume can overpower you. Destroy them quickly or the strength of their song will bring about your downfall. 
+
+# Tides of War
+ 
+## Screenshot of game
+
+![](https://i.imgur.com/ditdFHN.png)
+__By__: Edwin
+ 
+## Description of game
+
+A turn based war game where you take control of one of two opposing forces, trying to capture the city and bases of your opponent. However each city acts as its own neutral force, giving the player the dilemma to force the city to be yours for extra revenue to summon more tanks from your bases. Can you handle their screams?
