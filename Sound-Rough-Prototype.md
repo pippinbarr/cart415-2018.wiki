@@ -72,3 +72,14 @@ By: Janos Bocsi
 ## Description of games
 
 The Screen is black like my soul JK (I'm really not). In my game I am trying to create a sense of discomfort only through sound that is why I decided to make the actual game screen completely black. As you navigate closer to the AI the sound (in this case a heartbeat) begins to become much louder and faster
+
+# Tanks: Flatliner
+ 
+## Screenshot of game
+
+![](https://github.com/antho247/CART_415/blob/master/Tanks_Prototype_Sound.png)
+__Team__: Anthony Dupont
+ 
+## Description of game
+
+Tanks: Flatliner is geared towards the idea of suspense and pressure. Being the only Tank in the environment, the idea is that players should feel a sense of loneliness and insecurity. To do so, heartbeats, heart monitors, heavy breathing, etc will all impact how the player interacts with the game, giving a sense of limited time to live. Further into the project, I will try connect the tanks health with time, becoming a game about staying alive.
