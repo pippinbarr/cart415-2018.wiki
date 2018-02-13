@@ -185,3 +185,14 @@ Highly inspired by the boss fight against David in The Last of Us, this simple p
 ## Description Of Game
 
 The idea behind "Tank Concert" is instead of shooting each other, the tanks are starting a concert for an audience, and in order to play instruments, the player will  be moving around a sort of "stage" area that I will create in, in which they can move on piano keys, guitar strings, drums & hopefully more. This creates sort of a hilarious & potentially creative outlet for friends to feel like they're making there own music, especially if they were to master it in some odd fashion. With some "audience" tanks, correct audio queues and atmosphere, it could really change up the original game thanks to the aspect of sound as the gameplay hook
+
+# Musical Paths
+ 
+## Screenshot of game
+
+![](https://i.imgur.com/XN9SRft.png)
+__Team__: Vito Lapolla
+ 
+## Description of game
+
+Follow the path while making music as you move along going though tunnels and shooting tanks in a musical sequence. At the crossroad choose one of three paths to go down and start a new musical sequence to add on to your previous ones. The options of paths would be infinite allowing the user to add as many layers as they want creating their own soundscape based on the the paths they choose to go down.
