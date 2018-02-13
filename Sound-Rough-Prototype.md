@@ -109,3 +109,14 @@ __Team__: Mélina Lopez-Racine
 **Rough Prototype 1: Screaming Tanks**. Really simple execution; There is a bunch of floating tanks, the player may (or may not?) clic on them. However, if the player decide to clic them, the tanks will scream and fall down. This is my own response to the prototype 2: Nuclear Tank (see below). I wanted to start the scene, and to have very little sound. The player need to be the one who interact with the scene to obtain a reaction (sound).
 
 **Rough Prototype 2: Nuclear Tank**. The player may explore the environment and listen diverse soundfields. If the player decide to press the *spacebar* the tank will release a bomb, thus destroying everything. With this prototype, I wanted to explore the tension of suddenly removing all sounds (maybe even, lament the disappearance of sounds).
+
+# Visual Sounds Prototype
+ 
+## Screenshot of game
+
+![](https://answers.unity.com/storage/temp/67522-1.png)
+__Team__: Vincent Gagnon
+ 
+## Description of game
+
+This rough prototype has 2 ideas that are different and might go well together, I will need to see how it feels and maybe make a choice. The first idea is heavily affected by the main song that is in the background. As the song is changing tones, structures and rhythm, the camera effect will alter giving a more appropriate visual effect to the player as feedback. The camera effects will help understand the tone and match better the sound component. The second idea is exploring the onomatopoeia, how a sound a is seen and can be read. This could have a bit of a comedic effect on the gameplay experience and could be well integrated with the use of particle effects. My goal, as for now, is to create a linear narrative experience with 1 or both those visual/sound components.
