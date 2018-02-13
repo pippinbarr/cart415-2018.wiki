@@ -130,4 +130,4 @@ __Team__: Joshua Murphy
  
 ## Description of game
 
-You control the king tank fighting against the revolt of the commoner tanks. You have might on your side, as you can shoot or drive into the much smaller commoner tanks to destroy them. However, the commoner tanks are rallying support with their song ("Do You Hear the People Sing?" from Les Miserables). One commoner alone cannot damage you, but together the strength of their song can overpower you. Destroy them quickly or the volume of their song will bring about your downfall. 
+You control the king tank fighting against the revolt of the commoner tanks. You have might on your side, as you can shoot or drive into the much smaller commoner tanks to destroy them. However, the commoner tanks are rallying support with their song ("Do You Hear the People Sing?" from Les Miserables). One commoner alone is powerless, but together their volume can overpower you. Destroy them quickly or the strength of their song will bring about your downfall. 
