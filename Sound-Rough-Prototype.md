@@ -208,3 +208,11 @@ __Team__: Timothy Thomasson
 ## Description of game
 
 Inspired by Janet Cardiff's 'The Forty Part Motet' my prototype aims to examine the sonic spatial capabilities of Unity. I transferred the Audio Listener to the shell of the Tank, so the only way to hear music from the speakers is to shoot. Moving forward I am thinking of ways to allow users to make composition by possibly decreasing the speed of the shells and ,having different harmonies at each speaker. 
+
+# Bouncy!
+ 
+![](https://raw.githubusercontent.com/dougher/cart415/Sound/Tanks!/Wiki/Bouncy!.png)
+__By__: Dougy Hérard
+ 
+## Description of game
+This prototype is an exploration with interactive sounds. Finding the main music a bit redundant, and wanting to keep my exploration of mixing the current theme with interactivity in games, I have taken the most interesting bits from the main music, cut them to a few seconds and scattered them in different objects. Now, the players have to actively interact with the random colourful shapes to generate music, changing the focus of the game.
