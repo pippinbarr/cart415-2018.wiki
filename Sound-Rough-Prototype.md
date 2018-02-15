@@ -222,8 +222,9 @@ This prototype is an exploration with interactive sounds. Wanting to keep my exp
 ## Screenshot of game
 
 ![](https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-02-15%20at%2012.47.47%20PM.png)
-__Team__: Jane Doe, John Doe, Jennifer Doe
+![](https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-02-15%20at%2012.47.55%20PM.png)
+__Team__: Patrick Vasile
  
 ## Description of game
 
-Lorem ipsum.
+In the times where cameras couldn't record sound, black dialogue boxes were added in to create dialogue where there was a lack of sound. In Silent Tanks, this same effect is created. Silent Tanks, is not only a game, but a recreation of a cinematic experience.
