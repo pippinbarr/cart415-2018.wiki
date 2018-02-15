@@ -216,3 +216,14 @@ __By__: Dougy Hérard
  
 ## Description of game
 This prototype is an exploration with interactive sounds. Wanting to keep my exploration of mixing the current theme with the concept of game interactivity, I have taken the most interesting bits from the main music, cut them to a few seconds and scattered them in different objects. Now, the players have to actively interact with the random colourful shapes to generate music, changing the focus of the game to a tank-shaped music generator.
+
+# Silent Tanks
+ 
+## Screenshot of game
+
+![](https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-02-15%20at%2012.47.47%20PM.png)
+__Team__: Jane Doe, John Doe, Jennifer Doe
+ 
+## Description of game
+
+Lorem ipsum.
