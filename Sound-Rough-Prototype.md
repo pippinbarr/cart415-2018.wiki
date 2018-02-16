@@ -241,3 +241,16 @@ _Team_ : Fadel Ragheb
 ## Description Of Game
 
 The idea behind my game is to have the tanks walk over several parts of a "stage" that are instruments, in order to change the game from a tank shooter, to a sort of live concert event that the tanks are hosting. The picture shows piano keys on the ground, which would play a specific key when rolled on. The idea is to have multiple instruments on a stage setup, (drum set, guitar, trumpet), as well as having idle tanks as audience members. This could have a lot of creative & funny moments amongst 2 players trying to play a song for an audience that could potentially react comedically
+
+# Drop Shot
+ 
+## Screenshot of game
+
+![](http://i67.tinypic.com/29et340.png)
+![](http://i65.tinypic.com/7121yx.png)
+
+__By__: Laura Hirsh
+ 
+## Description of game
+
+In Drop Shot, arcs of color and sound develop as players either attempt to fight one another or find simply solace in the creation of complex interweaving webs of color and sound. The shells instantiate a tone meant to mimic that of a bomb drop sound effect, when layered the sound becomes something more choral or musical and exciting with the additional color ribbon to represent the rise and fall of the sound.
