@@ -228,3 +228,16 @@ __Team__: Patrick Vasile
 ## Description of game
 
 In the times where cameras couldn't record sound, black dialogue boxes were added in to create dialogue where there was a lack of sound. In Silent Tanks, this same effect is created. Silent Tanks, is not only a game, but a recreation of a cinematic experience.
+
+
+# Tank Concert
+
+## Screenshot Of Game
+
+![] (https://i.imgur.com/R7oAYD4.png)
+
+_Team_ : Fadel Ragheb
+
+## Description Of Game
+
+The idea behind my game is to have the tanks walk over several parts of a "stage" that are instruments, in order to change the game from a tank shooter, to a sort of live concert event that the tanks are hosting. The picture shows piano keys on the ground, which would play a specific key when rolled on. The idea is to have multiple instruments on a stage setup, (drum set, guitar, trumpet), as well as having idle tanks as audience members. This could have a lot of creative & funny moments amongst 2 players trying to play a song for an audience that could potentially react comedically
