@@ -14,3 +14,18 @@ Lorem ipsum.
 - Mac build (mandatory): http://provide.a/link/to/your/mac/build
 - Windows build (optional): http://provide.a/link/to/your/windows/build
 - WebGL build (optional): http://provide.a/link/to/your/webgl/build
+
+
+# Sing-Along Shells
+
+__By__: Alexander Kozina
+
+## Screenshot of game
+![](https://i.imgur.com/iV68UXg.png)
+
+## Description of game
+Lorem ipsum.
+
+## Builds
+- Mac build: https://drive.google.com/file/d/1btOy_Pbt7isDTRsI0xfayLoveZjxbJHh/view?usp=sharing
+- Windows build: https://drive.google.com/file/d/1b1vjMm4Rcl3IcvVWUsPMl3OEn6g--5pQ/view?usp=sharing
