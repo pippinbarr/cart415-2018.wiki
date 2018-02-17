@@ -24,7 +24,7 @@ __By__: Alexander Kozina
 ![](https://i.imgur.com/iV68UXg.png)
 
 ## Description of game
-Lorem ipsum.
+In Sing-Along Shells, players alternate between controlling the game's background music - Fortunate Son, by Creedence Clearwater Revival - by moving their tanks backward and forward. In order to shoot a shell at the other player, the player in control of the song must progress or rewind the song until the lyrics being sung match the lyrics currently being displayed on-screen to shoot. And when a player finally manages to shoot a shell, it'll instantiate an orb of fire that instantly kills whatever it touches, and will remain in the place it was instantiated for the remainder of the round, pulsing to any change in the song's levels. Thus, players must be mindful that they don't accidentally back up into an orb when in the middle of a particularly energetic portion of the song!
 
 ## Builds
 - Mac build: https://drive.google.com/file/d/1btOy_Pbt7isDTRsI0xfayLoveZjxbJHh/view?usp=sharing
