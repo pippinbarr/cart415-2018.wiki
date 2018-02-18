@@ -261,4 +261,6 @@ __By__: Simon-Albert Boudreault
 
 * [Mac build](https://github.com/saboudreault/CART415/releases/tag/roughprototype)
 
-We're having fun there, but really what is this mimicking? Are we clapping for the wrong reasons? What if this was fucking disrespectful to some? Why is it always coming back to violence? Play the game, but through different soundscapes that alter the aesthetic output of the game.
+We're having fun there, but really what is this mimicking? Are we clapping for the wrong reasons? What if this was fucking disrespectful to some? Why is it always coming back to violence? 
+
+Play the game, but through different soundscapes that alter the aesthetic output of the game. The central constrain is to leave the actual game untouched.
