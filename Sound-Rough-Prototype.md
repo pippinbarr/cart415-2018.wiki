@@ -254,3 +254,11 @@ __By__: Laura Hirsh
 ## Description of game
 
 In Drop Shot, arcs of color and sound develop as players either attempt to fight one another or find simply solace in the creation of complex interweaving webs of color and sound. The shells instantiate a tone meant to mimic that of a bomb drop sound effect, when layered the sound becomes something more choral or musical and exciting with the additional color ribbon to represent the rise and fall of the sound.
+
+# Happy Murder Machines: The Game
+![](https://answers.unity.com/storage/temp/67522-1.png)
+__By__: Simon-Albert Boudreault
+
+* [Mac build](https://github.com/saboudreault/CART415/releases/tag/roughprototype)
+
+We're having fun there, but really what is this mimicking? Are we clapping for the wrong reasons? What if this was fucking disrespectful to some? Why is it always coming back to violence? Play the game, but through different soundscapes that alter the aesthetic output of the game.
