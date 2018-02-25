@@ -9,15 +9,15 @@ This is a [wiki](https://en.wikipedia.org/wiki/Wiki) as in [Wikipedia](https://w
 - [[People]]
 - Topics  
   - [[Experimental Game Design]]
-  - [[Project|Lights, Camera Project]]
+  - [[Lights, Camera Project]]
     - [[References|Lights, Camera References]]
     - [[Rough Prototypes|Lights, Camera Rough Prototype]]
     - [[Full Prototypes|Lights, Camera Full Prototype]])
-  - [[Project|Sound Project]]
+  - [[Sound Project]]
     - [[References|Sound References]]
     - [[Rough Prototypes|Sound Rough Prototype]]
     - [[Full Prototypes|Sound Full Prototype]])
-  - [[Project|3D Objects Project]]
+  - [[3D Objects Project]]
     - [[References|3D Objects References]]
     - [[Rough Prototypes|3D Objects Rough Prototype]]
     - [[Full Prototypes|3D Objects Full Prototype]]) 
