@@ -79,7 +79,7 @@ For next week:
 
 ---
 
-# Week 06 - 12 February 2018 - [[Sound]] II
+# ~~Week 06 - 12 February 2018 - [[Sound]] II~~
 
 - Kathy!
 - Students lead discussion of [[Sound References]]
@@ -95,7 +95,7 @@ For next week:
 
 ---
 
-# "Reading" week - 19 February 2018 - [[Sound]] III
+# ~~"Reading" week - 19 February 2018 - [[Sound]] III~~
 
 - [[Sound Project]] continues, completed prototype is due next week
 - Share prototype progress with class via email for playtesting and discussion as desired
@@ -105,10 +105,20 @@ For next week:
 
 # Week 07 - 26 February 2018 - [[3D Objects]] I
 
-- Playtesting and class discussion of completed [[Sound Project]] prototypes
-- Pippin leads discussion of 3D Objects (see [[3D Objects References]])
-- The [[3D Objects Project]] is assigned, rough prototype due next week
+- [[Week 07 Schedule]]
+
+- The [[3D Objects Project]] is assigned, [[3D Objects Rough Prototype]] due next week
 - Studio time
+
+For tonight:
+- Make sure you put your full prototype on the [[Sound Full Prototype]] page before midnight
+
+For next week:
+- Complete the [[3D Objects Rough Prototype]]
+- Submit information on the [[3D Objects Rough Prototype]] page
+- Contribute your references to the [[3D Objects References]] page
+- Be ready to help lead and shape the discussion according to your references
+
 
 ---
 
