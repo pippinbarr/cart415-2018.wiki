@@ -217,12 +217,12 @@ __By__: Rebecca Goodine
 ![](https://i.imgur.com/BofKAK3.png)
 
 ## Description of game
-Heart and Soul is a two player game that asks you to make a tank-based piece of choreography seem graceful. Can you keep the duet going, or will you start to improv?
+Heart and Soul is a two player game that asks you to make a tank-based piece of choreography seem graceful. Like learning any new instrument, playing is a bit more like stumbling as you work together to try to make something beautiful. Can you keep the duet going, or will you start to improv?
 
 Controls: Arrow Keys & WASD
 
 ## Build
-[Mac](https://drive.google.com/open?id=1-QbUVXM-Vq_qaYm6UChHehWkAzXIV2HU)
+[Mac](https://drive.google.com/open?id=1a3gTO1NS0QXhnQziW26o3kahD_QS59B7)
 
 [References](https://drive.google.com/open?id=1r4jKlrgmCuVS5YlgF6uOv5lsVDmSlipM_LukbSajpVc)
 
