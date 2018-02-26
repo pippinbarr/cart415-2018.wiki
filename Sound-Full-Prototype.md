@@ -128,7 +128,7 @@ __Team__: Anthony Dupont
 ![](https://github.com/antho247/CART_415/blob/master/Tanks_Flatliner.png)
 
 ## Description of game
-Tanks!: Flatliner, a race against time to stay alive. Players must drive around the map to find and collect health capsules. Once collected, the health capsules disappear and spawn in a random area, also giving you extra time you stay alive. Based around sound, the idea is that the players can’t visually see how much time is left before the clock hits 0. Therefore, the backgrounds sounds are there to hint the player that they are close to death. The sounds include heart beats, breathing, and heat monitors they progressively get faster. How long can you stay alive?
+Tanks!: Flatliner, a race against time to stay alive. Players must drive around the map using the 'WASD' keys to find and collect health capsules. Once collected, the health capsules disappear and spawn in a random area, also giving you extra time for you to stay alive. Based around sound, the idea is that the players can’t visually see how much time is left before the clock hits 0. Therefore, the backgrounds sounds are there to hint the player that they are close to death. The sounds include heart beats, breathing, and heat monitors that progressively get faster.Pressing the 'R' key will reset the game. How long can you stay alive?
 
 ## Build(s)
 - Mac build (mandatory): https://github.com/antho247/CART_415/blob/master/Tanks-Flatliner_2.zip
