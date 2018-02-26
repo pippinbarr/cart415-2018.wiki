@@ -3,7 +3,7 @@
 ## Playtesting instructions
 
 ### Set up
-- __Developers__ (aka students): Set up your prototype so it's ready to play (either as a build or in the editor with maximised display set to on)
+- __Developers__ (aka students): Set up your prototype so it's ready to play (either as a build or in the editor with maximised display set to on). If you don't have a prototype here, you're a playtester.
 - __Playtesters__: Our visitors are our priority playtesters, find a station and sit there. Any remaining stations should be filled by class students, visiting teachers, Pippin, etc.
 - __Developers__: If you have a playtester, remain at your station with them
 
