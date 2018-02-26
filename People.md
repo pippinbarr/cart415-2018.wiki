@@ -91,7 +91,7 @@
 - [Somewhat abandoned video portfolio](http://dougher.wixsite.com/portfolio)
 
 ## Patrick Vasile
-- Process Journal: n/a yet
+- Process Journal: https://github.com/pvasile/CART415/wiki/Process-Journal
 - CART 415 repository/homepage: https://github.com/pvasile/CART415
 - GitHub: https://github.com/pvasile/
 - Twitter: https://twitter.com/patrick_vasile
