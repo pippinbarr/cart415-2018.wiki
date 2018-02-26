@@ -93,7 +93,7 @@ Play as the king tank quelling the revolution. The citizens will try to surround
 __Team__: Vincent Gagnon
 
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://github.com/Skeezy/tanksProtos/blob/master/Forward_Screenshot.png)
 
 ## Description of game
 Lorem ipsum.
