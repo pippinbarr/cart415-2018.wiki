@@ -118,3 +118,17 @@ SPACEBAR to Shoot
 
 ## Build(s)
 - Mac build (mandatory): https://drive.google.com/file/d/1CkYrqgXQPfP5D2NDLBne-9IG17ZF04oV/view?usp=sharing
+
+
+# TANKS!: Flatliner
+
+__Team__: Anthony Dupont
+
+## Screenshot of game
+![](https://github.com/antho247/CART_415/blob/master/Tanks_Flatliner.png)
+
+## Description of game
+Tanks!: Flatliner, a race against time to stay alive. Players must drive around the map to find and collect health capsules. Once collected, the health capsules disappear and spawn in a random area, also giving you extra time you stay alive. Based around sound, the idea is that the players can’t visually see how much time is left before the clock hits 0. Therefore, the backgrounds sounds are there to hint the player that they are close to death. The sounds include heart beats, breathing, and heat monitors they progressively get faster. How long can you stay alive?
+
+## Build(s)
+- Mac build (mandatory): http://provide.a/link/to/your/mac/build
