@@ -54,4 +54,4 @@ __By__: Charles Doucet
 Dialogue is a game about communication. The player controls a little tank in a vast area. Although, the he is not alone. In the middle of the map hovers a strange entity that emit sounds when the player is near. The user has 8 notes that he can play via the number row on the keyboard. The entity reacts and answers to each series of 6 notes that the tank plays. If it understands it, it may begin a conversation. However, must of cases he won't and flee to another location on the map. Finding the correct song sequence is mandatory to progress in a conversation with the entity. Maybe it can be found somewhere...   
 
 ## Builds
-- [Mac build](https://github.com/charlesDouc/CART-415/tree/master/Builds/Dialogue/MAC)
+- [Mac build](https://drive.google.com/open?id=1P9WVkIMxqE38jZjNCdxjefAKDN8tZ7qu)
