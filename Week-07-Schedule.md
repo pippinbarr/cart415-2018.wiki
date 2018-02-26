@@ -40,7 +40,7 @@ __[Independence, Missouri](http://www.pippinbarr.com/games/2016/07/21/independen
   - A retelling of a playing of [The Oregon Trail](https://archive.org/details/msdos_Oregon_Trail_The_1990)
   - Particularly interested in the reification of user-interface elements
 
-_See also_: [Walden](https://www.waldengame.com/), [Firewatch](http://www.firewatchgame.com/), [What Remains of Edith Finch](http://edithfinch.com/), [Everybody's Gone to the Rapture](http://www.thechineseroom.co.uk/games/everybodys-gone-to-the-rapture/), walking simulators in general
+_See also_: [Walden](https://www.waldengame.com/), [Firewatch](http://www.firewatchgame.com/), [What Remains of Edith Finch](http://edithfinch.com/), [Everybody's Gone to the Rapture](http://www.thechineseroom.co.uk/games/everybodys-gone-to-the-rapture/), walking simulators in general, ...
 
 
 ## ... as architecture
@@ -75,7 +75,7 @@ __[v r 3](http://www.pippinbarr.com/2017/03/29/v-r-3/)__
   - A focus on _assets_, specifically [Unity's Simple Water](https://docs.unity3d.com/Manual/HOWTO-Water.html) and [Unity Asset Store Water](https://assetstore.unity.com/search?q=water)
   - Technology as aesthetic, foregrounding the incidental, natural technology, the value of imaginary water, properties of virtual water
 
-_See also_: [The Zium Museum](https://theziumsociety.itch.io/the-zium-museum), [Oikospiel](http://www.oikospiel.com/)
+_See also_: [The Zium Museum](https://theziumsociety.itch.io/the-zium-museum), [Oikospiel](http://www.oikospiel.com/), ...
 
 
 ## ... as technology
@@ -89,3 +89,4 @@ __[Tanks!?](https://github.com/pippinbarr/tankses-ii)__
   - Fragility/robustness of play, showing the order of design through _entropy_
   - HELP ME!
 
+_See also_: [else Heart.Break()](http://elseheartbreak.com/), [Scale](http://www.scale-game.com/), ...
