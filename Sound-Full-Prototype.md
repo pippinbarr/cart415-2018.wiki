@@ -55,3 +55,18 @@ Dialogue is a game about communication. The player controls a little tank in a v
 
 ## Builds
 - [Mac build](https://drive.google.com/open?id=1P9WVkIMxqE38jZjNCdxjefAKDN8tZ7qu)
+
+# Death of a World
+
+__Team__: Roberto Gutierrez
+
+## Screenshot of game
+![](https://answers.unity.com/storage/temp/67522-1.png)
+
+## Description of game
+Escape before the world ends! You are a Soldier stuck in some sort of purgatory, So you must escape the plane of existence through the world tree at it's center. But you are obstructed from doing so by representations of your past as Tanks that patrol the area and track you down if you make noise near them or the other escaping Spirits call out to them. Better be quick!
+
+## Build(s)
+- Mac build (mandatory): http://provide.a/link/to/your/mac/build
+- Windows build (optional): http://provide.a/link/to/your/windows/build
+- WebGL build (optional): http://provide.a/link/to/your/webgl/build
