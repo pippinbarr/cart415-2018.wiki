@@ -76,9 +76,10 @@ The resulting prototype should be "self-explanatory" in the sense that the innov
 __Submission__: You must provide screenshot, a brief description and a link to a Mac build of your prototype on the [[Sound Full Prototype]] page by 11:59PM on the due date (if you're working in Windows you may need to install the Mac build module for Unity). You will present your prototype in class for a playtesting session (this can be in editor).
 
 Full prototypes will graded:
-- __Excellent__ (A+): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
-- __Good__ (B+): prototype is an interesting take on the brief with sufficient technical, conceptual, and aesthetic work to get across its idea quite well
-- __Adequate__ (C+): prototype works, but is a minimal interpretation of the brief with not much technical or conceptual effort
+- __Excellent__ (A range): prototype is surprisingly engaging and represents thorough and creative work with the materials to convey a specific effect/idea/emotion/experience particularly well
+- __Good__ (B range): prototype is an interesting take on the brief with sufficient technical, conceptual, and aesthetic work to get across its idea quite well
+- __Adequate__ (C range): prototype works, but is a minimal interpretation of the brief with not much technical or conceptual effort
+- __Poor__ (D range): prototype exists, but represents an extremely low effort and has more or less no conceptual strength
 - __Fail__ (F): prototype was not ready for the playtest, too broken to play, or so minimal that it displays a total lack of effort and imagination
 
 __Remember__ that you will have time during the [[Final Project]] to further polish your work to a releaseable state, so for this project focus only on polish/improvements that are key to conveying your core ideas.
