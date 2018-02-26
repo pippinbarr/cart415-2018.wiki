@@ -227,3 +227,12 @@ Controls: Arrow Keys & WASD
 [References](https://drive.google.com/open?id=1r4jKlrgmCuVS5YlgF6uOv5lsVDmSlipM_LukbSajpVc)
 
 [Lets Play ft. Tom Hanks](https://www.youtube.com/watch?v=LzvrzLJxnko)
+
+# Tanks Sound Iteration
+__By__: Teagan Alfonso-Francis
+![](https://i.imgur.com/lkpx820.png)
+For this iteration of Tanks, I was inspired by radio transmissions and mass hysteria (and radio being used as a tool for violence- which has a strange and grim history).  My iteration is more of a meandering experience with no explicit direction given to the player and no signal that they have won or lost.  Using clips from the original radio broadcast of Orson Welles “War of the Worlds” several “Radio Tanks” emit soundbites of performed information (sounds of panic, aliens, scientists, and reporters).  The player is no longer explicitly in a tank, and has no body, leaving the player to determine who they are in this scene, as well as setting up a binary within the game.  There is the player and the “others” (The tanks).  The player is encouraged to evade the sounds that berate them and seek out moments of silence, by moving away from the Radio Tanks.  However, these moments of silence are always interrupted by the Radio Tanks which continually follow the player.  Hopefully the game provokes players to think about the kind of information we hear, how we hear it and having to navigate seas of noise and (mis)information.
+
+## Builds
+
+
