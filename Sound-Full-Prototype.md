@@ -152,7 +152,7 @@ https://drive.google.com/open?id=10xHM9JXhT8B76WloIRwHFuPbRRBCxtgC
 __Team__: Sam Bourgault
 
 ## Screenshot of game
-![]()
+![](https://github.com/sambourgault/cart415/blob/master/soundai.png)
 
 ## Description of game
 The game is divided in a prelude and an opera.
