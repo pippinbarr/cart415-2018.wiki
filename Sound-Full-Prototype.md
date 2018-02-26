@@ -61,10 +61,11 @@ Dialogue is a game about communication. The player controls a little tank in a v
 __Team__: Roberto Gutierrez
 
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://i.imgur.com/bie3NJ5.jpg)![](https://i.imgur.com/plz0MOg.jpg)
+![](https://i.imgur.com/1Mrv0D9.jpg)![](https://i.imgur.com/RIn96Cs.jpg)
 
 ## Description of game
-Escape before the world ends! You are a Soldier stuck in some sort of purgatory, So you must escape the plane of existence through the world tree at it's center. But you are obstructed from doing so by representations of your past as Tanks that patrol the area and track you down if you make noise near them or the other escaping Spirits call out to them. Better be quick!There is a time limit for the worlds to end,so navigate the forested areas to escape before the warning sounds. 
+Escape before the world ends! You are a Soldier stuck in some sort of purgatory, So you must escape the plane of existence through the world tree at it's center. But you are obstructed from doing so by representations of your past as Tanks that patrol the area and track you down if you make noise near them or the other escaping Spirits call out to them. Better be quick!There is a time limit for the worlds to end,so navigate the forested areas to escape before the warning sounds. WASD controls and Space for jump.
 
 Shader Code provided by Joyce[MinionsArt] _(@minionsart)[https://twitter.com/minionsart?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor]_ on twitter. All credit for it lies with her. Check out her great tutorials.
 
