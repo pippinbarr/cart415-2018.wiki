@@ -82,11 +82,13 @@ __Team__: Joshua Murphy
 ## Description of game
 The citizens are coming to overthrow you with their rallying song, and all your have to defend yourself is violence!
 
-Play as the king tank quelling the revolution. The citizens will try to surround you, and the volume of their song will weaken you until your rule collapses. You can shoot them or run them over, but their song becomes more powerful as their numbers grow. 
+Play as the king tank quelling the revolution. The citizens will try to surround you, and the volume of their song will weaken you until your rule collapses. You can shoot them or run them over, but their song becomes more powerful as they approach you and their numbers grow. 
+
+(Use WASD to move and SPACE to shoot)
 
 ## Build(s) [Minimum ONE of these formats that works!]
-- Mac build: https://github.com/jcfmurphy/415-Builds/releases/download/TanksMiserables/Full.Prototype.-.Tanks.Miserables.Mac.zip.zip
-- Windows build: https://github.com/jcfmurphy/415-Builds/releases/download/TanksMiserables/Full.Prototype.-.Tanks.Miserables.Windows.zip.zip
+- Mac build: https://github.com/jcfmurphy/415-Builds/releases/download/TanksMiserables/Full.Prototype.-.Tanks.Miserables.-.Mac.zip
+- Windows build: https://github.com/jcfmurphy/415-Builds/releases/download/TanksMiserables/Full.Prototype.-.Tanks.Miserables.-.Windows.zip
 
 # Forward
 
