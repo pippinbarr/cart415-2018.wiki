@@ -36,3 +36,35 @@
 - [How to make cool stuff in Unity](http://workshops.ko-opmode.com/)
 - [A Crash Course to Writing Custom Unity Shaders!](https://www.youtube.com/watch?v=3penhrrKCYg)
 - [Creating and editing Terrains](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html)
+
+# Alexander Kozina's 3D Objects References
+
+## Words
+
+- James Clinton Howell. _[Driving Off the Map | A Formal Analysis of Metal Gear Solid 2](http://www.deltaheadtranslation.com/MGS2/)_
+
+This excellent series goes in-depth into how Metal Gear Solid 2: Sons of Liberty utilizes the physical and mental “maps” of the original Metal Gear Solid to subvert its tropes and characters. While not all of it is specifically devoted to discussing the physicality of the spaces in 2 versus those of 1, the parts that do (such as one part, which discusses how the physical space in which Snake fights Vulcan Raven in 1 is re-used and corrupted for Raiden’s Fight against Fatman in 2) provide strong examples of how familiar video game spaces and objects can be re-contextualized to have vastly different meanings than what was originally intended.
+
+- Dan Merill. _[The Message of Majora's Mask](https://www.zeldadungeon.net/the_message_of_majoras_mask1/)_
+
+This article, like the entry above, discusses The Legend of Zelda: Majora’s Mask from a wide variety of angles, but features a very meaningful part at the beginning in which the author discusses how the layout and choice of objects in one of the game’s latter areas suggest a deeper, darker meaning that what is visible on the surface. It’s a great illustration of the power of environmental storytelling through 3D objects in what would otherwise seem a fairly benign environment.
+
+## Games
+
+- Giant Sparrow. _[The Unfinished Swan](https://youtu.be/lfBTc9McKrk?t=1m13s)_
+
+The Unfinished Swan begins with the player in a seemingly empty world. Upon tossing paint around, it’s revealed that in fact, the player is inside of an entirely white world, one whose physical presence is brought to life by how much the player “paints” it into existence. As the game progresses, the world gradually becomes more visible without the player’s paint, and the player gains different abilities in place of their ability to paint. But for its first few levels, The Unfinished Swan is a great example of the physicality of a game’s world and the objects within it being (in a way) dictated by the player’s actions, without the objects themselves actually changing.
+
+- Kojima Productions. _[P.T.](https://youtu.be/bjDmGGtglEY?t=57s)_
+
+P.T. (Playable Teaser/Silent Hills) is a horror game that features a single corridor that the player goes through in a seemingly endless loop. At first the effect is not super interesting; at most, it might even be a bit irritating, as the player hopes they could escape the hallway’s confines. But overtime, the more and more the player passes through it, the more they become sensitive to the hallway’s composition – its normal layout becomes so ingrained in their memory, that the moment something changes, it’s both shocking, and commands attention – because in P.T.’s world, where there is an extremely limited economy of space, any object that suddenly appears or disappears must have an important justification for being there.
+
+## Videos
+
+- Shesez. _[Boundary Break: Good Golly! Low Poly?](https://www.youtube.com/watch?v=DDV9hG4LIX8)_
+
+- Shesez. _[Boundary Break: Off Camera Secrets | Crash Bandicoot](https://www.youtube.com/watch?v=MFtuEQQ2mjk)_
+
+Boundary Break is a YouTube series in which classic games are explored beyond the boundaries that their developers intended them to be explored, by taking the each game’s camera into areas that it was not normally intended to go. As a result, the series’ narrator, Shesez, in able to explore all sorts of instances in which creators used the 3D objects in their games in clever ways, in order to get a specific effect out of them that would not be too energy-intensive. In addition to being extremely entertaining and informative, I believe that the effects demonstrated in these videos have incredible potential as concepts that could be further explored/subverted for our 3D objects prototype. If anyone is having difficulties coming up with clever things to do with their 3D objects, check this series out!
+
+(While all the videos in the series are worth watching, I specifically provided links to a video about Low Poly textures in several games, and a video about the first Crash Bandicoot game, as I felt that those videos in particular had a lot of interesting content in them).
