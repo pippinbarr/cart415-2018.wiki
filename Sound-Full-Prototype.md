@@ -100,3 +100,20 @@ Lorem ipsum.
 ## Build(s)
 - Mac build (mandatory): http://provide.a/link/to/your/mac/build
 
+# Silent Tanks
+
+__Team__: Patrick Vasile
+
+## Screenshot of game
+![](to be added)
+
+## Description of game
+Silent Tanks. Enjoy a recreation of silent films in a game! This game was inspired by **Charlie Chaplin's** style of slapstick comedic films. Playing on the aspect of silent films, on screen prompts will be displayed based on the aspects of sound that would be found in the un modded version of the game. This game also uses the aspect of the wonky AI that we've come to love as a source of comedy for the game. This game also features "**Scott Joplin's - The Entertainer**" as background music, a piece of music very famous of the silent film movement. 
+
+Controls
+
+WASD for Movement
+SPACEBAR to Shoot
+
+## Build(s)
+- Mac build (mandatory): https://drive.google.com/file/d/1CkYrqgXQPfP5D2NDLBne-9IG17ZF04oV/view?usp=sharing
