@@ -47,7 +47,7 @@ _See also_: [Walden](https://www.waldengame.com/), [Firewatch](http://www.firewa
 
 __[v r 1](http://www.pippinbarr.com/2016/05/19/v-r-1/)__
   - [Gregor Schneider](https://en.wikipedia.org/wiki/Gregor_Schneider)
-    - [u r 1]() ([video of u r 1 at 2001 Venice Biennale](https://youtu.be/GRpHhuxBZVk?t=508)), [totes haus u r](https://en.wikipedia.org/wiki/Gregor_Schneider#The_"Haus_u_r") ([video of installation at 2001 Venice Biennale](https://youtu.be/GRpHhuxBZVk?t=46)), [Die Familie Schneider](https://vimeo.com/145131162)
+    - [totes haus u r](https://en.wikipedia.org/wiki/Gregor_Schneider#The_"Haus_u_r") ([video of installation at 2001 Venice Biennale](https://youtu.be/GRpHhuxBZVk?t=46)), u r 1 (a room inside totes haus u r, [video of u r 1 at 2001 Venice Biennale](https://youtu.be/GRpHhuxBZVk?t=508)), [Die Familie Schneider](https://vimeo.com/145131162)
   - How to translate these ideas of change, duplication, reconfiguration into digital medium where duplication and construction are trivial in some ways
 
 _See also_: [BPOS](https://moshelinke.itch.io/brutalism-prelude-on-stone), every Assassin's Creed game
