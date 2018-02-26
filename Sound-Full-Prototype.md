@@ -29,3 +29,16 @@ In Sing-Along Shells, players alternate between controlling the game's backgroun
 ## Builds
 - Mac build: https://drive.google.com/file/d/1btOy_Pbt7isDTRsI0xfayLoveZjxbJHh/view?usp=sharing
 - Windows build: https://drive.google.com/file/d/1b1vjMm4Rcl3IcvVWUsPMl3OEn6g--5pQ/view?usp=sharing
+
+# SHELLS!
+
+__By__: Steven Sych
+
+## Screenshot of game
+[Screenshot 1](https://drive.google.com/open?id=1OqYWv4Am6Uc88lezxAyqwQq3YmjcTijO)
+
+## Description of game
+SHELLS! Explores the religious life of shells. Three shell dancers move rhythmically to the beat (of heavily modified version of the TANKS! theme), while the opaque lines of an incantation appear on the bottom. The dances, the incantation, and dancer positions are all subject to chance. Neither the shells nor the player have control, though the player can shoot another shell by pressing 'space' and quit the game with 'esc'.
+
+## Builds
+- Mac build: https://drive.google.com/open?id=18MCXj7et65OLwm0aDzNIQIQgqx4-PokV
