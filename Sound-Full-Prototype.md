@@ -132,3 +132,17 @@ Tanks!: Flatliner, a race against time to stay alive. Players must drive around 
 
 ## Build(s)
 - Mac build (mandatory): http://provide.a/link/to/your/mac/build
+
+# Pulse
+
+__Team__: Janos Bocsi
+
+## Screenshot of game
+![](https://imgur.com/H8Gb3QA.png)
+
+## Description of game
+This is an experimental game where the player uses sound to navigate around danger. as your heart beat gets louder and faster you are approaching danger. 
+
+## Build(s)
+
+https://drive.google.com/open?id=10xHM9JXhT8B76WloIRwHFuPbRRBCxtgC
