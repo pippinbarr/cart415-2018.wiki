@@ -105,7 +105,7 @@ Lorem ipsum.
 __Team__: Patrick Vasile
 
 ## Screenshot of game
-![](https://raw.githubusercontent.com/pvasile/CART415/master/Silent_Tanks_Start.png)(https://raw.githubusercontent.com/pvasile/CART415/master/Silent_Tanks_Play.png)
+![](https://raw.githubusercontent.com/pvasile/CART415/master/Silent_Tanks_Start.png)![](https://raw.githubusercontent.com/pvasile/CART415/master/Silent_Tanks_Play.png)
 
 ## Description of game
 Silent Tanks. Enjoy a recreation of silent films in a game! This game was inspired by **Charlie Chaplin's** style of slapstick comedic films. Playing on the aspect of silent films, on screen prompts will be displayed based on the aspects of sound that would be found in the un modded version of the game. This game also uses the aspect of the wonky AI that we've come to love as a source of comedy for the game. This game also features "**Scott Joplin's - The Entertainer**" as background music, a piece of music very famous of the silent film movement. 
