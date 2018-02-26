@@ -206,3 +206,22 @@ This game sources dialogue from many a news cast report regarding missile firing
 
 ## Build(s)
 - Mac build (coming soon):
+
+# Heart and Soul
+
+__By__: Rebecca Goodine
+
+## Screenshot of game
+![](https://i.imgur.com/BofKAK3.png)
+
+## Description of game
+Heart and Soul is a two player game that asks you to make a tank-based piece of choreography seem graceful. Can you keep the duet going, or will you start to improv?
+
+Controls: Arrow Keys & WASD
+
+## Build
+[Mac](https://drive.google.com/open?id=1-QbUVXM-Vq_qaYm6UChHehWkAzXIV2HU)
+
+[References](https://drive.google.com/open?id=1r4jKlrgmCuVS5YlgF6uOv5lsVDmSlipM_LukbSajpVc)
+
+[Lets Play ft. Tom Hanks](https://www.youtube.com/watch?v=LzvrzLJxnko)
