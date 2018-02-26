@@ -14,7 +14,7 @@
   - __Playtester__: play the game and think about it, especially in terms of its approach to sound
 - Feedback process:
   - __Developer__: when the tester has finished, explain to them what you were trying to do with the game
-  - __Playtester__: tell the developer specific things you appreciated about the prototype and ask them questions about their approach to the design and sound
+  - __Playtester__: tell the developer specific things you appreciated about the prototype and ask them questions about their approach to the design and sound. Try to avoid telling them what _you_ would have done differently unless they ask you about it.
   - __Developer__: ask the playtester any questions you have based on your observations and their feedback, take notes!
 
 ### Next game!
