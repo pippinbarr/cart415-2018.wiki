@@ -87,4 +87,5 @@ __[Tanks!?](https://github.com/pippinbarr/tankses-ii)__
   - The idea of traversing this space to see the seams, alternatives
   - Huge problem of showing traversal in human-readable form (we've talked about this already)
   - Fragility/robustness of play, showing the order of design through _entropy_
+  - HELP ME!
 
