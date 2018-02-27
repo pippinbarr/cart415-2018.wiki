@@ -87,8 +87,11 @@ Connected to Brecht, Oikospiel uses a similar 'alienation' effect on its audienc
 
 ## Games
 
+- [_Portal_](https://www.youtube.com/watch?v=0P2dzIa6pZY)
+_Portal_ garnered a lot of attention for its namesake mechanic, but the portals are only so fun to play with because of the carefully-constructed 3D levels. The portals allow you to reorient the space and redirect momentum so that you may reach places that appear at first glance to be unreachable. 
+
 - [_Antichamber_](https://youtu.be/LIxXb8jKqmM?t=20s)
 
-This mind-bending puzzle game puts the player in levels that do not conform to the natural laws of Euclidian space. _Antichamber_ problematizes the navigation of 3D game worlds that has become second nature to so many gamers and, in so doing, pushes the player to ponder the game space rather than just passing through it.
+A spiritual successor to _Portal_, this mind-bending puzzle game puts the player in levels that do not conform to the natural laws of Euclidian space. _Antichamber_ problematizes the navigation of 3D game worlds that has become second nature to so many gamers and, in so doing, pushes the player to ponder and experiment with the game space rather than just passing through it.
 
 To be continued...
