@@ -280,8 +280,8 @@ __By__: Edwin Lucu
 
 ## Description of game
 A new take on Tanks! mixed in with the basis of DDR to create a new game that is challenging, rhythmic and destructive.
-See how much points you can gather in the chaotic world of TankMania!
+See how much points you can gather in the chaotic world of TankMania! Use WASD to fire shells at incoming debris.
 
 ## Build(s)
-- Mac build (mandatory): https://www.dropbox.com/s/uucio2kiieas6qw/MacBuild.app.zip?dl=0
-- Windows build (optional): https://www.dropbox.com/s/n3ugi4ngnb0xxpb/Build.zip?dl=0
+- Mac build: https://www.dropbox.com/s/uucio2kiieas6qw/MacBuild.app.zip?dl=0
+- Windows build: https://www.dropbox.com/s/n3ugi4ngnb0xxpb/Build.zip?dl=0
