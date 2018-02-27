@@ -251,3 +251,21 @@ This is a 2 player tank concert game. The tanks have decided to take a break for
 ## Build(s)
 - Mac build: https://drive.google.com/file/d/1zXVzXyAGXEXEcQxm4FmFNuB4vWsCK8Oc/view
 
+
+# Ecosystem
+
+__By__: Mélina Lopez-Racine
+
+## Screenshot of game
+![](https://i.imgur.com/zXVu8KP.jpg)
+
+## Description of "game"
+The player *may* interact (click and/ or drag) only with the tanks whose lights are on, by clicking the left mouse button. The player *may* also only listen to the initial ambient soundtrack. There are no bad interactions, only slightly different experiences.
+
+If the player ever decided to interact, the Tanks will be rip of the mass, and scream. This prototype seeks to create a dissonance between the visual and the sounds, by pairing the (human) screams with the tanks. When a tank hits the ground, it abruptly breaks down. Then a manifestation of the vehicle is visible. It will lament and judge the player, since they are the cause of the destruction of the initial ecosystem. *If* all the tanks are destroyed, there is nothing left to do, but to contemplate the result of the player's actions.
+
+Press the spacebar to reset.
+
+## Build
+- Windows build: https://drive.google.com/open?id=1RSTrVWU4vV1f_FPlQk-Q7lD9BaMcj2hq
+
