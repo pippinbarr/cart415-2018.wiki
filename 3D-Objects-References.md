@@ -89,7 +89,7 @@ Connected to Brecht, Oikospiel uses a similar 'alienation' effect on its audienc
 
 - [_Portal_](https://www.youtube.com/watch?v=0P2dzIa6pZY)
 
-_Portal_ garnered a lot of attention for its namesake mechanic, but the portals are only so fun to play with because of the carefully-constructed 3D levels. The portals allow you to reorient the space and redirect momentum so that you may reach places that appear at first glance to be unreachable. The spaces are also instrumental in the unfolding of the game's narrative. Suspicions about the intentions of the voice guiding the player forward are confirmed by messages scrawled on hidden walls.
+_Portal_ garnered a lot of attention for its namesake mechanic, but the portals are only so fun to play with because of the carefully-constructed 3D levels. The portals allow you to reorient the space and redirect momentum so that you may reach places that appear at first glance to be unreachable. The spaces are also used for exposition, and are instrumental in fueling the player's suspicions about the "helpful" voice guiding them through the game.
 
 - [_Antichamber_](https://youtu.be/LIxXb8jKqmM?t=20s)
 
