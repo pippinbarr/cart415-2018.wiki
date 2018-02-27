@@ -271,3 +271,17 @@ Press the spacebar to reset.
 ## Build
 - Windows build: https://drive.google.com/open?id=1RSTrVWU4vV1f_FPlQk-Q7lD9BaMcj2hq
 
+# TankMania
+
+__By__: Edwin Lucu
+
+## Screenshot of game
+![](https://i.imgur.com/SzIlxLK.png)
+
+## Description of game
+A new take on Tanks! mixed in with the basis of DDR to create a new game that is challenging, rhythmic and destructive.
+See how much points you can gather in the chaotic world of TankMania!
+
+## Build(s)
+- Mac build (mandatory): https://www.dropbox.com/s/uucio2kiieas6qw/MacBuild.app.zip?dl=0
+- Windows build (optional): https://www.dropbox.com/s/n3ugi4ngnb0xxpb/Build.zip?dl=0
