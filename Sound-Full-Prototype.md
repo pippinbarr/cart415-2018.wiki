@@ -287,7 +287,7 @@ See how much points you can gather in the chaotic world of TankMania! Use WASD t
 - Windows build: https://www.dropbox.com/s/n3ugi4ngnb0xxpb/Build.zip?dl=0
 
 # Bouncy!
-![](https://imgur.com/YexypVs)
+![](https://i.imgur.com/YexypVs.png)
 By: Dougy Hérard
 
 ## Description of game
