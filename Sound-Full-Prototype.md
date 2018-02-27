@@ -98,9 +98,9 @@ __Team__: Vincent Gagnon
 ![](https://github.com/Skeezy/tanksProtos/blob/master/Forward_Screenshot.png)
 
 ## Description of game
-Lorem ipsum.
+Explore this very linear environment with WASD keys. Forward, is a game where you need to go forward to unveil its story. Adventure yourself in this weird and long ravine that has an interesting and intriguing soundscape.
 
-## Build(s)
+## Build
 - Mac build: https://github.com/Skeezy/tanksProtos/blob/master/Forward_Final.build.zip
 
 # Silent Tanks
