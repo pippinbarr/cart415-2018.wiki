@@ -82,3 +82,13 @@ Bertolt Brecht was a 20th century (east) German playwright. His interests lay at
 - [Oikospiel](https://www.pastemagazine.com/articles/2017/04/the-socialist-surrealist-oikospiel-has-a-wild-visi.html)
 
 Connected to Brecht, Oikospiel uses a similar 'alienation' effect on its audience. Its models are janky and ill matched, and often representing of things that seem out of place; its lighting is occasionally too dark and sometimes completely blown out; it is almost never clear what the story is or what you're supposed to do. Yet the result is not something totally aleatoric or without meaning. Instead holds together with a mood of playful criticalness, something that seems appropriate given that it very much thinks about games as constructed objects. 
+
+# Joshua Murphy's 3D Objects References
+
+## Games
+
+- [_Antichamber_](https://youtu.be/LIxXb8jKqmM?t=20s)
+
+This mind-bending puzzle game puts the player in levels that do not conform to the natural laws of Euclidian space. _Antichamber_ problematizes the navigation of 3D game worlds that has become second nature to so many gamers and, in so doing, pushes the player to ponder the game space rather than just passing through it.
+
+To be continued...
