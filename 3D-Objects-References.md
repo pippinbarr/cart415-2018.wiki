@@ -97,7 +97,7 @@ A spiritual successor to _Portal_, this mind-bending puzzle game puts the player
 
 ## Articles
 
-Polansky, Lana. ["The Poetry of Created Space".](https://web.archive.org/web/20150502082451/http:/www.bitcreature.com/criticism/the-poetry-of-created-space/)
+* Polansky, Lana. ["The Poetry of Created Space".](https://web.archive.org/web/20150502082451/http:/www.bitcreature.com/criticism/the-poetry-of-created-space/)
 
 A blog post about how game spaces can be embedded with narrative.
 
