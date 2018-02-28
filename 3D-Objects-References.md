@@ -95,6 +95,10 @@ _Portal_ garnered a lot of attention for its namesake mechanic, but the portals 
 
 A spiritual successor to _Portal_, this mind-bending puzzle game puts the player in levels that do not conform to the natural laws of Euclidian space. _Antichamber_ problematizes the navigation of 3D game worlds that has become second nature to so many gamers and, in so doing, pushes the player to ponder and experiment with the game space rather than just passing through it.
 
+- [No Man's Sky](https://www.youtube.com/watch?v=nLtmEjqzg7M)
+
+_No Man's Sky_ has received a lot of hate for failing to live up to its massive hype, but it is remarkable for the scale of its procedurally-generated universe. Its development was both a technological achievement and a cautionary tale. After a relatively short while, the species, ships, and planets feel repetitive even though they are all different. The massive variety of worlds and wildlife was little appreciated because that variety had no meaningful impact on gameplay, and often not enough impact on the "feel" of different locations. 
+
 ## Words
 
 * Jenkins, Henry. ["Game Design as Narrative Architecture".](http://homes.lmc.gatech.edu/~bogost/courses/spring07/lcc3710/readings/jenkins_game-design.pdf)
