@@ -305,3 +305,15 @@ A "scene collage". Intended as an experimental piece to recreate the atmosphere 
 
 ## Build(s)
 - Windows build: https://drive.google.com/file/d/1wP7QX3AjKzXv2oCU0Ap1fKWgQZZTsXlq/view?usp=sharing
+
+
+# Pathways
+![](https://i.imgur.com/eNhgrat.png)
+By: Vito Lapolla
+
+## Description of game
+Follow the eerie paths without getting lost until reaching your enemy on the opposite side. Stay on path or you will have no choice but to surrender to your own bullets. Hear your enemy as you get closer to him and when hitting a dead end.
+
+## Build(s)
+- [Mac build](http:vit.ooo/415/Pathways.zip)
+
