@@ -103,7 +103,7 @@ _No Man's Sky_ has received a lot of hate for failing to live up to its massive 
 
 * Jenkins, Henry. ["Game Design as Narrative Architecture".](http://homes.lmc.gatech.edu/~bogost/courses/spring07/lcc3710/readings/jenkins_game-design.pdf)
 
-A seminal article that attempted to bridge the gap between the ludologists and narratologists by proposing that games are "spaces ripe with narrative possibility." Jenkins discusses spatial stories and environmental storytelling in games as part of a tradition of "spatial stories" (e.g. The Odyssey, Lord of the Rings).
+A seminal article that attempted to bridge the gap between the ludologists and narratologists by proposing that games are "spaces ripe with narrative possibility." Jenkins discusses environmental storytelling in games as part of a tradition of "spatial stories" (e.g. The Odyssey, Lord of the Rings). He notes four ways in which environmental storytelling operates: 1) evoking pre-existing narrative associations, 2) providing a stage upon which narrative events are enacted, 3) embedding narrative information within their mise-en-scene, and 4) providing resources for creating emergent narratives.
 
 * Polansky, Lana. ["The Poetry of Created Space".](https://web.archive.org/web/20150502082451/http:/www.bitcreature.com/criticism/the-poetry-of-created-space/)
 
