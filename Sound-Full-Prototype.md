@@ -295,3 +295,13 @@ In this simulation, the player is brought in a playground of plushy objects in t
 
 ## Build(s)
 - Windows build: https://www.dropbox.com/s/k8bgyj99nktparf/Build.zip?dl=0
+
+# Violet
+![](https://i.imgur.com/Hnr7Yzh.png)
+By: Pandora Alcorn
+
+## Description of game
+A "scene collage". Intended as an experimental piece to recreate the atmosphere of shoegaze music in a game environment. Play as a tank and follow the spatialized sounds to create a duplicate of yourself in another world. Hopelessly follow past iterations of yourself into the abyss to reveal more cacophonous layers and dimensions!
+
+## Build(s)
+- Windows build: https://drive.google.com/file/d/1wP7QX3AjKzXv2oCU0Ap1fKWgQZZTsXlq/view?usp=sharing
