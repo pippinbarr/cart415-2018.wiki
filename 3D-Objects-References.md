@@ -107,6 +107,6 @@ A seminal article that attempted to bridge the gap between the ludologists and n
 
 * Polansky, Lana. ["The Poetry of Created Space".](https://web.archive.org/web/20150502082451/http:/www.bitcreature.com/criticism/the-poetry-of-created-space/)
 
-A blog post about how game spaces can be embedded with narrative.
+A short blog post that looks at a couple of examples of environmental storytelling, focusing particularly on narrative information embedded within mise-en-scene. 
 
 To be continued...
