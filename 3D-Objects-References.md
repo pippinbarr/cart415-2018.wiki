@@ -99,6 +99,10 @@ A spiritual successor to _Portal_, this mind-bending puzzle game puts the player
 
 _No Man's Sky_ has received a lot of hate for failing to live up to its massive hype, but it is remarkable for the scale of its procedurally-generated universe. Its development was both a technological achievement and a cautionary tale. After a relatively short while, the species, ships, and planets feel repetitive even though they are all different. The massive variety of worlds and wildlife was little appreciated because that variety had no meaningful impact on gameplay, and often not enough impact on the "feel" of different locations. 
 
+- [Super Stardust HD](https://www.youtube.com/watch?v=-UPZ3L_MMJ0)
+
+There is a pleasure to maintaining forward momentum that is present and encouraged in many games (e.g. racing games, the Sonic The Hedgehog franchise). One of the nuisances of the original TANKS! game is that it is easy to drive into an obstacle and get stuck, then have to back up (and likely back into another obstacle). This makes it difficult to maintain momentum for long enough to feel this pleasure. Removing obstacles from the map makes it easier for the player to avoid getting stuck, but the game still requires a limited space so that one tank cannot just continually run away from the other. _Super Stardust HD_ provides an interesting solution to this problem by situating the game on the surface of a sphere, resulting in a space that is both small and unbounded. The player can forever maintain their forward momentum, but they cannot escape from conflict.
+
 ## Words
 
 * Jenkins, Henry. ["Game Design as Narrative Architecture".](http://homes.lmc.gatech.edu/~bogost/courses/spring07/lcc3710/readings/jenkins_game-design.pdf)
@@ -108,5 +112,3 @@ A seminal article that attempted to bridge the gap between the ludologists and n
 * Polansky, Lana. ["The Poetry of Created Space".](https://web.archive.org/web/20150502082451/http:/www.bitcreature.com/criticism/the-poetry-of-created-space/)
 
 A short blog post that looks at a couple of examples of environmental storytelling, focusing particularly on narrative information embedded within mise-en-scene. 
-
-To be continued...
