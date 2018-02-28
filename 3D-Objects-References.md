@@ -95,7 +95,11 @@ _Portal_ garnered a lot of attention for its namesake mechanic, but the portals 
 
 A spiritual successor to _Portal_, this mind-bending puzzle game puts the player in levels that do not conform to the natural laws of Euclidian space. _Antichamber_ problematizes the navigation of 3D game worlds that has become second nature to so many gamers and, in so doing, pushes the player to ponder and experiment with the game space rather than just passing through it.
 
-## Articles
+## WORDS
+
+* Jenkins, Henry. ["Game Design as Narrative Architecture".](http://homes.lmc.gatech.edu/~bogost/courses/spring07/lcc3710/readings/jenkins_game-design.pdf)
+
+A seminal article that attempted to bridge the gap between the ludologists and narratologists by proposing that games are "spaces ripe with narrative possibility." Jenkins discusses spatial stories and environmental storytelling in games as part of a tradition of "spatial stories" (e.g. The Odyssey, Lord of the Rings).
 
 * Polansky, Lana. ["The Poetry of Created Space".](https://web.archive.org/web/20150502082451/http:/www.bitcreature.com/criticism/the-poetry-of-created-space/)
 
