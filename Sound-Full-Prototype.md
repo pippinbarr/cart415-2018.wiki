@@ -206,10 +206,10 @@ __Team__: Laura Hirsh
 ![](http://i66.tinypic.com/kegak2.png)
 
 ## Description of game
-This game sources dialogue from many a news cast report regarding missile firings, war related destruction and death in association with tanks and missiles. As the shells are fired, a tone meant to mimic that of a game referenced bomb shell begins and is soon followed by news cast dialogue. In addition to the sound, a spectrograph coloured trail travels with the sound and is intended to represent the projection path lines of those in the background scene. The background is a projectile map illustrating the math behind targeting. With each new shell fired, the sound layers upon itself to an extent that is overwhelming and causes the words to garble one another. My intention for this was in simulating the saturation of news, especially in regards to matters related to war and missiles. With every source reporting at once and with all saying one thing or another based on their own bias, one can grow easily overwhelmed. If players make the decision not to shoot, the catastrophic news will cease and the players will begin to hear the sound of their heartbeat once more.
+This multiplayer game sources dialogue from many a news cast report regarding missile firings, war related destruction and death in association with tanks and missiles. As the shells are fired, a tone meant to mimic that of a game bomb shell sound effect begins at a random pitch and is soon followed by news cast dialogue. In addition to the sound, a spectrograph coloured trail travels with the sound and is intended to represent the projection path lines of those in the background scene. The background is a projectile map illustrating the math behind targeting. With each new shell fired, the sound layers upon itself to an extent that is overwhelming and causes the words to garble one another. My intention for this was in simulating the saturation of news, especially in regards to matters related to war and missiles. With every source reporting at once and with all saying one thing or another based on their own bias, one can grow easily overwhelmed. If players make the decision not to shoot, the catastrophic news will cease and the players will begin to hear the sound of their heartbeat once more.
 
 ## Build(s)
-- Mac build: https://drive.google.com/file/d/1AEmes2RXzsaea3MJ920k5o5iU7oxdPO9/view?usp=sharing
+- Mac build: https://drive.google.com/file/d/1lTvrwgherh2hHYkGhnfbvKGoZ8n0fSSC/view?usp=sharing
 
 # Heart and Soul
 
