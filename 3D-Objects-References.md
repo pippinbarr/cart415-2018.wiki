@@ -121,7 +121,7 @@ Space, movement, perception
 # Videos
 - [This GDC talk by Claire Hosking](https://www.youtube.com/watch?v=XW7KvppTspc) details how an architectural approach to game design can inform how we think about space in 3D. One of my favourite quotes from this was, “by compositing disparate materials with the same tonal goal, you kind of reveal a truth about the universe and it’s latent possibilities” [17:30].
 
-- Not about games per se, but [this video about matte paintings in film](https://www.youtube.com/watch?v=Xt_bx3DZCBk) did get me thinking about how a similar effect of using 2D images in 3D game spaces can help provide a false sense of 2.5D depth, like in Skyrim as briefly shown [here](https://www.youtube.com/watch?v=nBL7QK9R15E). [Jurassic Park for NES](https://youtu.be/BwPoIS1UYDg?t=16m55s) however has my favourite example of this 2.5D effect.
+- Not about games per se, but [this video about matte paintings in film](https://www.youtube.com/watch?v=Xt_bx3DZCBk) did get me thinking about how a similar effect of using 2D images in 3D game spaces can help provide a false sense of 2.5D depth, like in Skyrim as briefly shown [here](https://www.youtube.com/watch?v=nBL7QK9R15E). [Jurassic Park for SNES](https://youtu.be/BwPoIS1UYDg?t=16m55s) however has my favourite example of this 2.5D effect.
 
 # Words
 - [This article](https://www.techradar.com/news/gaming/the-evolution-of-3d-games-700995) shares an interesting overview of the history of 3D game development. I personally hadn’t realized that the first 3D game was in fact a tanks based game, which might be interesting to some folks!
