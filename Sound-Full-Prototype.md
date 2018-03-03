@@ -54,7 +54,8 @@ __By__: Charles Doucet
 Dialogue is a game about communication. The player controls a little tank in a vast area. Although, the he is not alone. In the middle of the map hovers a strange entity that emit sounds when the player is near. The user has 8 notes that he can play via the number row on the keyboard. The entity reacts and answers to each series of 6 notes that the tank plays. If it understands it, it may begin a conversation. However, must of cases he won't and flee to another location on the map. Finding the correct song sequence is mandatory to progress in a conversation with the entity. Maybe it can be found somewhere...   
 
 ## Builds
-- [Mac build](https://drive.google.com/open?id=1P9WVkIMxqE38jZjNCdxjefAKDN8tZ7qu)
+- [Mac build](https://drive.google.com/open?id=1gIbwvquw86Z3oEWmQjwKPU-C-8I-m2mK)
+- [Windows build](https://drive.google.com/open?id=1xv1u-0GmZZKdmPKXwh4BXEBWUOzNH1QM)
 
 # Death of a World
 
@@ -324,4 +325,3 @@ __By__: Simon-Albert Boudreault
 * [Windows build](https://github.com/saboudreault/CART415/releases/tag/SoundFinalWindows)
 
 We're having fun there, but really what is this mimicking? Are we clapping for the wrong reasons? What if this was fucking disrespectful to some? Why is it always coming back to violence? Play the game through different environments that alter the aesthetic output. The central constrain is to leave the actual game untouched.
-
