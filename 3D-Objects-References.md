@@ -141,3 +141,16 @@ Space, movement, perception
 - In what really kind of needs to be seen to be fully appreciated, the [Museum of Simulation Technology](https://www.youtube.com/watch?v=HOfll06X16c) uses 3D objects and perspective as the crux of its gameplay. Moving objects further away from one’s point of view “enlarges” them in the 3D space, which is needed to bridge gaps as part of the game’s puzzle system.
 
 - The weird and wonderful world of [Store Simulators](https://www.youtube.com/watch?v=WNeth-5Vnk0) is an example of 3D objects that I find strangely captivating; the care and detail put into making these products “feel” real in a simulation is something that could be turned on its head to comedic and critical effect.
+
+# Janos's 3D Objects References
+
+## Videos
+- Overwatch: How A Hero is Mei'd By David Gibson GDC 2016 (https://www.youtube.com/watch?v=lHevkQIZL2M) This video covers animation mostly (how they used squash and stretch and how the animation is similar to older cartoons) but it does talk about how to make a character relatable and appear to be more real with the use of animation. He also talks about character creation and concepting.
+
+## Games
+- Eve Online CCP Games (https://www.youtube.com/watch?v=1DJVkmcOcaE) This video goes over the Character Creation in Eve a game where you spend 100% of your play time in space in a ship. So the Character creation becomes very arbitrary similar to the project Pippin worked on where there were boxes which contained unique objects like sliders and horses that no one can access. The Character Creation in Eve becomes very trivial and non important aside from the initial faction you choose.
+
+Dark Souls Franchise From Software (https://www.youtube.com/watch?v=VzJF_GQQOZQ) Yet another example of seemingly trivial character creation where the appearance of your character is covered up almost immediately, in this game some of the armor even changes your body shape. Again this is similar to previous example I give above. 
+
+## Tutorials, documentation
+- How to Make A Driving Game in Unity Series By Jimmy Vegas (https://www.youtube.com/watch?v=MQ5GJPlAGS4&list=PLZ1b66Z1KFKgkE9ji0tF2iDO0LGxmlwIm) This is a tutorial I was using for creating a racing game I thought it was helpful as it covers a lot of the stuff the Tanks Tutorial doesn't (such as terrain landscaping). It also covers AI difficulty in the later sections of the series.
