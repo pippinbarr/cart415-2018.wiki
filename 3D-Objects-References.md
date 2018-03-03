@@ -112,3 +112,32 @@ A seminal article that attempted to bridge the gap between the ludologists and n
 * Polansky, Lana. ["The Poetry of Created Space".](https://web.archive.org/web/20150502082451/http:/www.bitcreature.com/criticism/the-poetry-of-created-space/)
 
 A short blog post that looks at a couple of examples of environmental storytelling, focusing particularly on narrative information embedded within mise-en-scene. 
+
+# Rebecca’s 3D Objects References
+
+## Keywords 
+Space, movement, perception
+
+# Videos
+- [This GDC talk by Claire Hosking](https://www.youtube.com/watch?v=XW7KvppTspc) details how an architectural approach to game design can inform how we think about space in 3D. One of my favourite quotes from this was, “by compositing disparate materials with the same tonal goal, you kind of reveal a truth about the universe and it’s latent possibilities” [17:30].
+
+- Not about games per se, but [this video about matte paintings in film](https://www.youtube.com/watch?v=Xt_bx3DZCBk) did get me thinking about how a similar effect of using 2D images in 3D game spaces can help provide a false sense of 2.5D depth, like in Skyrim as briefly shown [here](https://www.youtube.com/watch?v=nBL7QK9R15E). [Jurassic Park for NES](https://youtu.be/BwPoIS1UYDg?t=16m55s) however has my favourite example of this 2.5D effect.
+
+# Words
+- [This article](https://www.techradar.com/news/gaming/the-evolution-of-3d-games-700995) shares an interesting overview of the history of 3D game development. I personally hadn’t realized that the first 3D game was in fact a tanks based game, which might be interesting to some folks!
+
+# Games
+<b>3D Space</b>
+
+- One of the things that I think is coolest in 3D games is the potential for impossible architecture and movement. Although [Manifold Garden](https://www.youtube.com/watch?v=Z5II-uyYmHQ) is maybe one of the most explicit examples of this, [Silent Hill PT](https://www.youtube.com/watch?v=r6NCC-nnvMU) is one of my personal favourite examples of games using impossible space for unique effects. The player traverses a looping hallway where minor but increasingly disturbing differences between loops works to create a feeling of dread and uncanny.
+
+- [LSD Dream Emulator](https://youtu.be/ol4OSIGGukA?t=13m19s) in its own strange way kind of does something similar to the nightmare feeling of the PT game. Dream Emulator is a loosely connected fragment of dream ‘nights’ that will vary depending on how the player moves through the space. Bumping into walls of the dream will change the subsequent dream phase depending on the type of object touched.
+
+- Dishonored 2’s [Clockwork Mansion](https://youtu.be/KXo0kuWzizU?t=1m51s) is one example of how 3D space can be shaped by the objects in it. Set in a steampunk clockwork mansion made by an evil genius (have I sold you yet?), this level takes the annoying video game trope of having to re-traverse a space by instead making the “level” (house) have a delightful set of mechanisms and hidden passageways that are fun to explore.
+
+-  In another great example of how Dishonored 2 treats space, [The Timepiece](https://youtu.be/leeHwgz8dm4?t=1m35s) level has players jumping between the present and past of a decrepit house to wonderful storytelling and gameplaying effect.
+
+<b>3D Interactions</b>
+- In what really kind of needs to be seen to be fully appreciated, the [Museum of Simulation Technology](https://www.youtube.com/watch?v=HOfll06X16c) uses 3D objects and perspective as the crux of its gameplay. Moving objects further away from one’s point of view “enlarges” them in the 3D space, which is needed to bridge gaps as part of the game’s puzzle system.
+
+- The weird and wonderful world of [Store Simulators](https://www.youtube.com/watch?v=WNeth-5Vnk0) is an example of 3D objects that I find strangely captivating; the care and detail put into making these products “feel” real in a simulation is something that could be turned on its head to comedic and critical effect.
