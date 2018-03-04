@@ -188,11 +188,14 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 
 ## Works
 
-- M.C. Escher's _Relativity_ 
+- M.C. Escher's _[_Relativity_](https://www.moma.org/collection/works/61398)_ is an interesting work, with Escher's entire style being a play on 3D environment and works that has inspired works such as _[Monument Valley](https://www.monumentvalleygame.com/)_ and _[Manifold Garden](http://manifold.garden/)_
 
 ## Videos/Words
 
-- GDC Talk by William Chyr on Manifold Garden and Level Design with impossible geometry. Both in _[Video Form](https://www.gdcvault.com/play/1023553/Level-Design-Workshop-Level-Design)_ and the _[Slide Archive](https://www.gdcvault.com/play/1023143/Level-Design-Workshop-Level-Design)_ a link to the Game's Page itself: _[Manifold Garden](http://manifold.garden/)_
+- GDC Talk by William Chyr on Manifold Garden and Level Design with impossible geometry. Both in _[Video Form](https://www.gdcvault.com/play/1023553/Level-Design-Workshop-Level-Design)_ and the _[Slide Archive](https://www.gdcvault.com/play/1023143/Level-Design-Workshop-Level-Design)_
+- GDC Talk: _[Environmental Narrative: Your World is your Story](https://www.gdcvault.com/play/1012712/Environmental-Narrative-Your-World-is)_ by Richard Rouse III
+- GDC Talk: _[What Happened Here? Environmental Storytelling](https://www.gdcvault.com/play/1012696/What-Happened-Here-Environmental)_ by Harvey Smith and Matthias Worch. I am really interested in the idea of telling stories through the environment. _[Slide Version](https://www.gdcvault.com/play/1012647/What-Happened-Here-Environmental)_
+- _[Escher, Physics, and Game design](http://ncartmuseum.org/blog/view/escher_physics_and_game_design)_ by Karen Kelly.
 
 ## Games
 
@@ -200,7 +203,5 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 - The Legend of Zelda Breath of the Wild
 - Shadow of the Colossus
 - Pandora's Tower
-- Brothers; A Tale of Two Sons
 - Super Mario Galaxy
 - Gravity Rush/Daze
-- Monument Valley
