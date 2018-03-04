@@ -192,7 +192,7 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 
 ## Videos/Words
 
-- GDC Talk by William Chyr on Manifold Garden and Level Design with impossible geometry. Both in _[Video Form](https://www.gdcvault.com/play/1023553/Level-Design-Workshop-Level-Design)_ and the _[Slide Archive](https://www.gdcvault.com/play/1023143/Level-Design-Workshop-Level-Design)_
+- GDC Talk by William Chyr on Manifold Garden and Level Design with impossible geometry. Both in _[Video Form](https://www.gdcvault.com/play/1023553/Level-Design-Workshop-Level-Design)_ and the _[Slide Archive](https://www.gdcvault.com/play/1023143/Level-Design-Workshop-Level-Design)_ a link to the Game's Page itself: _[Manifold Garden](http://manifold.garden/)_
 
 ## Games
 
@@ -204,4 +204,3 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 - Super Mario Galaxy
 - Gravity Rush/Daze
 - Monument Valley
-- _[Manifold Garden](http://manifold.garden/)_
