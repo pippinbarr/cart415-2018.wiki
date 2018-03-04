@@ -210,7 +210,10 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 
 - _[The Legend of Zelda Breath of the Wild](https://www.youtube.com/watch?v=LMYUs5084lY)_ The dungeons in breath of the wild are all large 3D puzzles in themselves that must be manipulated to travers. The most complex likely being the _[DLC dungeon](https://www.youtube.com/watch?v=yNFVXUjXdeA)_ though all of them, even the smaller shrines, make the area large environments.
 
-- _[Shadow of the Colossus]()_
-- _[Pandora's Tower]()_
-- _[Super Mario Galaxy]()_
-- _[Gravity Rush/Daze]()_
+- _[Shadow of the Colossus](https://www.youtube.com/watch?v=GY5HRrLDhTM)_ uses the environment as a major part of the story and sense of immersion. But also as the main arenas for the Colossus battles. Many of which can be considered to be 3D environments in themselves to a degree. Argus is interesting due to how much it must be used to gain access to different areas in the arena and then ultimately gain access to it.
+
+- _[Pandora's Tower](https://www.youtube.com/watch?v=Rm0z-tO7ikk&list=PLrXlEm4MgsbPNWvj8BOyGdYoZfO-SzY-J&index=3)_ sets up many traversal areas to reach the main bosses. With Specific themes and large Hero Prop like structures. The towers are also ultimately connected in a Metroidvania style of design in a 3D world.
+
+- _[Super Mario Galaxy](https://www.youtube.com/watch?v=H4tllq0jE7A)_ The implementation of many small planets around which the player may travel remains interesting and a fun use of 3D objects and environments in an abstract form.
+
+- _[Gravity Rush/Daze](https://www.youtube.com/watch?v=sORkJxxEhDU)_ makes use of gravity (as the game would imply) to traverse through many interesting environments and locations in an interesting floating 3D world.
