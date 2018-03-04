@@ -217,3 +217,15 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 - _[Super Mario Galaxy](https://www.youtube.com/watch?v=H4tllq0jE7A)_ The implementation of many small planets around which the player may travel remains interesting and a fun use of 3D objects and environments in an abstract form.
 
 - _[Gravity Rush/Daze](https://www.youtube.com/watch?v=sORkJxxEhDU)_ makes use of gravity (as the game would imply) to traverse through many interesting environments and locations in an interesting floating 3D world.
+
+# Mélina's 3D Objects References
+
+## Words
+- Peter Chadwick. _[This Brutal World](http://ca.phaidon.com/store/architecture/this-brutal-world-9780714871080/)_
+- Nikil Saval. _[Brutalism is back](https://www.nytimes.com/2016/10/06/t-magazine/design/brutalist-architecture-revival.html)_
+
+## Video
+- Ethan Redd. _[Low Poly Modeling: Style Through Economy](https://www.youtube.com/watch?v=H1oNuKChsdU)_
+
+## Installation
+- Ruben Bellinkx. _[Philodendron Xanad](http://www.rubenbellinkx.com/website/philodendron-xanad )_
