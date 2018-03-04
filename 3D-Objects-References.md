@@ -192,16 +192,25 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 
 ## Videos/Words
 
+- _[Mark Brown](https://www.youtube.com/channel/UCqJ-Xo29CKyLTjn6z2XwYAw)_ makes interesting videos which explore many aspects of game design in all types of games, 2D and 3D, often exploring mechanics as well as how environments or levels teach them. His series on Zelda Dungeon design (And potentially other series in the future) _[Boss Keys](https://www.youtube.com/playlist?list=PLc38fcMFcV_ul4D6OChdWhsNsYY3NA5B2)_ is of particular note as it explores progression through them as levels, mechanics they implement and Dungeons as puzzles themselves.
+
 - GDC Talk by William Chyr on Manifold Garden and Level Design with impossible geometry. Both in _[Video Form](https://www.gdcvault.com/play/1023553/Level-Design-Workshop-Level-Design)_ and the _[Slide Archive](https://www.gdcvault.com/play/1023143/Level-Design-Workshop-Level-Design)_
+
 - GDC Talk: _[Environmental Narrative: Your World is your Story](https://www.gdcvault.com/play/1012712/Environmental-Narrative-Your-World-is)_ by Richard Rouse III
+
 - GDC Talk: _[What Happened Here? Environmental Storytelling](https://www.gdcvault.com/play/1012696/What-Happened-Here-Environmental)_ by Harvey Smith and Matthias Worch. I am really interested in the idea of telling stories through the environment. _[Slide Version](https://www.gdcvault.com/play/1012647/What-Happened-Here-Environmental)_
+
 - _[Escher, Physics, and Game design](http://ncartmuseum.org/blog/view/escher_physics_and_game_design)_ by Karen Kelly.
+
+_ GDC talk by Lisa Brown on the transfer of level design skills from a 3D world to a 2D one. How this can be reverse engineered for example to apply both ways. _[Level Design Workshop: Applying 3D Level Design Skills to the 2D World of 'Hyper Light Drifter'](https://www.gdcvault.com/play/1024306/Level-Design-Workshop-Applying-3D)_
 
 ## Games
 
-- The Legend of Zelda Ocarina of Time
-- The Legend of Zelda Breath of the Wild
-- Shadow of the Colossus
-- Pandora's Tower
-- Super Mario Galaxy
-- Gravity Rush/Daze
+- _[The Legend of Zelda Ocarina of Time](https://www.youtube.com/watch?v=6eJC5zYZ9JE)_ Ocarina of time itself uses 3D to tell a story through the representation of Hyrule Castle and Town before and after the 7 year time skip but also from the particular Forest Temple Puzzle presented.
+
+- _[The Legend of Zelda Breath of the Wild](https://www.youtube.com/watch?v=LMYUs5084lY)_ The dungeons in breath of the wild are all large 3D puzzles in themselves that must be manipulated to travers. The most complex likely being the _[DLC dungeon](https://www.youtube.com/watch?v=yNFVXUjXdeA)_ though all of them, even the smaller shrines, make the area large environments.
+
+- _[Shadow of the Colossus]()_
+- _[Pandora's Tower]()_
+- _[Super Mario Galaxy]()_
+- _[Gravity Rush/Daze]()_
