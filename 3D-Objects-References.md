@@ -183,3 +183,21 @@ I think this project of mine is strongly linked with the subject of this project
 Another game that put a lot of details into its scenery to help the player understanding the story of the game. Little nightmares are happening on a boat and have some really disturbing foes who are going to run and search after you. One scene, I'll call it the [Shoes scene](https://www.youtube.com/watch?v=elwyl_xLqPI), let the player navigate in a sea of shoes. It's a weird moment when you try to find your way in many shoes meshed (that act more like particles), while you're being chased away by "something" under you. Even if you don't see your foe in this scene, that doesn't mean there is no pressure. 
 
 A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of the [water level](https://www.youtube.com/watch?v=mXydcJ6JOlg), when you're beginning to be chased when you walk in it, gives you the same feeling of being chased by the unknown.  
+
+# Roberto's 3D Objects References
+
+## Words
+
+## Videos
+
+## Games
+
+- The Legend of Zelda Ocarina of Time
+- The Legend of Zelda Breath of the Wild
+- Shadow of the Colossus
+- Pandora's Tower
+- Brothers; A Tale of Two Sons
+- Super Mario Galaxy
+- Gravity Rush/Daze
+
+## Tutorials, documentation
