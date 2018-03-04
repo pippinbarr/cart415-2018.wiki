@@ -202,7 +202,7 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 
 - _[Escher, Physics, and Game design](http://ncartmuseum.org/blog/view/escher_physics_and_game_design)_ by Karen Kelly.
 
-_ GDC talk by Lisa Brown on the transfer of level design skills from a 3D world to a 2D one. How this can be reverse engineered for example to apply both ways. _[Level Design Workshop: Applying 3D Level Design Skills to the 2D World of 'Hyper Light Drifter'](https://www.gdcvault.com/play/1024306/Level-Design-Workshop-Applying-3D)_
+- GDC talk by Lisa Brown on the transfer of level design skills from a 3D world to a 2D one. How this can be reverse engineered for example to apply both ways. _[Level Design Workshop: Applying 3D Level Design Skills to the 2D World of 'Hyper Light Drifter'](https://www.gdcvault.com/play/1024306/Level-Design-Workshop-Applying-3D)_
 
 ## Games
 
