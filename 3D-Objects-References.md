@@ -488,3 +488,37 @@ The "blackest building in the world" in South Korea (similar to Nam Jun Paik cov
 - _[Spore Creatures](https://youtu.be/lfBTc9McKrk?t=1m13s)_
 Interesting to me because all of the animations are done on objects whose form was made by players. Makes me think of ways of generative designs for objects and their animations -- maybe something cool with randomizing meshes and animations for weird glitchy effects. 
 
+# Vincent’s 3D Objects References
+
+## Keywords 
+Prop, Blend-In, Size, Scale
+
+##Words: 
+
+THE FUNDAMENTALS OF STEALTH GAMEPLAY by Dusty Wright
+http://www.gameacademy.com/fundamentals-stealth-gameplay/ 
+
+Wright explains the very basics and fundamentals of stealth games and gameplay. From protagonists, movement and into environmental aspect of stealth games. He explains how developers needs to be conscient of the player behaviour and need to find himself a place to hide/blend in. He shows how important what the player sees has a direct impact on his decisions and thus his gameplay experience.
+
+Hide and seek: The theory of mind of visual concealment and search by Giles M. Anderson,Tom Foulsham, Eleni Nasiopoulos, Craig S. Chapman & Alan Kingstone
+https://link.springer.com/article/10.3758/s13414-014-0675-6 
+A very complete theoretical book about behaviours in the classical Hide and Seek game depending on the environment aspect/ location. The authors go deep into explain behaviours directly linked from feedback to the location of where the game is taking place. Very interesting to see explication of extremely similar patterns from completely different individuals.
+
+##Film:
+Toy Story (1995) Disney Pixar
+https://www.youtube.com/watch?v=TXvR6yxUVSw 
+Toy Story is a very interesting animation film because they created a micro world (Toy world) in contrast with the human world. In this particular scene, we can see the toy soldiers trying to sneak in the Human world. This is a nice example of scale differences in a stealth context.
+
+##Games:
+Deus Ex Human Revolution (2011) Eidos Montreal
+https://www.youtube.com/watch?v=xorZiitfedc 
+This is a classic stealth shooter game, the levels are made in a manner to incite players to sneak up on enemies.
+
+
+Gary’s Mod: Prop Hunt
+https://youtu.be/42qY6Z9Yxkw?t=36s 
+Prop hunt is a variant of Hide and Seek, where half the players tries to hide from the other half by transforming themselves as environmental props. This game will create some micro gameplay amongst the two teams, to taunt each other like shown in the video.
+
+Call of Duty World War II: Prop Hunt game mode (2017) SledgeHammer Games
+https://youtu.be/OAzVGQ2TUwQ?t=41s 
+This is a extremely similar concept to Garry mod's prop hunt, almost identical. The props are in game props and it is played in known maps from the players. To know the maps is a very important aspect of this gameplay, because as a player you can tell if something is out of place.
