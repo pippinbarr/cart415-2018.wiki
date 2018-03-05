@@ -57,3 +57,19 @@ _Team_ : Fadel Ragheb
 ! [] (https://i.imgur.com/3W0LWcm.png)
 
 The Tanks are no longer in the dusty old desert plain. It's time for them to head into the city, where they must work together to defeat something that is much bigger than they've ever faced : Legos. (Not necessarily final enemy, could change). The idea is to have 2 players work together in order to defeat enemies in the city, in order to defend downtown Metro-BlaBla (Couldn't be original), while making sure damage that is done to the city is minimal! Or, potentially the idea would be for the tanks to face each other, but they must cause as as little damage to the city as they possibly can.
+
+# Float / Child's Play
+
+__By__: Rebecca
+
+## Screenshot of games
+
+![](https://i.imgur.com/afF42gm.png)
+
+![](https://i.imgur.com/Jk4HYi0.png)
+
+This week I focused on making two draft prototypes. In the first, I tried to play with the difference between existence in 2D vs. 3D space. Unity has a neat auto animate feature that compiles sprites into the 3D space on its own, and I wanted to see what it would be like moving "through" that animation. However, I wasn’t completely satisfied or sure I could create a coherent narrative with this piece, so I also made my second game. In this one, you move around the room as a child playing with a tank and a few other toys. Even though this is a simple test, I really like the feeling of it and the potential to come up with non-explicit storytelling through 3D objects in the room. 
+
+[Link 1](https://drive.google.com/open?id=18wjdBxZqHw_LYlCyQGKf4WHQqkT6wnuF)
+
+[Link 2](https://drive.google.com/open?id=1BuCfjgBQvXO2iM2m2khbc-ZiaJuo6UKQ)
