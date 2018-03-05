@@ -315,3 +315,20 @@ Always interesting to see the same environment in different contexts. In this mo
 ##Words
 * [An Architectural Approach to Level Design](https://www.gamasutra.com/blogs/ChrisTotten/20140711/220802/Excerpts_from_An_Architectural_Approach_to_Level_Design.php)
 Architecture is a very misunderstood discipline by level designers, and this book by Chris Totten aims to close the gap between the two. Game designers certainly don't need to become architects in order to craft believable spaces, but a few architecture notions are essential to get better at it.
+
+# Edwin Lucu's 3D Objects References
+
+## Games
+
+- [_Garry's Mod_](https://www.youtube.com/watch?v=7zWO98ognNc)
+
+_Garry's Mod_ is a physics sandbox. There aren't any predefined aims or goals. We give you the tools and leave you to play. You spawn objects and weld them together to create your own contraptions - whether that's a car, a rocket, a catapult or something that doesn't have a name yet - that's up to you. You can do it offline, or join the thousands of players who play online each day." This is what you find in its steam store page description. I really like the idea of playing around with different 3d objects in a sandbox space, I would like to incorporate such an aspect into my game.
+
+- [_Advance Wars: Days of Ruin_](https://www.youtube.com/watch?v=6zsNQeaKbH8)
+
+_Advance Wars: Days of Ruin_ "was intended to have a darker atmosphere and more serious tone in contrast to the previous installments in the series, and features a new storyline independent of the previous games. Set amidst a post-apocalyptic world, the story focuses on the Rubinelle 12th Battalion, one of the surviving remnants of the military of the country of Rubinelle, which had been locked in a century-long war with its rival, Lazuria, prior to a devastating global meteor shower." I really enjoy the Advance Wars series, I find the gameplay great and the stories enjoyable. What I particularly like about the game's gameplay is the capturing of bases and spawning more troops, new tanks, airplanes etc. I would to incorporate some of these core gameplay mechanics into my game, not necessarily just like the game but perhaps something derived from it. 
+
+## Videos
+
+* Matt Wester ["Pick up and Move Objects | Unity 2017 Tutorial".](https://www.youtube.com/watch?v=JtflOvhOO1Y)
+_This tutorial reveals how to pick up and move objects just like the title suggests, the scripts in place and its effects are similar to that of pick up an object in Garry's Mod, I believe this will aid me in my endeavors in creating my next prototype.
