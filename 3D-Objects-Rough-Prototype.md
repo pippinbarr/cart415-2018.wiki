@@ -58,3 +58,15 @@ __Team__: Janos Bocsi
 ## Description of game
 
 Exploring a world that is meant to be seen from a distance means that everything is blown out of proportion and made giant. Playing with the idea of hiding all the "fun" behind an easter egg.
+
+# Contact
+ 
+## Screenshot of game
+
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/contact_roughPrototype.png)
+
+__By__: Charles Doucet
+ 
+## Description of game
+
+In Contact, the player explores an unknown area and controls a gang of tanks. While they are discovering the new scenery they've been put in, they find out a new species living in those lands. It is now the player's choice to interact with them. He can go full violence, since after all, he controls tanks. Or he can follow them to try to understand with what his gang of tanks is dealing with. This is at the same time a game of discovery, like *Projection*, and a game of communication, like *Dialogue*. This prototype is part of the narrative that I try to tell since the first project. 
