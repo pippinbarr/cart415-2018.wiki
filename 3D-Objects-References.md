@@ -238,7 +238,7 @@ Coraline is a stop-motion film from 2009, based off of a novel by Neil Gaiman, a
 
 - _[Life is Strange](https://www.youtube.com/watch?v=AURVxvIZrmU)_
 
-An episodic adventure game from 2015. The story takes place in a realistic, small town, where you play as a high school student studying photography, who eventually discovers that she has the ability to rewind time. The story alternates between small town drama and the surreal, and often uses the same distorted areas and models to create an eerie dissonance between the past, present and future and the nightmarish spaces in between.
+An episodic adventure game from 2015. The story takes place in a small, coastal town, where you play as a high school student studying photography who eventually discovers that she has the ability to rewind time. The story alternates between small town drama and the surreal, and often uses the same distorted areas and models to create an eerie dissonance between the past, present and future and the nightmarish spaces in between.
 
 - _[Ooblets](https://ooblets.com/)_ 
 
