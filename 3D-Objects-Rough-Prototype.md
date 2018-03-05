@@ -101,3 +101,21 @@ __Team__: Kyle Gapulan
 ## Description of game
 
 In this intervention, shooting a specific object would change their 3D model. The goal would be to let the player use 3D objects not only in a defensive way, as these would let them shape their side of the turf. Players would be able to take cover behind these and “attack” the objects the opponent is hiding behind.
+
+
+
+# After*Tanks!*
+ 
+## Screenshot of game
+
+![](https://i.imgur.com/nav5zmF.jpg)
+__By__: Mélina
+ 
+## Description of game
+
+What's the goal of tanks? Does it end, or is it an endless shoot 'em up?
+
+The goal of this prototype is to create an "afterlife" for tanks. As the player walks around the environment, they encounter a building and may go explore inside. Whenever they arrive at the top, the player has the option to look at the view with another tank. If they accept the proposal of the other tank - Are you ready to come back? - (in the prototype, if they fall down the building) the player restarts the original *Tanks!* game. 
+
+I decided to include a building inspired by brutalism architecture, in order to construct something different starting by one of the buildings from the Tanks! tutorial. Also, I tried to create a contrast between the basic game and this environment by changing the aesthetic.
+
