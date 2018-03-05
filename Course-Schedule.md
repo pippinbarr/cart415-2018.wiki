@@ -103,7 +103,7 @@ For next week:
 
 ---
 
-# Week 07 - 26 February 2018 - [[3D Objects]] I
+# ~~Week 07 - 26 February 2018 - [[3D Objects]] I~~
 
 - [[Week 07 Schedule]]
 
@@ -124,10 +124,16 @@ For next week:
 
 # Week 08 - 5 March 2018 - [[3D Objects]] II
 
-- Playtesting and class discussion of rough [[3D Objects Project]] prototypes
 - Students lead discussion of 3D Objects (see [[3D Objects References]])
+- Showing rough [[3D Objects Project]] prototypes to Pippin
 - The [[3D Objects Project]] continues, completed prototype due in two weeks
 - Studio time
+
+For tonight:
+- Make sure you put your rough prototype on the [[3D Objects Rough Prototype]] page
+
+For next week:
+- Work on the [[3D Objects Project]], aim to have something playtestable for class next week
 
 ---
 
@@ -135,6 +141,7 @@ For next week:
 
 - Playtesting and class discussion of any new prototypes or progress people have to show
 - [[3D Objects Project]] continues, completed prototype is due next week
+- Presentation and discussion of the [[Final Project]]
 - Studio time
 
 ---
