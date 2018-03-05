@@ -470,3 +470,21 @@ This level in the game Donkey Kong Tropical freeze is truly a visual treat as we
 - [South Lomei Labyrinth | Breath of the Wild] (https://www.youtube.com/watch?v=4PQBZWZZeqc)
 
 There is something inherently interesting about a maze, The mystery, the aesthetic, the discovery and constantly wondering what will be behind each turn/corner. in the Legend Of Zelda BOTW, mazes are rare to come by, but when you find one, it becomes a puzzle because of how grand they are and how small you feel, trying to figure out the correct path, and using creative ways to get through is more fun than the reward at the end
+
+# Timothy Thomasson's 3D Objects References
+
+## Videos
+
+- _[Restart-by-Miao-Xiaochun](https://vimeo.com/123273337)_
+
+Chinese artist who creates very realistic 3D scenes and landscapes. A lot of the models for instance seem like base meshes that can be found online for free yet they are used in interesting ways. (Also see http://jonrafman.com/)
+
+- _[‘Blackest” building in the world](https://www.zeldadungeon.net/the_message_of_majoras_mask1/)_
+
+The "blackest building in the world" in South Korea (similar to Nam Jun Paik covering Chicago's Cloud Gate in Ventablack) Interesting to think about how the game engine can immediately render a pure ‘black’ (or other colour) object. Could be used for making strange objects that stand out apart from the world -- or whose silhouette can only be seen. Also makes me think of different shades that can be put on objects -- keeping the mesh the same but changing their display -- wire frame, pixelation, etc. 
+
+## Games
+
+- _[Spore Creatures](https://youtu.be/lfBTc9McKrk?t=1m13s)_
+Interesting to me because all of the animations are done on objects whose form was made by players. Makes me think of ways of generative designs for objects and their animations -- maybe something cool with randomizing meshes and animations for weird glitchy effects. 
+
