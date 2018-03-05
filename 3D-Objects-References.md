@@ -280,7 +280,7 @@ Same as in pokemon, Metal Gear Solid never entirely shows you everything that is
 
 ## Words
 
-[Towards a Critical Aesthetic of Virtual-World Geographies] (http://gamestudies.org/0901/articles/hayot_wesp_space)
+[Towards a Critical Aesthetic of Virtual-World Geographies](http://gamestudies.org/0901/articles/hayot_wesp_space)
 According to this article, literary works tend to follow the natural laws of the world in which they exist. This article argues that an imaginary video game world, such as the one developed in Everquest, tells a lot about the actual world in which the game was created and the cultural beliefs of people who made it. It tries to imitate the configuration of cities, for instance, but eliminate some part of its natural design.What the game exhibit and what it ignores appears characteristic of its context of production. 
 
 ## Art
