@@ -373,3 +373,24 @@ This video explains the philosophy of the Nintendo with super Mario and how they
 - _[The Design Behind Super Mario Odyssey | Game Maker's Toolkit](https://www.youtube.com/watch?v=z_KVEjhT4wQ)_
 
 This video also goes through the Super Mario philosophies Nintendo has put into place and how they affect the world in the latest Super Mario game.
+
+# Kyle’s 3D Objects References
+
+## Words
+
+- _[Beginning Level Design Part 2: Rules to Design By and Parting Advice](https://www.gamasutra.com/view/feature/131739/beginning_level_design_part_2_.php
+)_
+
+An article on Gamasutra exploring level design. The fourth page examines object placement in particular. 
+
+
+## Videos / Games
+
+- _[Using 2D and 3D to offer two styles of Mario in Super Mario Odyssey ](https://www.youtube.com/watch?v=OMafN4FhZYY)_
+A mechanic that inserts classic 2D style Mario platforming in the middle of 3D levels. What I like about this is not only the mix of play styles, but how the game uses 3D objects as environments to hold the 2D ones in.
+
+
+- _["Faking" a 3D space in a 2D style game in Sonic Mania](https://youtu.be/-WXrdVPaXpQ?t=16s
+)_
+
+A look at the Blue Sphere minigame mode in Sonic Mania, where the camera uses parallax (or is it rotozoom?) to give objects in the scene a sense of depth in a 2D world.
