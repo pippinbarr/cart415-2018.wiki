@@ -486,7 +486,12 @@ The "blackest building in the world" in South Korea (similar to Nam Jun Paik cov
 ## Games
 
 - _[Spore Creatures](https://youtu.be/lfBTc9McKrk?t=1m13s)_
+
 Interesting to me because all of the animations are done on objects whose form was made by players. Makes me think of ways of generative designs for objects and their animations -- maybe something cool with randomizing meshes and animations for weird glitchy effects. 
+
+- _[The Last Night](https://youtu.be/UJfeziEzSg4?t=3m3s)_
+
+Very cool style of combining 3D and 2D visuals. Especially like the part of the video where they toggle the '2D' button (in the Unity editor)...
 
 # Vincent’s 3D Objects References
 
