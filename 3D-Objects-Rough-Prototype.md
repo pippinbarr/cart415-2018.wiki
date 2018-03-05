@@ -34,3 +34,17 @@ __Team__: Roberto Gutierrez
 ## Description of game
 
 So Far nothing but a bunch of prototype ideas. The main concept of this particular game was to create a center of gravity which would attract objects and the player from around and that the player would need to use slower objects as a means of slowing their descent down, lasting as long as possible. However as time passes I am coming up with different concepts that may better fit the theme of working with 3D objects and environments. Expect the final prototype to be drastically different. 
+
+# TANKS 3D
+ 
+## Screenshot of game
+
+![](https://i.imgur.com/0qqFADA.jpg)
+
+__Team__: Joshua Murphy
+ 
+## Description of game
+
+While TANKS! is a "3D" game, its gameplay takes place in only two of those dimensions (on the surface of a plane). TANKS 3D appears to add to the original's "3D-ness" by fragmenting the gameplay area and placing it on the surface of a cube so that the tank moves in all three spatial dimensions. The space is further fragmented by "portals" that prevent the tank from travelling continuously across faces, instead transporting the tank to a non-contiguous face.
+
+However, the tank is still bound to the surface and its controls are still bound to two dimensions. The orientation of those two dimensions just rotate as the tank is transported from face to face on the cube. The final prototype will replace the 3D model of the tank with a 2D sprite to further contrast the 3D-ness of the space to the 2D-ness of the gameplay. 
