@@ -119,3 +119,11 @@ The goal of this prototype is to create an "afterlife" for tanks. As the player 
 
 I decided to include a building inspired by brutalism architecture, in order to construct something different starting by one of the buildings from the Tanks! tutorial. Also, I tried to create a contrast between the basic game and this environment by changing the aesthetic.
 
+# Tanks Brut
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/brutalism01.png)
+__By__: Simon-Albert Boudreault
+
+How many instances of Tanks! are playing at any given time? What is there beyond the endless number of rounds? Maybe this time there is no next round, and you're left alone on the battlefield. Maybe there is also more than the battlefield, and your universe is in fact a network far bigger than your tank brain could ever conceive.
+
+This prototype is shaping up to be a study of brutalism in games and a recurring attempt at the vertigo triggered by the endless instances created by multiplayer games.
+
