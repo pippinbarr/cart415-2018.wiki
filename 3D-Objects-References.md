@@ -457,3 +457,16 @@ _A GTA V mod, although these are popular, this person shows a mod that resembles
 - _LittleBigPlanet._
 
 _I feel this game is a good example of what 3D assets and change from the players perspective. A simple game that resembles a modern mario look uses detailed assets that add to the players experience. From the characters to the actual objects, often your character is found in a world that is out of proportion. Certain levels also include completely intractable objects that may of may not have purpose._
+
+
+# Fadel's 3D Objects References 
+
+## VideoGame/ Video
+
+- [ Donkey Kong Country Tropical Freeze : Jelly Jamboree] (https://www.youtube.com/watch?v=6QWkSRS12o0)
+
+This level in the game Donkey Kong Tropical freeze is truly a visual treat as well as a mechanically simple and smart level. the Idea is to bounce on these Jello-like platforms to progress forward. Their bounce physics add a feeling of freedom & fun that the player doesn't expect in the game, and really makes the level feel different then the rest.
+
+- [South Lomei Labyrinth | Breath of the Wild] (https://www.youtube.com/watch?v=4PQBZWZZeqc)
+
+There is something inherently interesting about a maze, The mystery, the aesthetic, the discovery and constantly wondering what will be behind each turn/corner. in the Legend Of Zelda BOTW, mazes are rare to come by, but when you find one, it becomes a puzzle because of how grand they are and how small you feel, trying to figure out the correct path, and using creative ways to get through is more fun than the reward at the end
