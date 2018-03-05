@@ -257,6 +257,10 @@ This text goes on to speak about why games have loading screens, and why they ar
 
 ## Videos
 
+[The Art of Video Game Loading Screens](https://youtu.be/RSV4rHCPJ0M)
+
+Interesting video that gives a little backstory about video game loading screens, in why we use them, and how companies can disguise them now with more seamless gameplay. Lets hear it for video games
+
 [Pokemon Gameplay](https://youtu.be/0XuJVskYyD0?t=2m21s )
 
 In Pokemon red, or nearly every pokemon game for that matter, the game is never fully showing you everything that is going on. The player has to jump through cutscenes/loading screens/ black screens, in order to be in the next place environment. Examples of in Pokemon are when the player goes from inside a house, to outside of a house, and vise versa. The player is met with a black screen to which it then loads in the new environment.
@@ -270,3 +274,4 @@ Same as in pokemon, Metal Gear Solid never entirely shows you everything that is
 - Pokemon
 - Metal Gear
 - Skyrim
+- Resident Evil
