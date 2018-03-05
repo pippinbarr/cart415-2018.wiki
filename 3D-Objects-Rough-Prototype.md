@@ -52,8 +52,7 @@ However, the tank is still bound to the surface and its controls are still bound
 # Restricted Places
  
 ## Screenshot of game
-
-![](https://imgur.com/a/Vl5gN.png)
+![](https://imgur.com/BS56BCJ.png)
 __Team__: Janos Bocsi
  
 ## Description of game
