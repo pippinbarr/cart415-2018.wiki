@@ -267,6 +267,6 @@ Same as in pokemon, Metal Gear Solid never entirely shows you everything that is
 
 ## Games
 
-Pokemon
-Metal Gear
-Skyrim
+- Pokemon
+- Metal Gear
+- Skyrim
