@@ -48,3 +48,12 @@ __Team__: Joshua Murphy
 While TANKS! is a "3D" game, its gameplay takes place in only two of those dimensions (on the surface of a plane). TANKS 3D appears to add to the original's "3D-ness" by fragmenting the gameplay area and placing it on the surface of a cube so that the tank moves in all three spatial dimensions. The space is further fragmented by "portals" that prevent the tank from travelling continuously across faces, instead transporting the tank to a non-contiguous face.
 
 However, the tank is still bound to the surface and its controls are still bound to two dimensions. The orientation of those two dimensions just rotate as the tank is transported from face to face on the cube. The final prototype will replace the 3D model of the tank with a 2D sprite to further contrast the 3D-ness of the space to the 2D-ness of the gameplay. 
+
+
+# Tanks In The City
+
+_Team_ : Fadel Ragheb
+
+! [] (https://i.imgur.com/3W0LWcm.png)
+
+The Tanks are no longer in the dusty old desert plain. It's time for them to head into the city, where they must work together to defeat something that is much bigger than they've ever faced : Legos. (Not necessarily final enemy, could change). The idea is to have 2 players work together in order to defeat enemies in the city, in order to defend downtown Metro-BlaBla (Couldn't be original), while making sure damage that is done to the city is minimal! Or, potentially the idea would be for the tanks to face each other, but they must cause as as little damage to the city as they possibly can.
