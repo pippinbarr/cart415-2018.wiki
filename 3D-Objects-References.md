@@ -229,3 +229,17 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 
 ## Installation
 - Ruben Bellinkx. _[Philodendron Xanad](http://www.rubenbellinkx.com/website/philodendron-xanad )_
+
+# Pandora Alcorn's 3D Objects References
+
+- _[Coraline](https://www.youtube.com/watch?v=LO3n67BQvh0)_ 
+
+Coraline is a stop-motion film from 2009, based off of a novel by Neil Gaiman, and also the first of its kind to be filmed in 3D. 3D models/printing were used to create a more traditional/analog look for a something that had a surprising amount of digital contributions. The characters and environments are expressive, and allow the same spaces to alternate between drab and realistic to fantastical and colourful; these spaces also play with the viewer's perception of what something familiar or sinister can be, a central theme in the film.
+
+- _[Life is Strange](https://www.youtube.com/watch?v=AURVxvIZrmU)_
+
+An episodic adventure game from 2015. The story takes place in a realistic, small town, where you play as a high school student studying photography, who eventually discovers that she has the ability to rewind time. The story alternates between small town drama and the surreal, and often uses the same distorted areas and models to create an eerie dissonance between the past, present and future and the nightmarish spaces in between.
+
+- _[Ooblets](https://ooblets.com/)_ 
+
+An upcoming PC game said to be "Harvest Moon meets Pokémon meets Animal Crossing". While this in and of itself sounds like a lot of fun, I was initially drawn to it because of its aesthetic. It really pulls off low poly in a way that harmonizes its character design, colour scheme and theme really well. The pastels and cute, quirky characters placed in these detailed environments fills my heart with whimsy and childhood glee. That's the intent, I'm sure.
