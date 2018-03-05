@@ -218,87 +218,29 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 
 - _[Gravity Rush/Daze](https://www.youtube.com/watch?v=sORkJxxEhDU)_ makes use of gravity (as the game would imply) to traverse through many interesting environments and locations in an interesting floating 3D world.
 
-# Mélina's 3D Objects References
-
-## Words
-- Peter Chadwick. _[This Brutal World](http://ca.phaidon.com/store/architecture/this-brutal-world-9780714871080/)_
-- Nikil Saval. _[Brutalism is back](https://www.nytimes.com/2016/10/06/t-magazine/design/brutalist-architecture-revival.html)_
-
-## Video
-- Ethan Redd. _[Low Poly Modeling: Style Through Economy](https://www.youtube.com/watch?v=H1oNuKChsdU)_
-
-## Installation
-- Ruben Bellinkx. _[Philodendron Xanad](http://www.rubenbellinkx.com/website/philodendron-xanad )_
-
-# Pandora's 3D Objects References
-
-- _[Coraline](https://www.youtube.com/watch?v=LO3n67BQvh0)_ 
-
-Coraline is a stop-motion film from 2009, based off of a novel by Neil Gaiman, and also the first of its kind to be filmed in 3D. 3D models/printing were used to create a more traditional/analog look for a something that had a surprising amount of digital contributions. The characters and environments are expressive, and allow the same spaces to alternate between drab and realistic to fantastical and colourful; these spaces also play with the viewer's perception of what something familiar or sinister can be, a central theme in the film.
-
-- _[Life is Strange](https://www.youtube.com/watch?v=AURVxvIZrmU)_
-
-An episodic adventure game from 2015. The story takes place in a small, coastal town, where you play as a high school student studying photography who eventually discovers that she has the ability to rewind time. The story alternates between small town drama and the surreal, and often uses the same distorted areas and models to create an eerie dissonance between the past, present and future and the nightmarish spaces in between.
-
-- _[Ooblets](https://ooblets.com/)_ 
-
-An upcoming PC game said to be "Harvest Moon meets Pokémon meets Animal Crossing". While this in and of itself sounds like a lot of fun, I was initially drawn to it because of its aesthetic. It really pulls off low poly in a way that harmonizes its character design, colour scheme and theme really well. The pastels and cute, quirky characters placed in these detailed environments fills my heart with nostalgic whimsy and childhood glee. That's the intent, I'm sure.
-
-# Patrick's 3D Objects References
-
-## Keywords
-- cutscene, environment
-
-## Words
-
-[Why Games Have Loading Screens](https://www.scienceabc.com/innovation/why-do-video-games-have-loading-screens.html)
-
-This text goes on to speak about why games have loading screens, and why they are necessary. Talking about how certain games, that are very graphic heavy, or include a lot of assets such as 3D models, sounds, lights etc. require for there to be a longer loading time in order to have the game properly load in as the developers intended it to be.
-
-## Videos
-
-[The Art of Video Game Loading Screens](https://youtu.be/RSV4rHCPJ0M)
-
-Interesting video that gives a little backstory about video game loading screens, in why we use them, and how companies can disguise them now with more seamless gameplay. Lets hear it for video games
-
-[Pokemon Gameplay](https://youtu.be/0XuJVskYyD0?t=2m21s )
-
-In Pokemon red, or nearly every pokemon game for that matter, the game is never fully showing you everything that is going on. The player has to jump through cutscenes/loading screens/ black screens, in order to be in the next place environment. Examples of in Pokemon are when the player goes from inside a house, to outside of a house, and vise versa. The player is met with a black screen to which it then loads in the new environment.
-
-[Metal Gear Solid](https://youtu.be/WpG9XIfFkE0?t=15m18s)
-
-Same as in pokemon, Metal Gear Solid never entirely shows you everything that is going on in the game. It only shows what is important in that specific instance of the game. An example from Metal Gear Solid is when Snake is infiltrating the base. Only the front part of the base is being shown, until he crawls through a vent, to which the game does a cutscene and loads up a new section of inside the base.
+# Simon-ALbert's 3D Objects References
 
 ## Games
 
-- Pokemon
-- Metal Gear
-- Skyrim
-- Resident Evil
+* [Superhot](https://www.youtube.com/watch?v=n5lu4Gyb1KM)
 
-# Sam's references
+Monochrome environments were always very interesting to me, and I think the team behind the shooter Superhot nailed it well. Composition and scale become very interesting, and use two other colors (black and red) to direct the player's eyes.
 
-## Words
+* [Braid](https://www.youtube.com/watch?v=iD_3GBC3BYk)
 
-[Towards a Critical Aesthetic of Virtual-World Geographies](http://gamestudies.org/0901/articles/hayot_wesp_space)
-According to this article, literary works tend to follow the natural laws of the world in which they exist. This article argues that an imaginary video game world, such as the one developed in Everquest, tells a lot about the actual world in which the game was created and the cultural beliefs of people who made it. It tries to imitate the configuration of cities, for instance, but eliminate some part of its natural design.What the game exhibit and what it ignores appears characteristic of its context of production. 
+Jonathan Blow used a very simple trick to display scrolling dialog. Instead of asking the player to press a key to skip to the next blurb of text, the text is physically embodied in books distributed over the screen and the player has to walk through them to display the text.
 
-## Art
+## Movies
 
-[Sol LeWitt: Incomplete open cube](https://www.sfmoma.org/watch/untangling-the-puzzle-of-sol-lewitts-open-cubes/)
-Sol LeWitt created many iterations of an open cube in a very formal way and displayed them next to each other in one room. From some perspectives, the cubes appear as a chaotic composition but from other points of view, the pattern becomes clear and elegant again. This piece relates to the notion of perception and how the mind can figure out a hidden logic behind the sculpture.
+* [Enter the Void](https://www.youtube.com/watch?v=jpVSqa3HQOk)
+Gaspar Noé used a lot of camera travelling techniques in this film, which on one hand feel very disorienting, but on the other show that there is either a timelapse, or a parallel story happening.
 
-[Joseph Kosuth: One and three chairs](https://www.moma.org/learn/moma_learning/joseph-kosuth-one-and-three-chairs-1965)
-This piece by Joseph Kosuth talks about the notion of representation. Exhibiting a real chair, a picture of this same chair and a definition of the word chair next to each other, it explores the relation between language and referent and questions the equivalence between them. Kosuth mixes the concept with the application of the concept, taking a step away from a purely conceptual work.  
+* [Spring, summer, fall, winter -- and spring](https://www.youtube.com/watch?v=gXyxi-jnKxw)
+Always interesting to see the same environment in different contexts. In this movie, the same house is shown across all four seasons, with each of them associated to a different beat in the story.
 
-[Art Assignment: Copying](https://www.youtube.com/watch?v=6dIQW4DRrp8&t=192s)
-Starting with the case of Sherrie Levine photographs series, After Walker Evans, showing exact reproduction of Walker Evans photographs, this video elaborates on the notion of copy in art. Ranging from artists such as Manet and Picasso, referring to other paintings in their own work, to Pop Art, borrowing imagery from advertising, this episode of the Art Assignment talks about the concepts of authenticity and reproduction in art.
+##Words
 
-## Game ?
-
-[Cory Arcangel: Super Mario Clouds](https://www.youtube.com/watch?v=fCmAD0TwGcQ)
-In this piece, Cory Arcangel removed all the representative elements from Super Mario Brothers, except for its now iconic background. It appears as a process towards abstraction. In the manner of the suprematism movement, Cory Arcangel eliminates all the elements of the game until he reaches what could be considered as its original canvas, the light blue sky and slow-moving clouds, questioning the moment at which it is no longer a video game.
-
-
+* [An Architectural Approach to Level Design](https://www.gamasutra.com/blogs/ChrisTotten/20140711/220802/Excerpts_from_An_Architectural_Approach_to_Level_Design.php)
+Architecture is a very misunderstood discipline by level designers, and this book by Chris Totten aims to close the gap between the two. Game designers certainly don't need to become architects in order to craft believable spaces, but a few architecture notions are essential to get better at it.
 
 
