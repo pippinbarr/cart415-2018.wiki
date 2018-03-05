@@ -70,3 +70,22 @@ __By__: Charles Doucet
 ## Description of game
 
 In Contact, the player explores an unknown area and controls a gang of tanks. While they are discovering the new scenery they've been put in, they find out a new species living in those lands. It is now the player's choice to interact with them. He can go full violence, since after all, he controls tanks. Or he can follow them to try to understand with what his gang of tanks is dealing with. This is at the same time a game of discovery, like *Projection*, and a game of communication, like *Dialogue*. This prototype is part of the narrative that I try to tell since the first project. 
+
+# Float / Child's Play
+
+__By__: Rebecca
+
+## Screenshot of games
+
+![](https://i.imgur.com/afF42gm.png)
+
+![](https://i.imgur.com/Jk4HYi0.png)
+
+
+This week I focused on making two draft prototypes. In the first, I tried to play with the difference between existence in 2D vs. 3D space. Unity has a cool auto animate feature, and I wanted to see what it would be like moving towards that “completed” version vs. one that was “installed.” However, I wasn’t completely satisfied or sure I could create a coherent narrative with this piece, so I also made my second version -
+
+In this one, you move around the room as a child playing with a tank and a few other toys. Even though this is a simple test, I really like the feeling of it and the potential to come up with non-explicit storytelling through 3D objects in the room. 
+
+[Link 1](https://drive.google.com/open?id=18wjdBxZqHw_LYlCyQGKf4WHQqkT6wnuF)
+
+[Link 2](https://drive.google.com/open?id=1BuCfjgBQvXO2iM2m2khbc-ZiaJuo6UKQ)
