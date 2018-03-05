@@ -330,5 +330,5 @@ _Advance Wars: Days of Ruin_ "was intended to have a darker atmosphere and more 
 
 ## Videos
 
-* Matt Wester ["Pick up and Move Objects | Unity 2017 Tutorial".](https://www.youtube.com/watch?v=JtflOvhOO1Y)
+* Matt Wester [Pick up and Move Objects | Unity 2017 Tutorial](https://www.youtube.com/watch?v=JtflOvhOO1Y)
 _This tutorial reveals how to pick up and move objects just like the title suggests, the scripts in place and its effects are similar to that of pick up an object in Garry's Mod, I believe this will aid me in my endeavors in creating my next prototype.
