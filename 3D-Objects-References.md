@@ -103,6 +103,12 @@ _No Man's Sky_ has received a lot of hate for failing to live up to its massive 
 
 There is a pleasure to maintaining forward momentum that is present and encouraged in many games (e.g. racing games, the Sonic The Hedgehog franchise). One of the nuisances of the original TANKS! game is that it is easy to drive into an obstacle and get stuck, then have to back up (and likely back into another obstacle). This makes it difficult to maintain momentum for long enough to feel this pleasure. Removing obstacles from the map makes it easier for the player to avoid getting stuck, but the game still requires a limited space so that one tank cannot just continually run away from the other. _Super Stardust HD_ provides an interesting solution to this problem by situating the game on the surface of a sphere, resulting in a space that is both small and unbounded. The player can forever maintain their forward momentum, but they cannot escape from conflict.
 
+## Films
+
+* Nolan, Christopher. [_Interstellar_](https://www.youtube.com/watch?v=iJio07EtKYc).
+
+In speech we often talk about time using spatial metaphors, and the passage of time is often represented using space in art (e.g. the sequential panels of comic strips). The tesseract scene in _Interstellar_ is a particularly interesting attempt to represent time through the use of spatial dimensions. Inside a black hole, Cooper temporarily exists outside the regular passage of time. The tesseract is a three-dimensional grid representing all moments of time in his daughter's bedroom over the course of several years. Cooper can see but cannot be seen (since light can enter but cannot escape from a black hole), but he is able to exert a limited influence on the past through the manipulation of gravity.
+
 ## Words
 
 * Jenkins, Henry. ["Game Design as Narrative Architecture".](http://homes.lmc.gatech.edu/~bogost/courses/spring07/lcc3710/readings/jenkins_game-design.pdf)
