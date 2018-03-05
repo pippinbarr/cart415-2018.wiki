@@ -224,11 +224,20 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 - Peter Chadwick. _[This Brutal World](http://ca.phaidon.com/store/architecture/this-brutal-world-9780714871080/)_
 - Nikil Saval. _[Brutalism is back](https://www.nytimes.com/2016/10/06/t-magazine/design/brutalist-architecture-revival.html)_
 
+Keyword: brutalism
+
+I put two sources, however the subject is more of the same subject, which is brutalist architecture. It is (honest) expression of raw materials, and use of space distinguished by the modularity of the form. These buildings offer somehow a cold aesthetic that plays with composition and light, to convey the nature of the materials, that lend themselves well to 3D engine. 
+
 ## Video
 - Ethan Redd. _[Low Poly Modeling: Style Through Economy](https://www.youtube.com/watch?v=H1oNuKChsdU)_
 
+Insightful video about low poly aesthetic, with the consideration of the time of production to create good results. Redd insist on the effectiveness of low poly, by reaching the limit of reduction of the geometry, without compromising the model’s silhouette. Plus, Redd offers tricks to obtain better result.
+
 ## Installation
 - Ruben Bellinkx. _[Philodendron Xanad](http://www.rubenbellinkx.com/website/philodendron-xanad )_
+
+With his installation, Bellinkx explores the limits of space and the materiality of objects, as (real) plants literally grow through walls. Generally, for any video game or movie, objects that cross walls unintentionally are considered undesirable, or even glitch. This often leads to amusing situations for players and/ or viewers. However, due to the nature of game engines, these are likely to appear. The tangibly of our reality does not allow this kind of situation. That’s why when comparing it with video games, the installation seems to blurry the lines between reality and virtual.
+
 
 # Pandora's 3D Objects References
 
