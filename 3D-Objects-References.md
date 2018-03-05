@@ -401,36 +401,26 @@ A look at the Blue Sphere minigame mode in Sonic Mania, where the camera uses pa
 Space, colour, therapy
 
 ## Words
-- [Existential Psychotherapy - Irvin D Yalom](https://antilogicalism.files.wordpress.com/2017/07/existential-psychotherapy.pdf) 
-- Acknowledging meaninglessness, imminent death, isolation and the freedom we have, in order to overcome anxiety and self loathing. 
+- [Existential Psychotherapy - Irvin D Yalom](https://antilogicalism.files.wordpress.com/2017/07/existential-psychotherapy.pdf) Acknowledging meaninglessness, imminent death, isolation and the freedom we have, in order to overcome anxiety and self loathing. 
 
-- [Absurdism and its Relationship with Existentialism](https://en.wikipedia.org/wiki/Theatre_of_the_Absurd)
-- Looking at the Theatre of the Absurd and its relationship to existentialism: pointlessness in relation to existence.
+- [Absurdism and its Relationship with Existentialism](https://en.wikipedia.org/wiki/Theatre_of_the_Absurd) Looking at the Theatre of the Absurd and its relationship to existentialism: pointlessness in relation to existence.
 
 ## Tutorials
-- [Unity3D Documentation](https://unity3d.com/learn/tutorials/topics/virtual-reality/getting-started-vr-development) 
-- My end goal is to make the game VR compatible, I'll be making the game a first person 'shooter' game.
+- [Unity3D Documentation](https://unity3d.com/learn/tutorials/topics/virtual-reality/getting-started-vr-development) My end goal is to make the game VR compatible, I'll be making the game a first person 'shooter' game.
 
-- [Oculus Rift Documentation](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/) 
-- Documentation for unity to oculus rift VR
+- [Oculus Rift Documentation](https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-dg/) Documentation for unity to oculus rift VR
 
 ## Games
-- [Tilt Brush - Google](https://www.tiltbrush.com/) 
-- The shooting will be transformed into colourful projectile paths of shooting stars.
+- [Tilt Brush - Google](https://www.tiltbrush.com/) The shooting will be transformed into colourful projectile paths of shooting stars.
 
-- [Even the Stars - Pol Clarissou](http://polclarissou.com/eventhestars/) 
-- An esoteric exploration game lacking any real goals other than to live, die and try to enjoy it. Also interested in the feeling and overall aesthetic of the game.
+- [Even the Stars - Pol Clarissou](http://polclarissou.com/eventhestars/) An esoteric exploration game lacking any real goals other than to live, die and try to enjoy it. Also interested in the feeling and overall aesthetic of the game.
 
-- [Space Colors - Team Chaos LCC](http://toucharcade.com/2014/08/07/space-colors-review/) 
-- In this game the player shoots out colourful trails to light up the playing field and cause explosions/trigger animations.
+- [Space Colors - Team Chaos LCC](http://toucharcade.com/2014/08/07/space-colors-review/) In this game the player shoots out colourful trails to light up the playing field and cause explosions/trigger animations.
 
 ## Movies
-- [Wall-E - Andrew Stanton](https://www.youtube.com/watch?v=P8sUVhR7xjE) 
-- For the overall feeling and aesthetic of the game I'd like to reference this scene from Wall-E.
+- [Wall-E - Andrew Stanton](https://www.youtube.com/watch?v=P8sUVhR7xjE) For the overall feeling and aesthetic of the game I'd like to reference this scene from Wall-E.
 
-- [Star Wars - J.J. Abrams](https://www.youtube.com/watch?v=6UG2EdU1LgM) 
-- This movie illustrates colourful shooting trails from a first person perspective in outer space. 
+- [Star Wars - J.J. Abrams](https://www.youtube.com/watch?v=6UG2EdU1LgM) This movie illustrates colourful shooting trails from a first person perspective in outer space. 
 
 ## Audio
-- [NASA - Recordings](https://www.youtube.com/watch?v=0umbmzpQigU) 
-- A Clip from NASA APOLLO 11 First Moon Landing.
+- [NASA - Recordings](https://www.youtube.com/watch?v=0umbmzpQigU) A Clip from NASA APOLLO 11 First Moon Landing.
