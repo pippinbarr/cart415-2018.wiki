@@ -341,3 +341,29 @@ _Advance Wars: Days of Ruin_ "was intended to have a darker atmosphere and more 
 
 * Matt Wester [Pick up and Move Objects | Unity 2017 Tutorial](https://www.youtube.com/watch?v=JtflOvhOO1Y)
 _This tutorial reveals how to pick up and move objects just like the title suggests, the scripts in place and its effects are similar to that of pick up an object in Garry's Mod, I believe this will aid me in my endeavors in creating my next prototype._
+
+
+
+
+
+
+# Vito's 3D Objects References
+
+## Words
+
+- _[10 Rules of Building Great Games & Levels from Hourences](https://80.lv/articles/10-rules-of-building-great-games-and-levels/
+)_
+
+This article touches on the importance of planning, style, lighting and optimization of level design in games.
+
+
+## Videos / Games
+
+- _[Super Mario 3D World's 4 Step Level Design | Game Maker's Toolkit](https://www.youtube.com/watch?v=dBmIkEvEBtA
+)_
+
+This video explains the philosophy of the Nintendo with super Mario and how they constantly introduce new game mechanics and how the level design compensates to learning and interacting with.the new gaming methods.
+
+- _[The Design Behind Super Mario Odyssey | Game Maker's Toolkit](https://www.youtube.com/watch?v=z_KVEjhT4wQ)_
+
+This video also goes through the Super Mario philosophies Nintendo has put into place and how they affect the world in the latest Super Mario game.
