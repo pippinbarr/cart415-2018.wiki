@@ -243,3 +243,30 @@ An episodic adventure game from 2015. The story takes place in a realistic, smal
 - _[Ooblets](https://ooblets.com/)_ 
 
 An upcoming PC game said to be "Harvest Moon meets Pokémon meets Animal Crossing". While this in and of itself sounds like a lot of fun, I was initially drawn to it because of its aesthetic. It really pulls off low poly in a way that harmonizes its character design, colour scheme and theme really well. The pastels and cute, quirky characters placed in these detailed environments fills my heart with nostalgic whimsy and childhood glee. That's the intent, I'm sure.
+
+# Patrick's 3D Objects References
+
+## Keywords
+- cutscene, environment
+
+## Words
+
+[Why Games Have Loading Screens](https://www.scienceabc.com/innovation/why-do-video-games-have-loading-screens.html)
+
+This text goes on to speak about why games have loading screens, and why they are necessary. Talking about how certain games, that are very graphic heavy, or include a lot of assets such as 3D models, sounds, lights etc. require for there to be a longer loading time in order to have the game properly load in as the developers intended it to be.
+
+## Videos
+
+[Pokemon Gameplay](https://youtu.be/0XuJVskYyD0?t=2m21s )
+
+In Pokemon red, or nearly every pokemon game for that matter, the game is never fully showing you everything that is going on. The player has to jump through cutscenes/loading screens/ black screens, in order to be in the next place environment. Examples of in Pokemon are when the player goes from inside a house, to outside of a house, and vise versa. The player is met with a black screen to which it then loads in the new environment.
+
+[Metal Gear Solid](https://youtu.be/WpG9XIfFkE0?t=15m18s)
+
+Same as in pokemon, Metal Gear Solid never entirely shows you everything that is going on in the game. It only shows what is important in that specific instance of the game. An example from Metal Gear Solid is when Snake is infiltrating the base. Only the front part of the base is being shown, until he crawls through a vent, to which the game does a cutscene and loads up a new section of inside the base.
+
+## Games
+
+Pokemon
+Metal Gear
+Skyrim
