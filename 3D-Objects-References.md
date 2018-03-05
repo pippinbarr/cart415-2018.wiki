@@ -218,7 +218,7 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 
 - _[Gravity Rush/Daze](https://www.youtube.com/watch?v=sORkJxxEhDU)_ makes use of gravity (as the game would imply) to traverse through many interesting environments and locations in an interesting floating 3D world.
 
-# Simon-ALbert's 3D Objects References
+# Simon-Albert's 3D Objects References
 
 ## Games
 
