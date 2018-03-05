@@ -89,3 +89,15 @@ In this one, you move around the room as a child playing with a tank and a few o
 [Link 1](https://drive.google.com/open?id=18wjdBxZqHw_LYlCyQGKf4WHQqkT6wnuF)
 
 [Link 2](https://drive.google.com/open?id=1BuCfjgBQvXO2iM2m2khbc-ZiaJuo6UKQ)
+
+# 3D Objects Intervention
+ 
+## Screenshot of game
+
+![](https://github.com/kgapula/cart415/blob/3d-objects-rough/week1_TanksTutorial/UniteBoston2015TrainingDay/Assets/Documentation/roughPrototype.png)
+
+__Team__: Kyle Gapulan
+ 
+## Description of game
+
+In this intervention, shooting a specific object would change their 3D model. The goal would be to let the player use 3D objects not only in a defensive way, as these would let them shape their side of the turf. Players would be able to take cover behind these and “attack” the objects the opponent is hiding behind.
