@@ -432,16 +432,24 @@ Space, colour, therapy
 
 ## Words
 - _Business Insider. _[Game Modding.](http://www.businessinsider.com/video-game-modding-2015-7)_
+
 _A great article that dives more in depth about game modding. Often, games become more popular due to some game mods. This article also lists specific games that game mods had high impact on and why. Often game mods not only change the visual aspects, but the objective as well. Game mods almost becomes this way for players to reimage the game the way they want._
+
 - _Geforce. _[PC Game Mods](https://www.geforce.com/whats-new/articles/history-of-pc-game-mods)_
+
 _A article that gives a broader overview of game modding. Covering the beginnings and how far its grown. It also gives great examples of games that grew even more in popularity due to its modding. Some games in which it created an entire new mission or objective._
+
 - _Treehouse. _[Asset Workflow for Game Art](http://blog.teamtreehouse.com/asset-workflow-game-art-3d-modeling)_
+
 _A great website that gives you a workflow on how to approach 3D game assets and how to get them prepared. It covers things such as UV mapping, scene placement, texturing, conceptualizing._
 
 ## Videos
 - _iwanPlays._[Change 3D Models in Any Unity Game]( https://www.youtube.com/watch?v=06gnQP-6aR0)_
+
 _Sort of like were doing with TANKS, this person has modded a game made previously, the person explains the things he has changed. Gives nice examples of what can be changed in Unity._
+
 - _Typical Gamer._[Super Mario GTA V Mod]( https://www.youtube.com/watch?v=cXsuIshm1vg)_
+
 _A GTA V mod, although these are popular, this person shows a mod that resembles super mario world. I find this interesting because its like an open world for mario, allowing him to choose from mario like vehicles and to simply explore._
 
 
