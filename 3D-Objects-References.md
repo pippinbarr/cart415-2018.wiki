@@ -221,25 +221,16 @@ A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of t
 # Simon-Albert's 3D Objects References
 
 ## Games
-
-* [Superhot](https://www.youtube.com/watch?v=n5lu4Gyb1KM)
-
-Monochrome environments were always very interesting to me, and I think the team behind the shooter Superhot nailed it well. Composition and scale become very interesting, and use two other colors (black and red) to direct the player's eyes.
-
-* [Braid](https://www.youtube.com/watch?v=iD_3GBC3BYk)
-
-Jonathan Blow used a very simple trick to display scrolling dialog. Instead of asking the player to press a key to skip to the next blurb of text, the text is physically embodied in books distributed over the screen and the player has to walk through them to display the text.
+* [Superhot](https://www.youtube.com/watch?v=n5lu4Gyb1KM) Monochrome environments were always very interesting to me, and I think the team behind the shooter Superhot nailed it well. Composition and scale become very interesting, and use two other colors (black and red) to direct the player's eyes.
+* [Braid](https://www.youtube.com/watch?v=iD_3GBC3BYk) Jonathan Blow used a very simple trick to display scrolling dialog. Instead of asking the player to press a key to skip to the next blurb of text, the text is physically embodied in books distributed over the screen and the player has to walk through them to display the text.
 
 ## Movies
-
 * [Enter the Void](https://www.youtube.com/watch?v=jpVSqa3HQOk)
 Gaspar Noé used a lot of camera travelling techniques in this film, which on one hand feel very disorienting, but on the other show that there is either a timelapse, or a parallel story happening.
-
 * [Spring, summer, fall, winter -- and spring](https://www.youtube.com/watch?v=gXyxi-jnKxw)
 Always interesting to see the same environment in different contexts. In this movie, the same house is shown across all four seasons, with each of them associated to a different beat in the story.
 
 ##Words
-
 * [An Architectural Approach to Level Design](https://www.gamasutra.com/blogs/ChrisTotten/20140711/220802/Excerpts_from_An_Architectural_Approach_to_Level_Design.php)
 Architecture is a very misunderstood discipline by level designers, and this book by Chris Totten aims to close the gap between the two. Game designers certainly don't need to become architects in order to craft believable spaces, but a few architecture notions are essential to get better at it.
 
