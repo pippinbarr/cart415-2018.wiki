@@ -35,7 +35,7 @@ __Team__: Roberto Gutierrez
 
 So Far nothing but a bunch of prototype ideas. The main concept of this particular game was to create a center of gravity which would attract objects and the player from around and that the player would need to use slower objects as a means of slowing their descent down, lasting as long as possible. However as time passes I am coming up with different concepts that may better fit the theme of working with 3D objects and environments. Expect the final prototype to be drastically different. 
 
-# TANKS 3D
+# TANKS 2D
  
 ## Screenshot of game
 
