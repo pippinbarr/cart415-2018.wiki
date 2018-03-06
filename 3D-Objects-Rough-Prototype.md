@@ -213,3 +213,14 @@ __Team__: Timothy Thomasson
 For this prototype I am working on displaying procedurally generated / randomized environments. I will create a large bank of free assets from the Unity store and sites like turbo squid. No objects are off limits -- characters, props etc. Initially I liked the idea of creating these room scenes that get generated and the camera pans to view each one -- like peering into an infinitely large apartment building cut in half. However, I am thinking of transitioning this idea to an infinitely large desert landscape -- and random 3D objects from this band get placed around as you move around. Hopefully will create strange imagery placing completely unrelated models together -- also the idea of usage and appropriation -- using peoples work from across the internet and combining it together in an out of context and non-conventional way. 
 
 
+# Tanks In The City
+ 
+## Screenshot of game
+
+![](https://i.imgur.com/3W0LWcm.png)
+
+__Team__: Fadel Ragheb
+ 
+## Description of game
+
+For my prototype, I decided to completely change the setting of the game, from the desert, to a city. This change an aesthetic gives a more "military" vibe to the game, because they'll have to be careful when damaging property on the map, and also attempt to either defeat each other with minimal damage of the city and folks, or defeat an enemy together (In the case of this prototype, giant legos)! (movie style!). This is still the tank game at its core, but changing the dynamics and setting of where the player is and what they must do completely feels different.
