@@ -170,4 +170,4 @@ __Team__: Vincent Gagnon
  
 ## Description of game
 
-Lorem ipsum.
+In a versus experience, one player will become the hunter, the other: the prey. The prey has the ability to swap form (mesh) to become another element in the already existing game level. The bigger the mesh, the faster he can move through the level. In contrast, the smaller the mesh, the slower the prey will move. The prey will need to Blend In its environment, analyze the other player’s patterns in order to get to your final goal, the door that only he sees. The hunter will need to move around, try to trick the other player so that he makes mistakes, and shoot him if he finally finds him. 
