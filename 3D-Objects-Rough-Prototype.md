@@ -159,3 +159,14 @@ __Team__: Anthony Dupont
 ## Description of game
 
 When thinking of altering Tanks' 3D features, the first thing that comes to mind is changing or altering the game assets, more specifically, game modding. Spending alot of time looking at examples of mods on very popular games and how they gave the game a new 'objective' or 'point' got me inspired to approach Tanks this way. Therefore, for this prototype, I want to combine 2 games together, taking assets from one type of game and bringing them into Tanks. More so, the games objective alters as well, now more about exploring the map and having different targets to destroy.
+
+# Blend In!
+ 
+## Screenshot of game
+
+![](https://answers.unity.com/storage/temp/67522-1.png)
+__Team__: Vincent Gagnon
+ 
+## Description of game
+
+Lorem ipsum.
