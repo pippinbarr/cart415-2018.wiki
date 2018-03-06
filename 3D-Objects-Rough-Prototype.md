@@ -127,3 +127,13 @@ How many instances of Tanks! are playing at any given time? What is there beyond
 
 This prototype is shaping up to be a study of brutalism in games and a recurring attempt at the vertigo triggered by the endless instances created by multiplayer games.
 
+# Homeshells
+ 
+## Screenshot of game
+
+[Tank Dancer Screenshot](https://drive.google.com/open?id=1wrBykLa94xQGcJ_8SVU2BbvP7I5qmsOG)
+__Team__: Steven Sych
+ 
+## Description of game
+
+I want to turn tanks into a low key family drama, without actually doing away with TANKS! the game. I'm going to use the house model I made in assignment 1, alongside the dancer model I made in assignment 2, and construct a situation where two young shell siblings play TANKS! Depending on who wins, a different story will unfold. The goal here is going to be to try to contextualize the base TANKS! game in a way that renders it more meaningful without changing the base game in any way.
