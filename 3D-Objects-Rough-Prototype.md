@@ -183,3 +183,18 @@ __Team__: Vito Lapolla
 ## Description of game
 
 Explore the dark forest by collecting all the cubes scattered around. Follow your instincts cause the voice inside your head will tell you when you're getting warmer to your objectives. During your trek avoid being seen by other enemy tanks or they will come after you.
+
+
+# Untitled
+
+## Screenshot of game
+
+![](https://i.imgur.com/Mp8hdQF.jpg)
+
+__Team__: Teagan
+
+# Description of game
+
+This iteration of tanks was based on a prior game I made with processing in 2014.  The short objective of the game (both this one and the initial project) is to take photos of cops committing unethical cop acts. In this iteration, cop tanks chase another tank, sirens blaring. The cop tanks will never go after the player and will only ever chase after a different tank.  The player must take pictures of the cops tanks in order to interrupt this pursuit and neutralize them.  Themes of unequal power dynamics and symbology of objects (semiotics) is considered in this game.  The player feels small due to the tanks that are much bigger than the player and the uncertain and dark environment. The player has no body and are relegated to the role of bystander.  The only way that they are able to assert their presence is by taking pictures of the tanks.  Taking pictures is what projects the player into the space, and they become a part of the environment in this way.
+
+*Note: in the final version the player will not be able to kill all the other tanks.
