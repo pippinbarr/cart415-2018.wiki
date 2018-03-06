@@ -198,3 +198,18 @@ __Team__: Teagan
 This iteration of tanks was based on a prior game I made with processing in 2014.  The short objective of the game (both this one and the initial project) is to take photos of cops committing unethical cop acts. In this iteration, cop tanks chase another tank, sirens blaring. The cop tanks will never go after the player and will only ever chase after a different tank.  The player must take pictures of the cops tanks in order to interrupt this pursuit and neutralize them.  Themes of unequal power dynamics and symbology of objects (semiotics) is considered in this game.  The player feels small due to the tanks that are much bigger than the player and the uncertain and dark environment. The player has no body and are relegated to the role of bystander.  The only way that they are able to assert their presence is by taking pictures of the tanks.  Taking pictures is what projects the player into the space, and they become a part of the environment in this way.
 
 *Note: in the final version the player will not be able to kill all the other tanks.
+
+
+# 3D Object Bank / Procedural Gen. 
+ 
+## Screenshot of game
+
+![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/3DobjectsRough.JPG)
+
+__Team__: Timothy Thomasson
+ 
+## Description of game
+
+For this prototype I am working on displaying procedurally generated / randomized environments. I will create a large bank of free assets from the Unity store and sites like turbo squid. No objects are off limits -- characters, props etc. Initially I liked the idea of creating these room scenes that get generated and the camera pans to view each one -- like peering into an infinitely large apartment building cut in half. However, I am thinking of transitioning this idea to an infinitely large desert landscape -- and random 3D objects from this band get placed around as you move around. Hopefully will create strange imagery placing completely unrelated models together -- also the idea of usage and appropriation -- using peoples work from across the internet and combining it together in an out of context and non-conventional way. 
+
+
