@@ -263,7 +263,7 @@ Trapped in an antiseptic maze, two tanks alternate between hunting and hiding ev
 
 ## Build(s) [Minimum ONE of these formats that works!]
 - [Mac build](https://github.com/jcfmurphy/CART415/releases/download/Rerelease/Full.Prototype.-.Out.of.the.Darkness.Mac.zip) 
-- [Windows build](https://github.com/jcfmurphy/CART415/releases/download/Rerelease/Full.Prototype.-.Out.of.the.Darkness.Windows.zip): 
+- [Windows build](https://github.com/jcfmurphy/CART415/releases/download/Rerelease/Full.Prototype.-.Out.of.the.Darkness.Windows.zip)
 
 # Maze Clan
 
