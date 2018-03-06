@@ -164,7 +164,8 @@ When thinking of altering Tanks' 3D features, the first thing that comes to mind
  
 ## Screenshot of game
 
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://github.com/Skeezy/tanksProtos/blob/master/BlendIn1.png)
+![](https://github.com/Skeezy/tanksProtos/blob/master/BlendIn2.png)
 __Team__: Vincent Gagnon
  
 ## Description of game
