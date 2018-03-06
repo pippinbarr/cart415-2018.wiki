@@ -137,3 +137,14 @@ __Team__: Steven Sych
 ## Description of game
 
 I want to turn tanks into a low key family drama, without actually doing away with TANKS! the game. I'm going to use the house model I made in assignment 1, alongside the dancer model I made in assignment 2, and construct a situation where two young shell siblings play TANKS! Depending on who wins, a different story will unfold. The goal here is going to be to try to contextualize the base TANKS! game in a way that renders it more meaningful without changing the base game in any way.
+
+# Environment
+ 
+## Screenshot of game
+
+![](https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-03-05%20at%208.14.43%20PM.png)
+__Team__: Patrick Vasile
+ 
+## Description of game
+
+Environments is a journey through different environments that one can find when navigating through a specific space. The player isn't overwhelmed by examining the environments as a whole, but they can examine and appreciate the craft of building the separate entities of the environments with specific rooms that showcase different environments.
