@@ -131,7 +131,7 @@ This prototype is shaping up to be a study of brutalism in games and a recurring
  
 ## Screenshot of game
 
-[Tank Dancer Screenshot](https://drive.google.com/open?id=1wrBykLa94xQGcJ_8SVU2BbvP7I5qmsOG)
+[Shell kid plays games](https://drive.google.com/open?id=1wrBykLa94xQGcJ_8SVU2BbvP7I5qmsOG)
 __Team__: Steven Sych
  
 ## Description of game
