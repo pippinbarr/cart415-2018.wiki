@@ -148,3 +148,14 @@ __Team__: Patrick Vasile
 ## Description of game
 
 Environments is a journey through different environments that one can find when navigating through a specific space. The player isn't overwhelmed by examining the environments as a whole, but they can examine and appreciate the craft of building the separate entities of the environments with specific rooms that showcase different environments.
+
+# Super Tanks World
+ 
+## Screenshot of game
+
+![](https://github.com/antho247/CART_415/blob/master/Tanks3DScreenShot.png)
+__Team__: Anthony Dupont
+ 
+## Description of game
+
+When thinking of altering Tanks' 3D features, the first thing that comes to mind is changing or altering the game assets, more specifically, game modding. Spending alot of time looking at examples of mods on very popular games and how they gave the game a new 'objective' or 'point' got me inspired to approach Tanks this way. Therefore, for this prototype, I want to combine 2 games together, taking assets from one type of game and bringing them into Tanks. More so, the games objective alters as well, now more about exploring the map and having different targets to destroy.
