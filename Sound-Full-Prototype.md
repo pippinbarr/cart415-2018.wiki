@@ -88,8 +88,8 @@ Play as the king tank quelling the revolution. The citizens will try to surround
 (Use WASD to move and SPACE to shoot)
 
 ## Build(s) [Minimum ONE of these formats that works!]
-- Mac build: https://github.com/jcfmurphy/415-Builds/releases/download/TanksMiserables/Full.Prototype.-.Tanks.Miserables.-.Mac.zip
-- Windows build: https://github.com/jcfmurphy/415-Builds/releases/download/TanksMiserables/Full.Prototype.-.Tanks.Miserables.-.Windows.zip
+- [Mac build](https://github.com/jcfmurphy/CART415/releases/download/Rerelease/Full.Prototype.-.Tanks.Miserables.-.Mac.zip) 
+- [Windows build](https://github.com/jcfmurphy/CART415/releases/download/Rerelease/Full.Prototype.-.Tanks.Miserables.-.Windows.zip)
 
 # Forward
 
