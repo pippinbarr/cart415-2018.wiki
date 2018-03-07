@@ -252,6 +252,16 @@ __Team__: Sam Bourgault
 The rules and the physics in games feel arbitrary since it depends only on the developer’s will. The TANKS! game follows the conventional laws of the world in which it was built in. This one we are in right now. In this version of TANKS!, the UI is taking care of you and bring you to an experimental lab showing you how physics can be broken inside a game engine.
 
 
+# Not so Dangerous Rain
+ 
+## Screenshot of game
+
+![](https://raw.githubusercontent.com/dougher/cart415/Object/Tanks!/Wiki/Not%20so%20dangerous%20rain.png)
+__By__: Dougy Hérard 
+ 
+## Description of game
+
+This project shows a rain of bullets falling on the Tanks and steadily covering the environment. Though this project isn't much developed, I aim to explore around this contrast between something calming as rain and something as deadly as bullets. It would be interesting to have the environment slowly crumble under the ceaseless downpour. Another thing I thought about was having the rain to throw splashes of blood everywhere, evoking the violence that is removed from such kid-friendly portrayal of war.
 
 
 
