@@ -18,7 +18,7 @@ A tentative manifesto. Let's try to edit this over the course?
 ## Experimental implies a _risk_
 
 - We need to accept that what we make _may not be successful_
-- We need to be able to _assess how successful our work it and be honest about it_
+- We need to be able to _assess how successful our work is and be honest about it_
 
 ## Experimental comes in _many experiential flavours_
 
