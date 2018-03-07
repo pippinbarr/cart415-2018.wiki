@@ -254,8 +254,6 @@ The rules and the physics in games feel arbitrary since it depends only on the d
 
 # Not so Dangerous Rain
  
-## Screenshot of game
-
 ![](https://raw.githubusercontent.com/dougher/cart415/Object/Tanks!/Wiki/Not%20so%20dangerous%20rain.png)
 __By__: Dougy Hérard 
  
