@@ -491,7 +491,7 @@ Interesting to me because all of the animations are done on objects whose form w
 
 - _[The Last Night](https://youtu.be/UJfeziEzSg4?t=3m3s)_
 
-Very cool style of combining 3D and 2D visuals. Especially like the part of the video where they toggle the '2D' button (in the Unity editor)...
+Very cool style of combining 3D and 2D visuals. I Especially like the part of the video where they toggle the '2D' button (in the Unity editor)...
 
 # Vincent’s 3D Objects References
 
