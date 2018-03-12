@@ -9,3 +9,7 @@ Prepare a 5-minute presentation of your work for the course. This should include
   - Explain your design process (make reference to your process journal to recall this)
   - Tell us the thing you are most happy about with the game
   - Tell us something specific you learned through making the game
+
+# Grading
+
+The presentation will be graded according to completeness in terms of the above elements, staying within (but not far below) the time limit, and offering insight into the nature of design and development in the context of the course.
