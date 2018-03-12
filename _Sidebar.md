@@ -16,4 +16,8 @@
     - [[Rough Prototypes|3D Objects Rough Prototype]]
     - [[Full Prototypes|3D Objects Full Prototype]] 
 - [[Final Project]]
+  - [[Final Presentation]]
+  - [[Final Project Release]] on [itch.io](http://www.itch.io/)
+  - [[Press Kit]]
+  - [[Process Journal]]
 - [[Technical Resources]]
