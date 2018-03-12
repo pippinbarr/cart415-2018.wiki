@@ -27,3 +27,7 @@ There's no one correct way to write a press kit, but for the purposes of this cl
 For examples of solid press kits along with a small tool for creating them, see Vlambeer's [dopresskit()](http://dopresskit.com/)
 
 Given this is a one-off, however, you may just want to create your press kit as plain HTML, a page on your GitHub repository wiki, or something along those lines.
+
+# Grading
+
+Press kits will be graded on completeness, clarity, and the degree to which they make me want to write an article about your games!
