@@ -29,6 +29,8 @@ Follow itch.io's requirements in the game uploading interface to include
 - Screenshots (this can come from your [[Press Kit]])
 - Mac OS X __and__ Windows builds of your single game (with menu system) or multiple separate games
 
+__Provide a link to your [[Press Kit]] from the release page!__
+
 ## Grading
 
 Grading will focus on the polish, improvements, and changes you have made to your games since their full prototype state.
