@@ -263,12 +263,12 @@ This project shows a rain of bullets falling on the Tanks and steadily covering 
 
 # Tanks League!
  
-## Screenshot of game
+## Screenshot
 
 ![](https://i.imgur.com/2LVxKET.png)
 __By__: Edwin Lucu
  
-## Description of game
+## Description
 
 The best of both worlds of Rocket League and Tanks! collide! Strike the ball into the net and gain as many points as you can gather, but be careful, you might blow yourself up in the process! Use UP/DOWN/LEFT/RIGHT to move and Z to shoot!
 
