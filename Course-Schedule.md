@@ -122,7 +122,7 @@ For next week:
 
 ---
 
-# Week 08 - 5 March 2018 - [[3D Objects]] II
+# ~~Week 08 - 5 March 2018 - [[3D Objects]] II~~
 
 - Students lead discussion of 3D Objects (see [[3D Objects References]])
 - Showing rough [[3D Objects Project]] prototypes to Pippin
@@ -139,10 +139,15 @@ For next week:
 
 # Week 09 - 12 March 2018 - [[3D Objects]] III
 
-- Playtesting and class discussion of any new prototypes or progress people have to show
 - [[3D Objects Project]] continues, completed prototype is due next week
 - Presentation and discussion of the [[Final Project]]
 - Studio time
+
+For next week:
+- Work on the [[3D Objects Project]], finish the [[3D Objects Full Prototype]] by next Monday (ideally)
+
+During next week:
+- Work on the [[Final Project]] components
 
 ---
 
