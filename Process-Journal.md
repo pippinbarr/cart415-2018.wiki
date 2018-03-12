@@ -23,6 +23,8 @@ __During development__: Aim to have at least one entry into the journal for ever
 
 __After the prototype is done__: Write down your thoughts about how the prototype turned out, compare the result with your thoughts at the beginning of the process, reflect on what you learned in the process, write about what you would do differently, think about where you want to take the prototype next, or new ideas it has triggered.
 
+__During the final release process__: See [[Final Project Release]] for guidelines on writing process journal entries during this time, including the final changelog.
+
 Process journal entries can function like a diary and do not need to be formally written in essay form. They must, however, be reflective and intelligent writing about your design and implementation work, especially in terms of thinking about the topic of the project (Lights, Camera) in relation to the base game (_TANKS!_), the Unity engine, and game design in general.
 
 You can use Pippin's process journals from past (and current) projects as a reference, but clearly you don't have to write as much as he does:
