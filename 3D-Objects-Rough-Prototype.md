@@ -265,7 +265,7 @@ This project shows a rain of bullets falling on the Tanks and steadily covering 
  
 ## Screenshot
 
-![](https://i.imgur.com/2LVxKET.png)
+![](https://i.imgur.com/ulrVJ7Q.png)
 __By__: Edwin Lucu
  
 ## Description
