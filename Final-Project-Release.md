@@ -24,9 +24,9 @@ You should release all the games on a _single_ itch.io page, so you should come 
 
 Follow itch.io's requirements in the game uploading interface to include
 
-- A description (this can come from your [[Final Project Press Kit]])
-- A trailer (this can come from your [[Final Project Press Kit]])
-- Screenshots (this can come from your [[Final Project Press Kit]])
+- A description (this can come from your [[Press Kit]])
+- A trailer (this can come from your [[Press Kit]])
+- Screenshots (this can come from your [[Press Kit]])
 - Mac OS X __and__ Windows builds of your single game (with menu system) or multiple separate games
 
 ## Grading
