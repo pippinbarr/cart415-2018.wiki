@@ -31,6 +31,13 @@ Follow itch.io's requirements in the game uploading interface to include
 
 __Provide a link to your [[Press Kit]] from the release page!__
 
-## Grading
+# Process Journal
 
-Grading will focus on the polish, improvements, and changes you have made to your games since their full prototype state.
+During your creation of the release you should write a minimum of __four__ process journal entries:
+
+- One entry per game which represents your reflections on the prototype version and how you will transform (or have transformed) it into the release version, focusing most of all on the reasons for your decisions
+- One entry at the end of the entire process that represents a changelog of all the work you have done on the three games between the full prototype version and the release version
+
+# Grading
+
+Grading will focus on the polish, improvements, and changes you have made to your games since their full prototype state (the changelog entry in your process journal will be important for this).
