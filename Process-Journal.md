@@ -1,3 +1,5 @@
+__Due__: Sunday, 29 April 2018
+
 The Process Journal is intended to keep a record of your insights into the design and implementation of each of the three prototyping projects as well as the final project collecting them into a finished game.
 
 Make sure you link to your Process Journal on the [[People]] page.
@@ -28,6 +30,10 @@ You can use Pippin's process journals from past (and current) projects as a refe
 - TANKS!ES: https://github.com/pippinbarr/tankses/wiki
 - Sibilant Snakelikes: https://github.com/pippinbarr/sibilant-snakelikes/blob/master/process/README.md
 - It is as if you were doing work: https://github.com/pippinbarr/itisasifyouweredoingwork/blob/master/process/README.md
+
+## Submission
+
+Your process journal should be linked to on the [[People]] page.
 
 ## Grading
 
