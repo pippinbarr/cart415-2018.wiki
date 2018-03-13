@@ -268,11 +268,11 @@ __By__: Pandora Alcorn
  
 ## Description of game
 
-In this prototype, explore space with WASD and change heights by using the left and right mouse buttons. Land on planets and explore their surfaces (currently only one planet, has this capacity). In the final version, the tank will have a toxic effect on the planets, slowly destroying them as you wander, eventually removing each from the solar system.
+In this prototype, explore space with WASD and change heights by using the left and right mouse buttons. Land on planets and explore their surfaces (currently only one planet has this capacity). In the final version, the tank will have a toxic effect on the planets, slowly destroying them as you wander, eventually removing each from the solar system.
 
 ## Build
 
-! [] ()
+! [] (https://drive.google.com/file/d/11h2TMDPVC-oL_lHVUS4dZ3XY1poEnD4V/view?usp=sharing)
 
 
 
