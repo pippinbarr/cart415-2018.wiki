@@ -34,10 +34,10 @@ In Miracle of Life, the tank that the player controls ages overtime. Upon reachi
 __By__: Steven Sych
 
 ## Screenshot of game
-Screenshot(https://drive.google.com/file/d/1wrBykLa94xQGcJ_8SVU2BbvP7I5qmsOG/view?usp=sharing)
+Screenshot: https://drive.google.com/file/d/1wrBykLa94xQGcJ_8SVU2BbvP7I5qmsOG/view?usp=sharing
 
 ## Description of game
-You begin as a young shell child, who wakes up late. Your non-gendered parent is in the kitchen, your little brother is on the couch, already gaming. You join him but you realize that his skills far surpass yours. Your advantage lies in the fact that you’re bigger, stronger, and more of a jerk. As the game goes on you can choose to cheat by hitting your brother and interrupting his controls. But if you do it too much, he might just (himself) explode. I am now thinking of this project as a kind of menu for the tanks game: in the morning you ‘start game’ by clicking on your little brother (or you simply watch him play if you choose); during the game you can rely on your non-diegetic advantages to win the game; after the game you can either find your brother under the table (pull up the table cloth!) and click on him to play again, or you can click on your bed and reset the whole scene to the morning.
+You begin as a young shell child who wakes up late. Your non-gendered parent is in the kitchen, your little brother is on the couch, already gaming. You join him (click on him) but you realize that his skills far surpass yours. Your advantage lies in the fact that you’re bigger, stronger, and more of a jerk. As the game goes on you can choose to cheat by hitting your brother (click him during the game) and interrupting his controls. But if you do it too much, he might just (himself) explode, transitioning you to a nighttime scene where your brother hides 'neath the table ashamed, the living room in disarray from his temper tantrum. I am now thinking of this project as a kind of menu for the tanks game: in the morning you ‘start game’ by clicking on your little brother (or you simply watch him play if you choose); during the game you can rely on your non-diegetic advantages to win the game; after the game you can either find your brother under the table (pull up the table cloth by clicking!) and click on him to play again, or you can click on your bed and reset the whole scene to the morning.
 
 Note: I couldn’t get the actual TANKS! Controls working during the game, so the scene plays out with AI for the moment. 
 
