@@ -63,3 +63,24 @@ Mac build playable [here](https://drive.google.com/open?id=1coryMIAkfDXA_7Ls3vw9
 
 ## Credits
 [Here](https://docs.google.com/document/d/1ciOG3FqnX9bqyQDDO-UFtfEItJqTV9UII1L5t851mmo/edit?usp=sharing)
+
+# Makers Complex
+
+__Team__: Patrick Vasile
+
+## Screenshot of game
+![](https://answers.unity.com/storage/temp/67522-1.png)
+
+## Description of game
+
+(Maybe I took this too deep, maybe I hit it spot on, maybe I just made a worthless game). <--- Makers Complex
+
+Makers Complex, is a story about the inner dialogue of anyone who makes anything. Paintings, Films, Games, Graphics. Whatever is may be, Makers Complex attempts to fill that dialogue, one may have. I took to making this game as a personal work. In which my feelings could be left in the work. In making the game, I really wanted to play on the aspect of making different environments, classrooms and hallways to be more specific. I also wanted for the story to relate to the environment. Being 21, and spending nearly my entire life in a school, and having inner frustrations about the content that I create. I wanted to make a game that spoke to that inner frustration. The frustration of not being good enough and lacking any thought provoking work. As well as replicating the cycle of being a student. The roaming of the halls, and the walking into classrooms, are the ways that I wanted to replicate the cycle.
+
+The sound and colours of the game are stripped out to emphasize on that notion of being boring. Also allowing for the player to focus on what is in front of them. The lack of sounds is deafening, and allows for the player to possibly think and maybe connect with the story, without getting distracted with upbeat music, or the rustling and growling of an engine. 
+
+(Maybe I took this too deep, maybe I hit it spot on, maybe I just made a worthless game). <--- Makers Complex
+
+## Build(s)
+- Mac build (__ideal__): https://drive.google.com/file/d/10jlAsuM3iSZUlwrYO5AvPPssDYfCIkuj/view?usp=sharing
+
