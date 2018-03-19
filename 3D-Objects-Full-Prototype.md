@@ -90,3 +90,22 @@ Use the E key to go through doors (you are not able to pass through ALL doors, t
 
 ## Build(s)
 - Mac build: https://drive.google.com/file/d/10jlAsuM3iSZUlwrYO5AvPPssDYfCIkuj/view?usp=sharing
+
+# the discussion
+
+__Team__: Sam Bourgault
+
+## Screenshot of game
+![]()
+![]()
+
+## Description of game
+This prototype presents the first-person perspective of a discussion between four creatures composed of different tanks' parts. One of them leads the conversation, talking about the identity, real and virtual. The player is part of the discussion but does s/he really have autonomy in this world praising freedom?
+
+Controls
+WASD
+SPACE when you are done reading a bit of dialogue.
+
+## Build(s)
+-Mac Build: 
+
