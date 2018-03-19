@@ -69,7 +69,9 @@ Mac build playable [here](https://drive.google.com/open?id=1coryMIAkfDXA_7Ls3vw9
 __Team__: Patrick Vasile
 
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://raw.githubusercontent.com/pvasile/CART415/master/LoadingScreen.png)
+![](https://raw.githubusercontent.com/pvasile/CART415/master/Classroom.png)
+![](https://raw.githubusercontent.com/pvasile/CART415/master/Hallway.png)
 
 ## Description of game
 
@@ -82,5 +84,4 @@ The sound and colours of the game are stripped out to emphasize on that notion o
 (Maybe I took this too deep, maybe I hit it spot on, maybe I just made a worthless game). <--- Makers Complex
 
 ## Build(s)
-- Mac build (__ideal__): https://drive.google.com/file/d/10jlAsuM3iSZUlwrYO5AvPPssDYfCIkuj/view?usp=sharing
-
+- Mac build: https://drive.google.com/file/d/10jlAsuM3iSZUlwrYO5AvPPssDYfCIkuj/view?usp=sharing
