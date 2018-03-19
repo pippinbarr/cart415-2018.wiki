@@ -96,18 +96,15 @@ Use the E key to go through doors (you are not able to pass through ALL doors, t
 __Team__: Sam Bourgault
 
 ## Screenshot of game
-![]()
-![]()
+![](https://github.com/sambourgault/cart415/blob/master/discussion.png)
+![](https://github.com/sambourgault/cart415/blob/master/market.png)
 
 ## Description of game
 This prototype exhibits a first-person perspective of a discussion between four creatures composed of different tanks' parts. One of them leads the conversation, talking about identity, real and virtual. Here the 3D objects speak up about their situation. This game is for them to express themselves, not for the player. The player is part of the discussion, certainly, but does s/he really have autonomy in this world praising freedom?
 
 *Controls*
 
-WASD
-
-SPACE when you are done reading a bit of dialogue.
+WASD and SPACE when you are done reading a bit of dialogue.
 
 ## Build(s)
--Mac Build: 
-
+-Mac Build: https://drive.google.com/drive/folders/1y9aBxyQzMumJD-rJjxj6prV3CXtffRtw?usp=sharing
