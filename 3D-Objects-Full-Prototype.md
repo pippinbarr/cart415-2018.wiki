@@ -83,5 +83,10 @@ The sound and colours of the game are stripped out to emphasize on that notion o
 
 (Maybe I took this too deep, maybe I hit it spot on, maybe I just made a worthless game). <--- Makers Complex
 
+Controls
+
+Use the arrow keys to navigate
+Use the E key to go through doors (you are not able to pass through ALL doors, their will be an on screen prompt that says E to Enter)
+
 ## Build(s)
 - Mac build: https://drive.google.com/file/d/10jlAsuM3iSZUlwrYO5AvPPssDYfCIkuj/view?usp=sharing
