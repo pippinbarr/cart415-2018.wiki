@@ -45,3 +45,21 @@ Note: I couldn’t get the actual TANKS! Controls working during the game, so th
 
 ## Builds
 - Mac build: https://drive.google.com/open?id=1Nh-gFGdUDuoq1jVsmvGRfqJldfeAZoIV
+
+# Space to Play
+
+By: Rebecca Goodine
+
+## Screenshot of Game
+![](https://i.imgur.com/9t2t8gr.png)
+
+## Description of game
+It's almost lunchtime but you're having too much fun playing with your toys and asked your mum for <i>"just a few more minutes."</i> 
+
+Use arrow keys to move, hold space to play. 
+
+## Build
+Mac build playable [here](https://drive.google.com/open?id=1coryMIAkfDXA_7Ls3vw9EW36SFmEzGU3)
+
+## Credits
+[Here](https://docs.google.com/document/d/1ciOG3FqnX9bqyQDDO-UFtfEItJqTV9UII1L5t851mmo/edit?usp=sharing)
