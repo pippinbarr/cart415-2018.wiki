@@ -194,3 +194,17 @@ Disclaimer: I used Pippin’s pluggable AI for RedTank.
 
 ## Build
 - Windows build: https://drive.google.com/file/d/1BgfCyjBN1flHVw7fza7cwrjHLojwcg-A/view?usp=sharing
+
+# Blend In!
+
+__Team__: Vincent Gagnon
+
+## Screenshot of game
+![](https://answers.unity.com/storage/temp/67522-1.png)
+
+## Description of game
+Lorem ipsum.
+
+## Build:
+- Mac build (__ideal__): http://provide.a/link/to/your/mac/build
+
