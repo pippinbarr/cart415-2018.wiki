@@ -267,5 +267,5 @@ __Team__: Edwin Lucu
 ## Description of game
 Shoot for the Blue Barrel for massive points! Use Z to fire a shell to propel the ball inside, careful though, the objects on the field will push the ball away and take away points! How many points can you gather before the game resets? Use the directional arrows to move.
 
-## Build(s) (__at least one, obviously, ideally mac for Pippin's convenience__)
-- Mac build (__ideal__): https://www.dropbox.com/s/dupbtyzs1q6wlhf/mac.app.zip?dl=0
+## Build(s)
+- Mac build: https://www.dropbox.com/s/dupbtyzs1q6wlhf/mac.app.zip?dl=0
