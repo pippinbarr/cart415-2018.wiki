@@ -151,5 +151,5 @@ __By__: Joshua Murphy
 While TANKS! is a "3D" game, its gameplay takes place in only two of those dimensions (on the surface of a plane). TANKS 2D! pushes this dichotomy even further. The game appears to add to the original's "3D-ness" by wrapping the gameplay area onto the surface of a cube so that the tanks move in all three spatial dimensions. The space is also fragmented by "portals" that prevent the tank from travelling continuously across faces, instead transporting the tank to a non-contiguous face. However, the gameplay is still bound to 2D surfaces, the tanks and shells are now 2D sprites rather than 3D objects. Is TANKS 2D! more D-ed or less D-ed than Tanks!? Decide for yourself.
 
 ## Builds
-(Mac build) [https://github.com/jcfmurphy/CART415/releases/download/TANKS2D/Full.Prototype.-.Tanks.2D.-.Mac.zip]
-(Windows build) [https://github.com/jcfmurphy/CART415/releases/download/TANKS2D/Full.Prototype.-.Tanks.2D.-.Windows.zip]
+[Mac build](https://github.com/jcfmurphy/CART415/releases/download/TANKS2D/Full.Prototype.-.Tanks.2D.-.Mac.zip)
+[Windows build](https://github.com/jcfmurphy/CART415/releases/download/TANKS2D/Full.Prototype.-.Tanks.2D.-.Windows.zip)
