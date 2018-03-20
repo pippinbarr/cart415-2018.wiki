@@ -237,10 +237,10 @@ __Team__: Timothy Thomasson
 ## Description of game
 An endless desert landscape scattered with random models from the internet. 
 
-## Build(s) (__at least one, obviously, ideally mac for Pippin's convenience__)
+## Build(s) 
 - Mac build (__ideal__): http://provide.a/link/to/your/mac/build
 - Windows build: http://provide.a/link/to/your/windows/build
-- WebGL build: http://provide.a/link/to/your/webgl/build
+
 
 # Super Tank Bros
 
