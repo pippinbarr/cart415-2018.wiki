@@ -268,3 +268,17 @@ Shoot for the Blue Barrel for massive points! Use Z to fire a shell to propel th
 
 ## Build(s)
 - Mac build: https://www.dropbox.com/s/dupbtyzs1q6wlhf/mac.app.zip?dl=0
+
+# Wizard Tanks
+
+__Team__: Kyle Gapulan
+
+## Screenshot
+![](https://github.com/kgapula/cart415/blob/3d-objects-rough/week1_TanksTutorial/UniteBoston2015TrainingDay/Assets/Documentation/fullPrototype.PNG?raw=true)
+
+## Description of game
+In this iteration, I wanted players to be able to affect and alter the environment, just like in the 2D Tanks game. Players can place blocks by pressing their respective keys (Q for P1, M for P2), which they can use to their advantage since these objects offer some defensive cover. When shooting 3D objects, they will turn into another object. With this, you are able to build your defenses and alter the objects placed on your opponent's side.
+In the final project, there will be a limit to how many objects can be placed by each player, with UI elements reflecting that information.
+
+## Build(s)
+- Windows build: https://github.com/kgapula/cart415/releases/tag/3dobjects
