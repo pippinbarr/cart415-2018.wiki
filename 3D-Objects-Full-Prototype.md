@@ -208,3 +208,18 @@ One is trying to Blend in in the map by disguising himself in different in-game 
 ## Build:
 - Mac build (__ideal__): https://github.com/Skeezy/tanksProtos/blob/master/BlendInBuild.zip
 
+
+# One in the Same
+
+__Team__: Laura Hirsh
+
+## Screenshot of game
+![](https://answers.unity.com/storage/temp/67522-1.png)
+
+## Description of game
+Lorem ipsum.
+
+## Build(s) (__at least one, obviously, ideally mac for Pippin's convenience__)
+- Mac build (__ideal__): http://provide.a/link/to/your/mac/build
+- Windows build: http://provide.a/link/to/your/windows/build
+- WebGL build: http://provide.a/link/to/your/webgl/build
