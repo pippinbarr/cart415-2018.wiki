@@ -219,12 +219,11 @@ __Team__: Laura Hirsh
 
 
 ## Description of game
-This game is intended to illustrate the direct relationship between bees, pollination, humans and the produce found in the grocery store. The actions of your shopping cart are directly related to the actions of the bee, this mechanic is intended to emphasize the direct relationship between our consumables and the necessity of bees.
+This game is intended to illustrate the relationship between bees, pollination, humans and the produce found in the grocery store. As bees are responsible for the pollination of much of the produce in the supermarkets today, their decline in population directly effects the amount of produce we see on the shelves. In order for the produce to appear, the bee must pollinate the corresponding plant, but not without your help. The actions of your shopping cart are directly related to the actions of the bee, this mechanic is intended to emphasize the direct relationship between our consumables and the necessity of bees. Navigating the world as a bee with the means to pollinate is impossible if the player solely focuses on their own consumer path, realizing the relationship between the actions of the consumer and the bee highlights the theme of the game.
 
-## Build(s) (__at least one, obviously, ideally mac for Pippin's convenience__)
-- Mac build (__ideal__): http://provide.a/link/to/your/mac/build
-- Windows build: http://provide.a/link/to/your/windows/build
-- WebGL build: http://provide.a/link/to/your/webgl/build
+## Build
+- Mac build (__ideal__): https://drive.google.com/file/d/1QV68WIQKdgpPYzKlMKNOgEJEms6m4ZFJ/view?usp=sharing
+
 
 
 
