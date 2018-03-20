@@ -123,3 +123,13 @@ Stuck in a bizarre world where up is down and left is also. Navigate through the
 - Mac build (__ideal__): http://provide.a/link/to/your/mac/build
 - Windows build: https://drive.google.com/drive/folders/1MUtXxFxeCsKGvsfWfKCsD_Og1mDnzmFy?usp=sharing
 
+#Grounded
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/grounded.png)
+__By__: Simon-Albert Boudreault
+
+_How used to violence are we, as gamedevs? No one can escape it, not even in one of Unity's most popular and complete tutorials: a game about tanks obliterating each other. Violence is tangled in the most unnocuous spaces, barely there, but at the same time all-emcompassing. I have beef over this, over us being gradually desensitized from it. Over the default use of "vague middle-eastern" setting used; over the endless searching and destroying. War is bleak, empty and absurd, just like my game._
+
+[Mac](asdf)
+[Windows](asdf)
+
+
