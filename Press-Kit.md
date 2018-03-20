@@ -24,7 +24,7 @@ There's no one correct way to write a press kit, but for the purposes of this cl
 - Credits: provide credits for the games
 - Contact: provide contact information (I often use my.email+press@myhost.com so that I can filter messages - everything after the + is ignored in terms of actual email routing)
 
-For examples of solid press kits along with a small tool for creating them, see Vlambeer's [dopresskit()](http://dopresskit.com/). Pippin has also written many, many press kits for hit games (since [A Series of Gunshots](http://www.pippinbarr.com/2015/11/19/a-series-of-gunshots/)). You can find his press kits linked from his [list of games](http://www.pippinbarr.com/category/games/). (Note that Pippin's press kits stray into parody at times - particularly his descriptions and features - which is a conscious decision you can make too if it is _relevant_.)
+For examples of solid press kits along with a small tool for creating them, see Vlambeer's [dopresskit()](http://dopresskit.com/). Pippin has also written many, many press kits for his games (since [A Series of Gunshots](http://www.pippinbarr.com/2015/11/19/a-series-of-gunshots/)). You can find his press kits linked from his [list of games](http://www.pippinbarr.com/category/games/). (Note that Pippin's press kits stray into parody at times - particularly his descriptions and features - which is a conscious decision you can make too if it is _relevant_.)
 
 Given this is a one-off, however, you may just want to create your press kit as plain HTML, a page on your GitHub repository wiki, or something along those lines.
 
