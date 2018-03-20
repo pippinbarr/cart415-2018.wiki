@@ -214,10 +214,12 @@ One is trying to Blend in in the map by disguising himself in different in-game 
 __Team__: Laura Hirsh
 
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](http://i68.tinypic.com/8xkjuo.png)
+![](http://i68.tinypic.com/8yby4z.png)
+
 
 ## Description of game
-Lorem ipsum.
+This game is intended to illustrate the direct relationship between bees, pollination, humans and the produce found in the grocery store. The actions of your shopping cart are directly related to the actions of the bee, this mechanic is intended to emphasize the direct relationship between our consumables and the necessity of bees.
 
 ## Build(s) (__at least one, obviously, ideally mac for Pippin's convenience__)
 - Mac build (__ideal__): http://provide.a/link/to/your/mac/build
