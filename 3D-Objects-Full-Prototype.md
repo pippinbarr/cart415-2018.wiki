@@ -128,7 +128,7 @@ Stuck in a bizarre world where up is down and left is also. Navigate through the
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/grounded.png)
 By Simon-Albert Boudreault
 
-How used to violence are we, as gamedevs? No one escapes it, not even in one of Unity's most popular tutorials: a game about tanks obliterating each other. Violence is tangled in the most unnocuous spaces, barely there, but at the same time all-emcompassing. I have beef over this, over us being gradually desensitized from it. Over the default use of vague middle-eastern settings; over the endless searching and destroying. War is bleak and empty and absurd, just like my game.
+How used to violence are we, as gamedevs? No one escapes it, not even in one of Unity's most popular tutorials: a game about tanks obliterating each other. Violence is tangled in the most unnocuous spaces, barely there, but at the same time all-emcompassing. I have beef over this; over us being gradually desensitized from it; over the default use of vague middle-eastern settings; over the endless searching and destroying. War is bleak and empty and absurd, just like my game.
 
 * [Mac](https://github.com/saboudreault/CART415/releases/tag/objectsfinal02_m)
 * [Windows](https://github.com/saboudreault/CART415/releases/tag/objectsfinal02_w)
