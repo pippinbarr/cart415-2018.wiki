@@ -203,9 +203,8 @@ __Team__: Vincent Gagnon
 ![](https://github.com/Skeezy/tanksProtos/blob/master/BlendIn_screenshot.png)
 
 ## Description of game
-Lorem ipsum.
+One is trying to Blend in in the map by disguising himself in different in-game environment models! The other is Hunting trying to figure out where the other one is. As someone trying to blend in, you need to reach the cave that only you sees.  The bigger the model, the faster it moves so use that to your advantage!
 
 ## Build:
-- Mac build (__ideal__): https://github.com/Skeezy/tanksProtos/blob/master/BlendInBuild.zip
 - Mac build (__ideal__): https://github.com/Skeezy/tanksProtos/blob/master/BlendInBuild.zip
 
