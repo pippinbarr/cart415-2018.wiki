@@ -114,13 +114,14 @@ WASD and SPACE when you are done reading a bit of dialogue.
 __Team__: Roberto Gutierrez
 
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://i.imgur.com/74E9Ob2.png)
+![](https://i.imgur.com/MVaTdPC.png)
 
 ## Description of game
 Stuck in a bizarre world where up is down and left is also. Navigate through the faces of this are and environments by traveling through the strange portals. Look around in first person or third (Press Q to Switch) and Find a way out of your memories. Current build only has one working portal and lacks textures. For final build these issues should be Ironed out.
 
 ## Build(s) (__at least one, obviously, ideally mac for Pippin's convenience__)
-- Mac build (__ideal__): http://provide.a/link/to/your/mac/build
+- Mac build (__ideal__): https://drive.google.com/open?id=1vDptsacFw9wkV6kMcksJp1Yp6Wx8jGhS
 - Windows build: https://drive.google.com/drive/folders/1MUtXxFxeCsKGvsfWfKCsD_Og1mDnzmFy?usp=sharing
 
 # Grounded
