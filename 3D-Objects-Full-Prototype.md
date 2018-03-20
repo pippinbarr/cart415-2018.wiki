@@ -200,11 +200,12 @@ Disclaimer: I used Pippin’s pluggable AI for RedTank.
 __Team__: Vincent Gagnon
 
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://github.com/Skeezy/tanksProtos/blob/master/BlendIn_screenshot.png)
 
 ## Description of game
 Lorem ipsum.
 
 ## Build:
-- Mac build (__ideal__): http://provide.a/link/to/your/mac/build
+- Mac build (__ideal__): https://github.com/Skeezy/tanksProtos/blob/master/BlendInBuild.zip
+- Mac build (__ideal__): https://github.com/Skeezy/tanksProtos/blob/master/BlendInBuild.zip
 
