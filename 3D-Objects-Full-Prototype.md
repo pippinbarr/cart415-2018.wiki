@@ -252,7 +252,7 @@ __Team__: Anthony Dupont
 ![](https://github.com/antho247/CART_415/blob/master/Tanks_3D_2.png)
 
 ## Description of game
-Super Tank Bros was created to explore the original TANKS!'s aspect of Level Art. Exploring game mods, I was inspired by this idea of taking other games(perhaps completely different) and combining them with the another game. In case, TANKS combined with a Super Mario Bros approach. Aesthetically, Super Tank Bros takes this colourful low-poly and unproportional look and combines it with simple TANKS! mechanics. Using WASD to move around, the player must simply make it through the course and to the checkmark(flag). Although without any shooting ability, the player must dodge obstacles and avoid falling off the course.  
+ What happens when you combine more than one game into one? What features should be kept? Aesthetically, Super Tank Bros takes on this colourful low-poly and unproportional look and combines it with simple TANKS! mechanics. Using WASD to move around, the player must simply make it through the course and to the checkmark(flag). Although without any shooting ability, the player must dodge obstacles and avoid falling off the course.  
 
-## Build(s) (__at least one, obviously, ideally mac for Pippin's convenience__)
+## Builds
 - Mac build (__ideal__): https://github.com/antho247/CART_415/blob/master/SuperTanks_3D.zip
