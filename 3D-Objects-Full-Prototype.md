@@ -139,3 +139,17 @@ __By__: Charles Doucet
 Farewell is a transition. The player gets out of the tank for the first time and move towards a strange scenery. Leaving behind him the empty vehicle that he used to control in my other iterations. In this game, users experience an exploration of a paradoxical universal. A lot of the work was done outside Unity, and created with Blender and Substance Painter. The game ends with a new beginning. It's the first steps for my final project that will link all mechanics done so far this semester.
 
 * [Mac]()
+
+# TANKS 2D!
+
+__By__: Joshua Murphy
+
+## Screenshot of game
+![](https://i.imgur.com/JpmwTII.jpg)
+
+## Description of game
+While TANKS! is a "3D" game, its gameplay takes place in only two of those dimensions (on the surface of a plane). TANKS 2D! pushes this dichotomy even further. The game appears to add to the original's "3D-ness" by wrapping the gameplay area onto the surface of a cube so that the tanks move in all three spatial dimensions. The space is also fragmented by "portals" that prevent the tank from travelling continuously across faces, instead transporting the tank to a non-contiguous face. However, the gameplay is still bound to 2D surfaces, the tanks and shells are now 2D sprites rather than 3D objects. Is TANKS 2D! more D-ed or less D-ed than Tanks!? Decide for yourself.
+
+## Builds
+[Mac build] (https://github.com/jcfmurphy/CART415/releases/download/TANKS2D/Full.Prototype.-.Tanks.2D.-.Mac.zip)
+[Windows build] (https://github.com/jcfmurphy/CART415/releases/download/TANKS2D/Full.Prototype.-.Tanks.2D.-.Windows.zip)
