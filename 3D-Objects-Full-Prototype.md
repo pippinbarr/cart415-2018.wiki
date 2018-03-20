@@ -171,3 +171,26 @@ The tanks have moved to the city, in order to stop a new threat...the Giant lego
 ## Build
 
 - [Mac] (https://drive.google.com/file/d/1U_4L1WlTBgWDOi_5rhFBrBT5bAG8ZqmR/view?usp=sharing)
+
+# After*Tanks!*
+
+__By__: Mélina
+
+## Screenshot of game
+![]( https://i.imgur.com/tkECg1E.jpg)
+
+## Description of game
+What's the goal of tanks? Does it end at one point, or is it an endless battle?
+BlueTank has to try their best to destroy RedTank. In case of failure, BlueTank will be send in limbo. As the BlueTank/ Player walks around the environment, they encounter a building and may go explore inside. There are two possibilities inside the building: either find the black door or to reach the rooftop. The black door will end BlueTank’s journey, while reaching the rooftop will restart the combat between the two tanks. The player may interpret the afterlife as they want. 
+
+For this prototype, I wanted to explore the materiality of the game *Tanks!*, in addition to create an “afterlife”. The player start in the *Tanks!* game, and is surrendered by objects. While in limbo (white building and ocean floor), the materiality started to decrease. The other side of the black door will lead the player into nothingness, forever wandering into the space. That is the complete obliteration of materiality (and gravity). I also liked the idea of useless effort, as in the long run, climbing the stairs seems to be a greater burden than passing the black door and fall in nothingness.  
+
+
+_Controls_ 
+First, second and third scene: Use *WASD* to move around. 
+Second scene only: Mouse is required to move camera.
+
+Disclaimer: I used Pippin’s pluggable AI for RedTank.
+
+## Build
+- Windows build: 
