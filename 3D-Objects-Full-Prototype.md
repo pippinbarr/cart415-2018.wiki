@@ -227,15 +227,15 @@ This game is intended to illustrate the relationship between bees, pollination, 
 
 
 
-# Object Desert
+# ModelDesert
 
 __Team__: Timothy Thomasson
 
 ## Screenshot of game
-![](https://answers.unity.com/storage/temp/67522-1.png)
+![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Capture.JPG)
 
 ## Description of game
-Lorem ipsum.
+An endless desert landscape scattered with random models from the internet. 
 
 ## Build(s) (__at least one, obviously, ideally mac for Pippin's convenience__)
 - Mac build (__ideal__): http://provide.a/link/to/your/mac/build
