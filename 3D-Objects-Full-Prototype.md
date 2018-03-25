@@ -235,7 +235,7 @@ __Team__: Timothy Thomasson
 ![](https://github.com/TimothyThomasson/CART415/blob/master/Journal%20Images/Capture.JPG)
 
 ## Description of game
-An endless desert landscape scattered with random models from the internet. Has a strange feeling of a sort of 'junk yard' as if this is where all the unused models on the internet we disposed. The project can be thought of as a sort of commentary on aspects of usage, free-usage, and appropriation of creators work on the internet and combining them together in an out of context and non-conventional way. In the next iteration of the game I want to have the objects placed 'properly' and increase the size of my asset bank (like 250+).
+An endless desert landscape scattered with random models from the internet. Has a strange feeling of a 'junk yard' as if this is where all the unused models on the internet we disposed. The project can be thought of as a commentary on aspects of usage, free-usage, and appropriation of creators work on the internet and combining them together in an out of context and non-conventional way. In the next iteration of the game I want to have the objects placed 'properly' and increase the size of my asset bank (like 250+).
 
 ## Build(s) 
 - Mac build: https://drive.google.com/file/d/1IxVuXiazSIxT10FMc_N0kjACy3S16OW2/view?usp=sharing
