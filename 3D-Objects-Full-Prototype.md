@@ -139,7 +139,8 @@ __By__: Charles Doucet
 
 Farewell is a transition. The player gets out of the tank for the first time and move towards a strange scenery. Leaving behind him the empty vehicle that he used to control in my other iterations. In this game, users experience an exploration of a paradoxical universal. A lot of the work was done outside Unity, and created with Blender and Substance Painter. The game ends with a new beginning. It's the first steps for my final project that will link all mechanics done so far this semester.
 
-* [Mac]()
+* [Mac](https://drive.google.com/open?id=19_YnnMLwrpzLLjkECOonh7PobXX_m4nf)
+* [Windows](https://drive.google.com/open?id=16fRrjBOl9I71fjWSTIY5zYAeLpHAElky)
 
 # TANKS 2D!
 
