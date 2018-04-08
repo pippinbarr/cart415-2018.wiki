@@ -293,7 +293,7 @@ __By__: Dougy Hérard
 In this 2dfication of the classic Tank model, I have attempted to explore a Paper Mario-esque game mixing 3D environment with 2D components. Using sprites from Stronghold: Crusader, the game now takes a medieval turn as the tanks fight amidst keeps, towers and gates. It was an interesting study in the aesthetic and gameplay of those type of mixed dimension games, as the plane sprites are initially "hollow" and can be passed under by the tanks, necessitating actual 3D object underneath to create a semblance of collision in the 3D world. 
 
 ## Build(s)
-- [Windows build](https://github.com/dougher/cart415/blob/Object/Tanks!/Wiki/Paper%20Tanks.zip)
+- [Windows build](https://github.com/dougher/cart415/blob/Object/Tanks!/Wiki/PaperTanks.zip)
 
 # Tanks: The  Set
 
