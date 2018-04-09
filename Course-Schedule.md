@@ -175,6 +175,7 @@ During next week:
 
 # Week 12 - 9 April 2018 - [[Final Project]] III
 
+- Pippin still exists
 - _It is as if you were making love_?
 - Course Evaluation
 - Studio time
