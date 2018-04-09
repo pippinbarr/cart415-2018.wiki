@@ -137,7 +137,7 @@ For next week:
 
 ---
 
-# Week 09 - 12 March 2018 - [[3D Objects]] III
+# ~~Week 09 - 12 March 2018 - [[3D Objects]] III~~
 
 - [[3D Objects Project]] continues, completed prototype is due next week
 - Presentation and discussion of the [[Final Project]]
@@ -151,7 +151,7 @@ During next week:
 
 ---
 
-# Week 10 - 19 March 2018 - [[Final Project]] I
+# ~~Week 10 - 19 March 2018 - [[Final Project]] I~~
 
 - __Pippin at GDC 2018__
 - Playtesting and class discussion of completed [[3D Objects Project]] prototypes
@@ -162,20 +162,21 @@ During next week:
 
 ---
 
-# Week 11 - 26 March 2018 - [[Final Project]] II
+# ~~Week 11 - 26 March 2018 - [[Final Project]] II~~
 
 - Playtesting and class discussion of any available [[Final Project]] prototypes
 - Studio time
 
 ---
 
-# Easter Monday - 2 April 2018
+# ~~Easter Monday - 2 April 2018~~
 
 ---
 
 # Week 12 - 9 April 2018 - [[Final Project]] III
 
-- Playtesting and class discussion of any [[Final Project]] prototypes
+- _It is as if you were making love_?
+- Course Evaluation
 - Studio time
 
 ---
