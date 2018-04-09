@@ -189,3 +189,7 @@ During next week:
 - Game over, you win!
 
 ---
+
+# Bonus Week! – 23 April 2018 – Support studio
+
+- Last minute emergencies? Come on down!
