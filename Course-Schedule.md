@@ -184,7 +184,7 @@ During next week:
 
 # Week 13 - 16 April 2018 - Final Presentations
 
-- Presentations and discussion of [[Final Project]] work
+- Presentations of [[Final Project]] work
 - Game over, you win!
 
 ---
