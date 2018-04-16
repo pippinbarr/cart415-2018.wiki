@@ -173,7 +173,7 @@ During next week:
 
 ---
 
-# Week 12 - 9 April 2018 - [[Final Project]] III
+# ~~Week 12 - 9 April 2018 - [[Final Project]] III~~
 
 - Pippin still exists
 - _It is as if you were making love_?
@@ -185,7 +185,6 @@ During next week:
 # Week 13 - 16 April 2018 - Final Presentations
 
 - Presentations and discussion of [[Final Project]] work
-- Playtesting of [[Final Project]] prototypes
 - Game over, you win!
 
 ---
