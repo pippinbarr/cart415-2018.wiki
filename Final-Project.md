@@ -10,3 +10,9 @@
 ## Janos Bosci
 - The game on itch.io: https://janos-b.itch.io/janos-tanks-game-mods
 - The process journal: https://drive.google.com/drive/folders/1Gcg2C71QQZ7nTXMXL9a7zbmRckH8-fJO
+
+## Simon-Albert Boudreault
+- [Final Presentation](https://www.youtube.com/watch?v=Tq3XEMnN5Mg)
+- [Final Project Release](https://s-a.itch.io/tankswillbetanks)
+- [Press Kit](https://github.com/saboudreault/CART415/blob/master/press/README.md)
+- [Process Journal](https://github.com/saboudreault/CART415/wiki/Journal)
