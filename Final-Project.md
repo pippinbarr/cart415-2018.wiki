@@ -16,3 +16,7 @@
 - [Final Project Release](https://s-a.itch.io/tankswillbetanks)
 - [Press Kit](https://github.com/saboudreault/CART415/blob/master/press/README.md)
 - [Process Journal](https://github.com/saboudreault/CART415/wiki/Journal)
+
+## Steven Sych
+- itch.io page (inc. press kit): https://spelafort.itch.io/shell-family-habits
+- The process journal: https://drive.google.com/drive/folders/1Gcg2C71QQZ7nTXMXL9a7zbmRckH8-fJO
