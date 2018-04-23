@@ -23,5 +23,5 @@
 
 ## Alexander Kozina
 - [Final Project Release on itch.io](https://kozibear.itch.io/tanks-the-life-and-death-collection)
-- [Press Kit] () //coming very soon, hold on!
+- [Press Kit](https://github.com/Kozibear/Tank-Game-Unity/wiki/Tanks:-The-Life-and-Death-Collection-Press-Kit)
 - [Process Journal](https://alexanderkozinacart415.wordpress.com/)
