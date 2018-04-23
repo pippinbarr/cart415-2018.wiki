@@ -23,5 +23,5 @@
 
 ## Alexander Kozina
 - [Final Project Release on itch.io](https://kozibear.itch.io/tanks-the-life-and-death-collection)
-- [Press Kit] ()
+- [Press Kit] () //coming very soon, hold on!
 - [Process Journal](https://alexanderkozinacart415.wordpress.com/)
