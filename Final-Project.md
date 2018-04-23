@@ -22,6 +22,6 @@
 - The process journal: https://drive.google.com/drive/folders/1Gcg2C71QQZ7nTXMXL9a7zbmRckH8-fJO
 
 ## Alexander Kozina
-- [Final Project Release on itch.io] (https://kozibear.itch.io/tanks-the-life-and-death-collection)
+- [Final Project Release on itch.io](https://kozibear.itch.io/tanks-the-life-and-death-collection)
 - [Press Kit] ()
 - [Process Journal](https://alexanderkozinacart415.wordpress.com/)
