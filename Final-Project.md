@@ -20,3 +20,7 @@
 ## Steven Sych
 - itch.io page (inc. press kit): https://spelafort.itch.io/shell-family-habits
 - The process journal: https://drive.google.com/drive/folders/1Gcg2C71QQZ7nTXMXL9a7zbmRckH8-fJO
+
+## Alexander Kozina
+- 
+-
