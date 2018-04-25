@@ -25,3 +25,8 @@
 - [Final Project Release on itch.io](https://kozibear.itch.io/tanks-the-life-and-death-collection)
 - [Press Kit](https://github.com/Kozibear/Tank-Game-Unity/wiki/Tanks:-The-Life-and-Death-Collection-Press-Kit)
 - [Process Journal](https://alexanderkozinacart415.wordpress.com/)
+
+## Anthony Dupont
+- [Final Project Release](https://antodup.itch.io/tanks-identity)
+- [Press Kit](https://github.com/antho247/CART_415/wiki/TANKS!-Identity-Press-Kit)
+- [Process Journal](https://github.com/antho247/CART_415/wiki/Process-Journal)
