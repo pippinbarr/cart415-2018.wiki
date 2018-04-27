@@ -10,3 +10,6 @@ Release: April 29th, 2018
 Platform: Mac OS X, Windows
 Price: $0.00
 
+# Description
+
+Tanks In Odd Places  is a collection of three iterations of Unity's TANKS! tutorial game. The First game "Tanks In Purgatory", focuses on lighting and Camera, the second "Tanks Concert" focuses on sound, and the 3rd "Tanks City" focuses on 3D objects.
