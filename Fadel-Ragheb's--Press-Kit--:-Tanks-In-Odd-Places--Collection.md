@@ -47,7 +47,7 @@ The idea is to get emotion and thought out of people, rather than a simple winni
 
 # Additional Link
 
-If you wanna know more about my dev process, check out my Process journal, where I logged ever step of each project : http://fadelcart345.blogspot.ca/2018/01/cart-415-game-studio-1-blog.html
+If you wanna know more about my dev process, check out my Process journal, where I logged ever step of each project : http://fadel415processjournal.blogspot.ca/2018/04/weekly-process-journal-game-studio-1.html
 
 # Credits
 
