@@ -37,3 +37,17 @@ Tanks In Odd Places  is a collection of three iterations of Unity's TANKS! tutor
 3.Tanks City : Tanks get tired of war zones eventually, and Tanks city takes them to the most unlikely spot! A City! Just when you think an epic battle is about to take place, with some hype music, the battle is deflated by the fact that the tank is battling the giant enemy tank amongst a traffic jam, which is not only noisy and annoying, but endless due to the tanks not being able to kill each other. This creates a sort of unique comedic effect that the other games do not mainly approach! 
 
 ![](https://i.imgur.com/CICgqvP.png)
+
+
+# History/Extra insight
+
+The "Tanks in Odd Places" collection, is more based on experimentation. If you notice, not a single one of these games has an end goal, which I find is a little more interesting then your typical TANKS! game. I like the idea of defying expectations like that. The player goes into the game thinking one thing, but they come out with another. Maybe they play the "Tanks Purgatory" game and feel unsettled afterwards,
+Maybe after "Tanks Concert", someone feels inspired to create music or even listen to music! Maybe after playing "Tanks City", someone will get a good laugh out of it and want to just keep messing with the traffic in the city and see what could happen! 
+The idea is to get emotion and thought out of people, rather than a simple winning objective, which is unique considering you'd expect a game about tanks to have some type of murder going around. I also did my best to avoid seeing/using the default terrain that the initial tanks tutorial was based on. Each game takes place on a "version" of that pre-existent map. The first game is in complete darkness with no obstacles, the second in a concert setting, and the 3rd game is in a City. This was important to me so that the player feels like they're immersed in the game, and not feeling like they're in a desert for all 3 experiences
+
+# Additional Link
+
+If you wanna know more about my dev process, check out my Process journal, where I logged ever step of each project : http://fadelcart345.blogspot.ca/2018/01/cart-415-game-studio-1-blog.html
+
+# Contact : 
+Fadelzz3454@gmail.com
