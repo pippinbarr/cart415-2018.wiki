@@ -30,3 +30,9 @@
 - [Final Project Release](https://antodup.itch.io/tanks-identity)
 - [Press Kit](https://github.com/antho247/CART_415/wiki/TANKS!-Identity-Press-Kit)
 - [Process Journal](https://github.com/antho247/CART_415/wiki/Process-Journal)
+
+## Joshua Murphy
+- [Final Presentation](https://www.youtube.com/watch?v=mYswIdhvxc4&t)
+- [Final Project Release](https://jcfmurphy.itch.io/variations-on-a-tank)
+- [Press Kit](https://github.com/jcfmurphy/CART415/wiki/Variations-on-a-Tank---Press-Kit)
+- [Process Journal](https://github.com/jcfmurphy/CART415/wiki/Process-Journal)
