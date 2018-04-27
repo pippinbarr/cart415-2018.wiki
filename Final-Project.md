@@ -36,3 +36,8 @@
 - [Final Project Release](https://jcfmurphy.itch.io/variations-on-a-tank)
 - [Press Kit](https://github.com/jcfmurphy/CART415/wiki/Variations-on-a-Tank-Press-Kit)
 - [Process Journal](https://github.com/jcfmurphy/CART415/wiki/Process-Journal)
+
+## Laura Hirsh
+- [Final Presentation](https://prezi.com/snsnw7w-8mjm/game-prototypes/)
+- [Press Kit](https://hybrid.concordia.ca/l_hirsh/Games/PressKit.html)
+- [Process Journal](https://hybrid.concordia.ca/l_hirsh/Games/ProcessJounal/cart415.html)
