@@ -41,3 +41,8 @@
 - [Final Presentation](https://prezi.com/snsnw7w-8mjm/game-prototypes/)
 - [Press Kit](https://hybrid.concordia.ca/l_hirsh/Games/PressKit.html)
 - [Process Journal](https://hybrid.concordia.ca/l_hirsh/Games/ProcessJounal/cart415.html)
+
+## Fadel Ragheb
+- [Final Project Release](https://fadelzz3454.itch.io/the-r)
+- [Press Kit](https://github.com/pippinbarr/cart415-2018/wiki/Fadel-Ragheb's--Press-Kit--:-Tanks-In-Odd-Places--Collection)
+- [Process Journal](http://fadelcart345.blogspot.ca/2018/01/cart-415-game-studio-1-blog.html)
