@@ -49,5 +49,12 @@ The idea is to get emotion and thought out of people, rather than a simple winni
 
 If you wanna know more about my dev process, check out my Process journal, where I logged ever step of each project : http://fadelcart345.blogspot.ca/2018/01/cart-415-game-studio-1-blog.html
 
+# Credits
+
+- Myself
+- Many youtube tutorials
+- Pippin Barr (Teacher)
+- Unity Technologies: the original tutorial
+
 # Contact : 
 Fadelzz3454@gmail.com
