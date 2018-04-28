@@ -53,6 +53,6 @@
 - [Final Presentation](https://docs.google.com/presentation/d/1swBgYkfF2z6RLMsJg3xyEZZmVihMgQPhSV_L-ccRLJU/edit#slide=id.p)
 
 ## Roberto Gutierrez
-- [Final Project Release]()
+- [Final Project Release](https://remissio.itch.io/soldiers-journey)
 - [Press Kit](https://app.xtensio.com/folio/uk78thbr)
 - [Process Journal](https://github.com/RemiJu/Process_Journal)
