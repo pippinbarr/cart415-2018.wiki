@@ -51,3 +51,8 @@
 - [Final Project Release & Press Kit](https://mechabecca.itch.io/tanks)
 - [Process Journal](https://github.com/mechabecca94/Tanks-Tutorial/blob/master/README.md)
 - [Final Presentation](https://docs.google.com/presentation/d/1swBgYkfF2z6RLMsJg3xyEZZmVihMgQPhSV_L-ccRLJU/edit#slide=id.p)
+
+## Roberto Gutierrez
+- [Final Project Release]()
+- [Press Kit](https://app.xtensio.com/folio/uk78thbr)
+- [Process Journal](https://github.com/RemiJu/Process_Journal)
