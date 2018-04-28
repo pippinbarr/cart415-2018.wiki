@@ -46,3 +46,8 @@
 - [Final Project Release](https://fadelzz3454.itch.io/the-r)
 - [Press Kit](https://github.com/pippinbarr/cart415-2018/wiki/Fadel-Ragheb's--Press-Kit--:-Tanks-In-Odd-Places--Collection)
 - [Process Journal](http://fadel415processjournal.blogspot.ca/2018/04/weekly-process-journal-game-studio-1.html)
+
+## Rebecca Goodine
+- [Final Project Release & Press Kit](https://mechabecca.itch.io/tanks)
+- [Process Journal](https://github.com/mechabecca94/Tanks-Tutorial/blob/master/README.md)
+- [Final Presentation](https://docs.google.com/presentation/d/1swBgYkfF2z6RLMsJg3xyEZZmVihMgQPhSV_L-ccRLJU/edit#slide=id.p)
