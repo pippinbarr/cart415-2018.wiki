@@ -41,6 +41,7 @@
 - [Final Presentation](https://prezi.com/snsnw7w-8mjm/game-prototypes/)
 - [Press Kit](https://hybrid.concordia.ca/l_hirsh/Games/PressKit.html)
 - [Process Journal](https://hybrid.concordia.ca/l_hirsh/Games/ProcessJounal/cart415.html)
+- [Final Project Release](https://l-hirsh.itch.io/tanks-remixed)
 
 ## Fadel Ragheb
 - [Final Project Release](https://fadelzz3454.itch.io/the-r)
