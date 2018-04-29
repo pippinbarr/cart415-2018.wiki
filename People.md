@@ -123,3 +123,9 @@
 - [GitHub](https://github.com/skeezy)
 - [Web](https://vincentgagnon.format.com/)
 - [Process Journal](https://github.com/Skeezy/tanksProtos/wiki/Process-Journal)
+
+## Corinne Joseph
+- [Process Journal](http://corinnejoseph.com/cart-415/)
+- [Website](http://corinnejoseph.com/)
+- [Youtube](https://www.youtube.com/channel/UCGKx9z-jbvQ19xnd1HW7-Aw?view_as=subscriber)
+- [Instagram](https://www.instagram.com/cscsfilm/)
