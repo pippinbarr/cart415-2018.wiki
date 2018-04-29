@@ -58,3 +58,8 @@
 - [Final Project Release](https://remissio.itch.io/soldiers-journey)
 - [Press Kit](https://app.xtensio.com/folio/uk78thbr)
 - [Process Journal](https://github.com/RemiJu/Process_Journal)
+
+## Patrick Vasile
+- [Final Project Release](https://pvasile.itch.io/patricks-tank-mods)
+- [Press Kit](https://github.com/pvasile/CART415/wiki/Press-Kit)
+- [Process Journal](https://github.com/pvasile/CART415/wiki/Process-Journal)
