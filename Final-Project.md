@@ -48,7 +48,8 @@
 - [Process Journal](http://fadel415processjournal.blogspot.ca/2018/04/weekly-process-journal-game-studio-1.html)
 
 ## Rebecca Goodine
-- [Final Project Release & Press Kit](https://mechabecca.itch.io/tanks)
+- [Final Project Release](https://mechabecca.itch.io/tanks)
+- [Press Kit](https://github.com/mechabecca94/Tanks-Tutorial/blob/master/PressKit.md) 
 - [Process Journal](https://github.com/mechabecca94/Tanks-Tutorial/blob/master/README.md)
 - [Final Presentation](https://docs.google.com/presentation/d/1swBgYkfF2z6RLMsJg3xyEZZmVihMgQPhSV_L-ccRLJU/edit#slide=id.p)
 
