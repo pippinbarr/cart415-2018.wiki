@@ -63,3 +63,9 @@
 - [Final Project Release](https://pvasile.itch.io/patricks-tank-mods)
 - [Press Kit](https://github.com/pvasile/CART415/wiki/Press-Kit)
 - [Process Journal](https://github.com/pvasile/CART415/wiki/Process-Journal)
+
+## Charles Doucet
+- [Final Presentation](https://www.youtube.com/watch?v=0JJONVVUm-Y&t=162s)
+- [Final Project Release](https://charlesdouc.itch.io/tank)
+- [Press Kit](http://charlesdoucet.com/tank/)
+- [Process Journal](https://github.com/charlesDouc/CART-415/wiki)
