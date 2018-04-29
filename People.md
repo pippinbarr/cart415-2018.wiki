@@ -115,9 +115,9 @@
 - [Web](https://hybrid.concordia.ca/e_ucu/)
 
 ## Laura Hirsh
-- [Process Journal] (https://hybrid.concordia.ca/l_hirsh/Games/ProcessJounal/cart415.html)
-- [GitHub] (https: https://github.com/lhirsh)
-- [Personal Website] (https://hybrid.concordia.ca/l_hirsh/home_page/index.html)
+- [Process Journal](https://hybrid.concordia.ca/l_hirsh/Games/ProcessJounal/cart415.html)
+- [GitHub](https://github.com/lhirsh)
+- [Personal Website](https://hybrid.concordia.ca/l_hirsh/home_page/index.html)
 
 ## Vincent Gagnon
 - [GitHub](https://github.com/skeezy)
