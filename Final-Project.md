@@ -69,3 +69,9 @@
 - [Final Project Release](https://charlesdouc.itch.io/tank)
 - [Press Kit](http://charlesdoucet.com/tank/)
 - [Process Journal](https://github.com/charlesDouc/CART-415/wiki)
+
+## Kyle Gapulan
+- [Final Project Release, Password: CART415](https://valiantlucian.itch.io/tanks-as)
+- [Final Presentation](https://drive.google.com/open?id=1Kp0j2U3VPlL1RjtpVAOOcpiTbIDc45_t761U3vCK_nA)
+- [Press Kit](https://github.com/kgapula/cart415/wiki/Press-Kit)
+- [Process Journal](https://docs.google.com/document/d/17e-25ZLBiWMd90uTaavutEeTYZBa3MquM-3d7EKn4no/edit?usp=sharing)
