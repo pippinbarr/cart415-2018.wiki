@@ -107,3 +107,8 @@
 - [Final Project Release](https://cscsfilm.itch.io/tanks-lights-camera-animation)  
 - [Press Kit](http://corinnejoseph.com/tanks-game-and-animations-press-kit/)
 - [Process Journal](http://corinnejoseph.com/cart-415/)
+
+## Sam Bourgault
+- [Final Project Release](https://farwest1138.itch.io/tanks-again)
+- [Press Kit](https://github.com/sambourgault/tanksagain)
+- [Process Journal](https://github.com/sambourgault/cart415/blob/master/README.md)
