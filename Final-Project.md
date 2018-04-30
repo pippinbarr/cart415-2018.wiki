@@ -97,3 +97,8 @@
 ## Pandora Alcorn
 - [Final Project Release & Press Kit](https://pandoraalcorn.itch.io/tanks) Password: ilovetanks4ever
 - [Process Journal](https://docs.google.com/document/d/1gVVvaFfSXUxmaIackA75QLImHCq_EpgvVnCIgVbQrOo/edit?usp=sharing)
+
+## Edwin Lucu
+- [Final Project Release](https://caffeinatedstudent.itch.io/tanks-trio-prototypes)
+- [Press Kit](https://github.com/caffeinatedstudent/CART415/wiki/Press-Kit)
+- [Process Journal](https://github.com/caffeinatedstudent/CART415/wiki/Progress-Journal)
