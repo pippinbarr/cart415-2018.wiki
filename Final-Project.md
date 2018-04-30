@@ -112,3 +112,8 @@
 - [Final Project Release](https://farwest1138.itch.io/tanks-again)
 - [Press Kit](https://github.com/sambourgault/tanksagain)
 - [Process Journal](https://github.com/sambourgault/cart415/blob/master/README.md)
+
+## Vito Lapolla
+- [Final Project Release](https://viitto.itch.io/tanks)
+- [Press Kit](http://vitolapolla.com/tankdestroyer)
+- [Process Journal](http://vitolapolla.com/tankjournal)
