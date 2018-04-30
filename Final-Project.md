@@ -87,3 +87,9 @@
 - [Final Project Release](https://dawny.itch.io/even-more-tanks)
 - [Press Kit](https://github.com/Skeezy/tanksProtos/wiki/PressKit)
 - [Process Journal](https://github.com/Skeezy/tanksProtos/wiki/Process-Journal)
+
+## Timothy Thomasson
+- [Final Project Release](https://timothythomasson.itch.io/tanks3)
+- [Press Kit](https://github.com/Skeezy/tanksProtos/wiki/PressKit)
+- [Process Journal](https://github.com/TimothyThomasson/CART415/wiki/Process-Journal)
+- [Final Presentation](https://docs.google.com/presentation/d/1NwJRDjTf6DeTc8g6I3Lb2PTPG5nKy0VecsueVHQaNwY/edit?usp=sharing)
