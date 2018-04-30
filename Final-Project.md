@@ -102,3 +102,8 @@
 - [Final Project Release](https://caffeinatedstudent.itch.io/tanks-trio-prototypes)  pass:ren0789
 - [Press Kit](https://github.com/caffeinatedstudent/CART415/wiki/Press-Kit)
 - [Process Journal](https://github.com/caffeinatedstudent/CART415/wiki/Progress-Journal)
+
+## Corinne Joseph
+- [Final Project Release](https://cscsfilm.itch.io/tanks-lights-camera-animation)  
+- [Press Kit](http://corinnejoseph.com/tanks-game-and-animations-press-kit/)
+- [Process Journal](http://corinnejoseph.com/cart-415/)
