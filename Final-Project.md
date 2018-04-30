@@ -75,3 +75,9 @@
 - [Final Presentation](https://drive.google.com/open?id=1Kp0j2U3VPlL1RjtpVAOOcpiTbIDc45_t761U3vCK_nA)
 - [Press Kit](https://github.com/kgapula/cart415/wiki/Press-Kit)
 - [Process Journal](https://docs.google.com/document/d/17e-25ZLBiWMd90uTaavutEeTYZBa3MquM-3d7EKn4no/edit?usp=sharing)
+
+## Mélina Lopez-Racine
+- [Final Presentation](https://drive.google.com/file/d/1og0zcyfSd6y6kDdhBtFeSxCmL2JZEzED/view)
+- [Final Projects Release](https://mlopezracine.itch.io/)
+- [Press Kit](https://github.com/mlopezracine/cart415/wiki)
+- [Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md)
