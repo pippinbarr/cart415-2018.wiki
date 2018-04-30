@@ -81,3 +81,9 @@
 - [Final Projects Release](https://mlopezracine.itch.io/)
 - [Press Kit](https://github.com/mlopezracine/cart415/wiki)
 - [Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md)
+
+## Vincent Gagnon
+- [Final Presentation](https://vincentgagnon.format.com/gamestudio)
+- [Final Project Release](https://dawny.itch.io/even-more-tanks)
+- [Press Kit](https://github.com/Skeezy/tanksProtos/wiki/PressKit)
+- [Process Journal](https://github.com/Skeezy/tanksProtos/wiki/Process-Journal)
