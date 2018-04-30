@@ -93,3 +93,7 @@
 - [Press Kit](https://github.com/TimothyThomasson/CART415/blob/master/PressKit.pdf)
 - [Process Journal](https://github.com/TimothyThomasson/CART415/wiki/Process-Journal)
 - [Final Presentation](https://docs.google.com/presentation/d/1NwJRDjTf6DeTc8g6I3Lb2PTPG5nKy0VecsueVHQaNwY/edit?usp=sharing)
+
+## Pandora Alcorn
+- [Final Project Release & Press Kit](https://pandoraalcorn.itch.io/tanks) Password: ilovetanks4ever
+- [Process Journal](https://docs.google.com/document/d/1gVVvaFfSXUxmaIackA75QLImHCq_EpgvVnCIgVbQrOo/edit?usp=sharing)
