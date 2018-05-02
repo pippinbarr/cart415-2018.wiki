@@ -120,5 +120,5 @@
 
 ## Teagan Alfonso-Francis
 - [Final Project Release](https://teagancorazon.itch.io/variant-tanks)
-- [Press Kit]()
+- [Press Kit](https://static1.squarespace.com/static/5aa99b84c258b492329a628c/t/5ae9161e758d4616550c4b7a/1525224990634/pressReleaseTanks_Teagan.pdf)
 - [Process Journal](https://github.com/talfonsofrancis/cart415/wiki/Process-Journal)
