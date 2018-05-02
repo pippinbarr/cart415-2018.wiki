@@ -117,3 +117,8 @@
 - [Final Project Release](https://viitto.itch.io/tanks)
 - [Press Kit](http://vitolapolla.com/tankdestroyer)
 - [Process Journal](http://vitolapolla.com/tankjournal)
+
+## Teagan Alfonso-Francis
+- [Final Project Release](https://teagancorazon.itch.io/variant-tanks)
+- [Press Kit]()
+- [Process Journal](https://github.com/talfonsofrancis/cart415/wiki/Process-Journal)
